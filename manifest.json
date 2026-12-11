@@ -389,7 +389,7 @@
       "kind": "negative",
       "split": "tuning",
       "count": 120,
-      "sha256": "0eb12687fc972a6ebfd2e5f1818639d8e75da23edd0d341b07a14c2ff52246e0",
+      "sha256": "fed91f438a7ee28b2503f8b8e18c7fef10cc7d6fcc8f8915328c0e3c1a97cc39",
       "source": "A second set of honest profiles built to be hard, written later by someone who had seen neither the rules nor the first pair.",
       "note": "Used once for tuning: its first run raised 10 of 120 to medium or high (people quoting scam phrases to warn against them), which led to the quoted and warning_context rules. The targa-profile-rs README calls it held out; by this repo's rule it is tuning.",
       "rust": {
