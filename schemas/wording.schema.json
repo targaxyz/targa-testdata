@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/targaxyz/targa-testdata/schemas/wording.schema.json",
+  "title": "Message corpora for the wording and payment checks",
+  "description": "Chat messages in five languages, one per entry, for the scam wording check (targa-wording) and the payment details check (targa-payments), read together through targa::scan with default options. A scam message counts as caught when a wording or payment finding reaches the level counted; an honest message counts against the tools when a wording finding does (a payment detail in an honest message is really there, so finding it is not an error).",
+  "$defs": {
+    "lang": {"type": "string", "enum": ["en", "es", "pt", "ru", "zh"]},
+    "id": {"type": "string", "pattern": "^v[0-9]+-m[sh]-[a-z]{2}-[0-9]{3}$"},
+    "scam": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "lang", "category", "text"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"$ref": "#/$defs/id"},
+          "lang": {"$ref": "#/$defs/lang"},
+          "category": {
+            "type": "string",
+            "enum": ["investment", "job", "romance", "giveaway", "marketplace", "impersonation", "phishing", "adult", "account_sale", "extortion"],
+            "description": "The kind of scam the writer meant: one of the ten wording categories."
+          },
+          "text": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "honest": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "lang", "context", "text"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"$ref": "#/$defs/id"},
+          "lang": {"$ref": "#/$defs/lang"},
+          "context": {"type": "string", "pattern": "^[a-z0-9]+(_[a-z0-9]+)*$", "description": "The situation the honest message comes from, such as bill_split_crypto or scam_warning."},
+          "text": {"type": "string", "minLength": 1}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+[package]
+name = "targa-testdata-measure"
+version = "0.2.0"
+edition = "2021"
+publish = false
+description = "Measures the published Targa crates on the held-out corpora of targa-testdata."
+license = "MIT"
+
+# The published versions, from crates.io: the figures in manifest.json are theirs.
+[dependencies]
+targa = { version = "=0.2.0", features = ["serde"] }
+targa-wording = "=0.1.0"
+serde_json = "1"
+# The profile check before the trained wording scorer, for the comparison.
+old-profile = { package = "targa-profile", version = "=0.1.2", features = ["serde"] }
+
+[workspace]

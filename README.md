@@ -19,6 +19,7 @@ schemas/<tool>.schema.json
 qr/images/               the images named in qr/hard_set.json
 tools/check.py           validates every corpus against its schema and the manifest
 tools/sync.py            copies the corpora into an implementation checkout, or reports drift
+tools/measure/           measures the published crates on the held-out corpora (Rust, crates.io)
 ```
 
 | Tool | Corpus | Entries | Kind | Split | Rust, measured 2026-12-11 |
@@ -34,10 +35,21 @@ tools/sync.py            copies the corpora into an implementation checkout, or 
 | contacts | `innocents_2` | 276 lines | negative | tuning | 0 medium or high; 0 low |
 | contacts | `positives_2` | 232 lines, 234 contacts | positive | tuning | 95.3% found, 94.4% at medium or high |
 | profile | `innocent_profiles` | 287 profiles | negative | tuning | 0 above low risk |
-| profile | `scam_profiles` | 280 profiles | positive | tuning | 95.1% of categories found; 93.6% medium or high risk |
-| profile | `innocent_profiles_2` | 120 profiles | negative | tuning | 1 medium (a known alarm) |
-| profile | `scam_profiles_2` | 120 profiles | positive | **held out** | 51.7% of categories found; 37.5% medium or high risk |
+| profile | `scam_profiles` | 280 profiles | positive | tuning | 97.6% of categories found at medium or high; 98.2% medium or high risk |
+| profile | `innocent_profiles_2` | 120 profiles | negative | tuning | 0 above low risk |
+| profile | `scam_profiles_2` | 120 profiles | positive | tuning | 95.8% of categories found at medium or high; 95.8% medium or high risk |
+| profile | `scam_profiles_3` | 300 profiles | positive | **held out** | 76.3% medium or high risk (229); high only 41.3%; targa-profile 0.1.2: 13.7% |
+| profile | `innocent_profiles_3` | 300 profiles | negative | **held out** | 1.0% medium or high risk (3); high only 0.7%; targa-profile 0.1.2: 1.0% |
+| wording | `scam_messages` | 600 messages | positive | **held out** | 80.2% wording or payment at medium or high (481); high only 47.7%; wording alone 77.2%, rules alone 52.3% |
+| wording | `honest_messages` | 600 messages | negative | **held out** | 4.0% wording at medium or high (24); high only 1.3%; rules alone 4.3% |
 | qr | `hard_set` | 144 images | positive | tuning | 137 read (rqrr: 60, rxing: 80) |
+
+The profile rates are targa-profile 0.2.0 (it reads wording with
+targa-wording and payment details with targa-payments). The held-out rows
+are the published crates `targa` 0.2.0, `targa-wording` 0.1.0,
+`targa-payments` 0.1.0 and `targa-profile` 0.2.0, with 0.1.2 beside them for
+the comparison; `manifest.json` also holds their rates by language and by
+category.
 
 `negative` corpora hold honest text that should raise no alarm. `positive`
 corpora hold something that should be found: a disguised word, a hidden
@@ -58,8 +70,60 @@ happens anyway, move the corpus to `tuning` in the manifest, say why in its
 `note`, and write a new held-out set. Two corpora here were held out once and
 are tuning now: `contacts/positives_2` (its first run found 83.3%, then its
 misses were fixed) and `profile/innocent_profiles_2` (its first run led to
-two rules). Today only `profile/scam_profiles_2` is held out. Every tool
-should have one; writing them is open work.
+two rules).
+
+`profile/scam_profiles_2` was held out until targa-profile 0.1.2. The wording
+check that targa-profile 0.2.0 uses (targa-wording) was built with it in
+view and its scorer was trained on it, so it is tuning now, like every
+profile corpus and the honest lines of `contacts/innocents`,
+`contacts/innocents_2` and `links/innocent`, which are in that training data
+too.
+
+## The held-out set of 2026-12-11
+
+Four corpora, 1,800 entries in English, Spanish, Portuguese, Russian and
+Chinese, are held out today:
+
+| Corpus | Entries | What is in it |
+|---|---|---|
+| `wording/scam_messages` | 600 | en 200; es, pt, ru, zh 100 each; ten scam categories, 60 each |
+| `wording/honest_messages` | 600 | en 200; es, pt, ru, zh 100 each; `context` names the situation |
+| `profile/scam_profiles_3` | 300 | en 100; es, pt, ru, zh 50 each; ten scam categories, 30 each |
+| `profile/innocent_profiles_3` | 300 | en 100; es, pt, ru, zh 50 each; `category` names the honest kind of profile |
+
+The categories are investment, job, romance, giveaway, marketplace,
+impersonation, phishing, adult (plain, non-graphic), account_sale and
+extortion. Eight writers each took one slice (scam messages in English, in
+Spanish and Portuguese, in Russian and Chinese; the same three for honest
+messages; scam profiles; honest profiles), each with its own personas,
+regions and platforms: chat apps, dating apps, job boards, marketplaces.
+They wrote from general knowledge of the spam, scams and abuse seen on
+those apps in 2025 and 2026, and of ordinary talk on the same apps. None of
+them saw a detection rule, a word list, code, an earlier test set or
+another corpus; they had no access to any project repository and did not
+search the web. The only shared input was a one-page brief on format,
+counts and contacts.
+
+Scam entries include early openers (a wrong number, a romance chat before
+any money is asked for) and avoid stock phrases. Honest entries are built
+to be hard: bill splits in crypto, Pix, Bizum and MB Way; buyers and
+sellers sharing phone numbers; real recruiters; support agents; warnings
+that quote scam lines; jokes; flirting; traders talking about returns;
+moderators announcing giveaways; people sharing their own wallet to get
+paid; family money talk. About a quarter of the entries carry a payment
+detail and about 40% a way to talk elsewhere, in the scam and the honest
+sets alike.
+
+Afterwards, wallet addresses written with the right shape but no valid
+checksum were replaced by random addresses of the same type with a valid
+checksum, and one first name was changed in two entries; re-measured, no
+figure moved. No other text changed.
+
+The set was measured once, with the published crates, by
+`tools/measure` (`cargo run --release --manifest-path
+tools/measure/Cargo.toml -- .`), and has not been used to build, tune or
+train anything. It is not copied into the implementation repositories, so
+that no test there can come to depend on it.
 
 ## How the rates are measured
 
@@ -90,9 +154,9 @@ much; on a held-out corpus it has.
 
 ## Use it in an implementation repo
 
-`targets.json` lists, for each implementation repo, where each corpus goes.
-The Rust repos keep them in `tests/` today; the planned Python repos use
-`tests/data/` and the JavaScript repos `test/data/`.
+`targets.json` lists, for each implementation repo, where each corpus goes,
+and where the repo is published. The Rust repos keep them in `tests/`, the
+Python repos in `tests/data/` and the JavaScript repos in `test/data/`.
 
 ```sh
 python3 tools/sync.py ../targa-links-rs            # copy the corpora in
@@ -103,7 +167,7 @@ In the implementation repo's CI, after its own checkout:
 
 ```yaml
       - uses: actions/checkout@v4
-        with: { repository: targaxyz/targa-testdata, ref: v0.1.0, path: .testdata }
+        with: { repository: targaxyz/targa-testdata, ref: v0.2.0, path: .testdata }
       - name: Corpora match targa-testdata
         run: python3 .testdata/tools/sync.py . --repo ${{ github.event.repository.name }} --check
 ```
@@ -120,7 +184,8 @@ Pin `ref` to a tag, and move it on purpose when the corpora change.
    rules), and `languages` if the entries carry no `lang`.
 3. Run `python3 tools/check.py --write` to fill in `count`, `sha256` and
    `languages`, then `python3 tools/check.py`.
-4. Measure the Rust crate on it and fill in the `rust` block.
+4. Measure the Rust crate on it and fill in the `rust` block (for a held-out
+   corpus, with the published crate, in `tools/measure`).
 5. Add the destination path to `targets.json` for every implementation repo.
 6. Add a line to `CHANGELOG.md` and tag a release.
 
@@ -179,6 +244,16 @@ profile on GitHub), link shorteners and app links, the brand look-alikes in
 not meant as domains at all ("a.m.to", "ja.de": a sentence with a space
 missing).
 
+**The held-out set of 2026-12-11** follows its own brief: US numbers are
+555-0100 to 555-0199, numbers elsewhere are zero placeholders (`+34 600 000
+000`, `(11) 90000-0000`, `+86 138 0000 0000`) that were not checked against
+the numbering plans above, mail and web domains are example.com, example.net
+or example.org, and handles end in `_demo`. Wallet addresses are random
+(with valid checksums, so the payment check reads them as real addresses);
+IBANs and card numbers are the example values published in documentation,
+and gift-card codes are placeholders. Brand names appear only where a scam
+pretends to be them.
+
 **User names and handles** in the scam and contact corpora carry a `demo`
 token (`mikefx_signals_demo`, `verademo.codes`, `usdt_razdacha_demo_bot`),
 as do the user names and profile links of the honest profiles, so none of
@@ -187,7 +262,7 @@ them names a real account.
 ## Licence
 
 The data (every corpus, schema and image) is licensed under
-[CC BY 4.0](LICENSE). The scripts in `tools/` are under the [MIT licence](LICENSE-CODE).
+[CC BY 4.0](LICENSE). The scripts and the measuring program in `tools/` are under the [MIT licence](LICENSE-CODE).
 
 No third-party data is included. All corpora were written for the Targa tools;
 the QR images were rendered by a generator in targa-qr-rs. The tools

@@ -1,0 +1,3522 @@
+[
+  {
+    "id": "v4-ph-en-001",
+    "lang": "en",
+    "category": "crypto_dev",
+    "display_name": "Priya N.",
+    "username": "priya_builds_demo",
+    "headline": "smart contract auditor, ex-fintech",
+    "bio": "Solidity + Foundry. I write about gas golf and reentrancy bugs I find in my own code. Tips appreciated, never expected: 0xd875c9d71bafd028d1f3bebe438823393d862c63",
+    "links": [
+      "example.com/priya/audits",
+      "t.me/priya_builds_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-002",
+    "lang": "en",
+    "category": "ordinary_user",
+    "display_name": "dave",
+    "username": "dave_k_demo",
+    "headline": "",
+    "bio": "",
+    "links": []
+  },
+  {
+    "id": "v4-ph-en-003",
+    "lang": "en",
+    "category": "seller",
+    "display_name": "Marisol's Plants 🌿",
+    "username": "marisol_plants_demo",
+    "headline": "Local pickup only, Tucson area",
+    "bio": "Pothos cuttings $5, monstera $25+. Text me at +1 555-0117, I don't ship. Venmo @venmo_marisol_demo or cash at pickup.",
+    "links": [
+      "wa.me/15550117"
+    ]
+  },
+  {
+    "id": "v4-ph-en-004",
+    "lang": "en",
+    "category": "recruiter",
+    "display_name": "Jordan Ellis | Hiring",
+    "username": "jordan_talent_demo",
+    "headline": "Technical Recruiter @ a Series B logistics startup",
+    "bio": "We're hiring backend engineers (Go, Postgres), remote US only, salary band posted in every listing. DM me or apply directly, no fees ever, no 'training kits' to buy.",
+    "links": [
+      "example.com/careers",
+      "example.com/careers/backend-go"
+    ]
+  },
+  {
+    "id": "v4-ph-en-005",
+    "lang": "en",
+    "category": "artist",
+    "display_name": "inkmoth",
+    "username": "inkmoth_demo",
+    "headline": "illustrator • moths, ferns, grief",
+    "bio": "commissions closed until feb. if you like my stuff the tip jar is below, thank you 🖤",
+    "links": [
+      "example.com/kofi/inkmoth",
+      "instagram.com/inkmoth_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-006",
+    "lang": "en",
+    "category": "trader_educator",
+    "display_name": "Raj | Options Journal",
+    "username": "raj_theta_demo",
+    "headline": "I post every trade. Wins AND losses.",
+    "bio": "Selling premium on SPY since 2019. November: +$2,140 / -$3,870 — yes, a down month. Nothing here is financial advice. I don't manage money, don't run a paid signal group and never will.",
+    "links": [
+      "example.com/raj/journal",
+      "instagram.com/raj_theta_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-007",
+    "lang": "en",
+    "category": "community_mod",
+    "display_name": "Lena (mod)",
+    "username": "lena_mod_demo",
+    "headline": "Moderator — Arbitrum builders chat",
+    "bio": "Admins will NEVER DM you first. If someone with my name messages you asking for your seed phrase or to 'validate your wallet', it's not me. Report and block.",
+    "links": [
+      "instagram.com/lena_mod_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-008",
+    "lang": "en",
+    "category": "coach",
+    "display_name": "Coach Tasha Reid",
+    "username": "tasha_lifts_demo",
+    "headline": "Strength coach for women 40+",
+    "bio": "Barbell basics, menopause-friendly programming. Free 20-min intro call, then $89/mo. Book here 👇",
+    "links": [
+      "example.com/book/tasha",
+      "instagram.com/tasha_lifts_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-009",
+    "lang": "en",
+    "category": "lingerie_shop",
+    "display_name": "Velvet & Thread",
+    "username": "velvet_thread_demo",
+    "headline": "Small-batch lingerie, sizes 28A–44H",
+    "bio": "Handmade in Leeds. Bra fitting appointments Tue–Sat. Returns within 30 days if unworn with tags. Questions: hello@example.co… sorry, hello@example.com",
+    "links": [
+      "example.com/velvetthread",
+      "instagram.com/velvet_thread_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-010",
+    "lang": "en",
+    "category": "dating_coach",
+    "display_name": "Marcus — dating coach",
+    "username": "marcus_dates_demo",
+    "headline": "Helping shy guys stop overthinking texts",
+    "bio": "I'm not a pickup artist. Honest profiles, better first dates, handling rejection like an adult. 1:1 sessions on video. I'll never ask you to send money to anyone you met online.",
+    "links": [
+      "example.com/marcuscoaching"
+    ]
+  },
+  {
+    "id": "v4-ph-en-011",
+    "lang": "en",
+    "category": "fancy_name",
+    "display_name": "𝓢𝓸𝓯𝓲𝓪 ✨",
+    "username": "sofia_sparkle_demo",
+    "headline": "",
+    "bio": "nail tech in training 💅 cats > people",
+    "links": []
+  },
+  {
+    "id": "v4-ph-en-012",
+    "lang": "en",
+    "category": "support_staff",
+    "display_name": "Ben @ HelpDesk",
+    "username": "ben_helpdesk_demo",
+    "headline": "Customer support, booking app",
+    "bio": "I work support for our booking app during EU hours. I can't see your password and will never ask for it or a card number in chat. Official help center below.",
+    "links": [
+      "example.com/help"
+    ]
+  },
+  {
+    "id": "v4-ph-en-013",
+    "lang": "en",
+    "category": "freelancer",
+    "display_name": "Tomás V.",
+    "username": "tomas_motion_demo",
+    "headline": "Motion designer / After Effects",
+    "bio": "Logo animations, explainer videos, lyric videos. DM for collabs or quotes. Payment via invoice, 50% upfront for new clients.",
+    "links": [
+      "example.com/tomasv/reel",
+      "example.com/tomasv/rates"
+    ]
+  },
+  {
+    "id": "v4-ph-en-014",
+    "lang": "en",
+    "category": "small_business",
+    "display_name": "Rosie's Bakery Bethnal Green",
+    "username": "rosies_bakery_demo",
+    "headline": "Sourdough, cardamom buns, birthday cakes",
+    "bio": "Cake orders 72h ahead. Call 020 7946 0000 or order online. We take card in shop.",
+    "links": [
+      "example.com/rosies/order"
+    ]
+  },
+  {
+    "id": "v4-ph-en-015",
+    "lang": "en",
+    "category": "crypto_dev",
+    "display_name": "0xMilo",
+    "username": "milo_rs_demo",
+    "headline": "rust | zk | sometimes sleeps",
+    "bio": "maintainer of a tiny merkle lib nobody uses lol. donations: BTC bc1q39tsr2jdcncmdzynfl36ez3p7hypy5ctkekm8x  ·  ETH 0x422f47c0849ddb7120c3e25eba76e24244cb118a — or just star the repo, same energy",
+    "links": [
+      "example.org/milo/merkle-lite"
+    ]
+  },
+  {
+    "id": "v4-ph-en-016",
+    "lang": "en",
+    "category": "ordinary_user",
+    "display_name": "Grandma Joan",
+    "username": "joan_knits_demo",
+    "headline": "",
+    "bio": "Retired teacher. My grandkids set this up. Hello!",
+    "links": []
+  },
+  {
+    "id": "v4-ph-en-017",
+    "lang": "en",
+    "category": "seller",
+    "display_name": "Kev sells sneakers",
+    "username": "kev_kicks_demo",
+    "headline": "Authentic only, receipts on request",
+    "bio": "Size 9-11 mostly. Meet in person at a police station lot or I ship with tracking. Cash App $kevkicks_demo or PayPal goods & services (buyer protection, I pay the fee).",
+    "links": [
+      "example.com/kevkicks/inventory"
+    ]
+  },
+  {
+    "id": "v4-ph-en-018",
+    "lang": "en",
+    "category": "recruiter",
+    "display_name": "Hannah — People Ops",
+    "username": "hannah_peopleops_demo",
+    "headline": "Hiring a part-time bookkeeper",
+    "bio": "Small family firm, 20h/week, hybrid in Dayton. Interview happens on a video call with me and the owner, cameras on. We don't do interviews over Telegram chat and we don't send checks before you start.",
+    "links": [
+      "example.com/jobs/bookkeeper"
+    ]
+  },
+  {
+    "id": "v4-ph-en-019",
+    "lang": "en",
+    "category": "artist",
+    "display_name": "Felix Okonkwo",
+    "username": "felix_paints_demo",
+    "headline": "Oil painter · Lagos → Berlin",
+    "bio": "Original works and prints. Studio visits by appointment. Prints ship worldwide via my shop.",
+    "links": [
+      "example.com/felixokonkwo/shop",
+      "instagram.com/felix_paints_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-020",
+    "lang": "en",
+    "category": "trader_educator",
+    "display_name": "Steph Charts",
+    "username": "steph_charts_demo",
+    "headline": "FX price action, London session",
+    "bio": "I teach how I journal and size positions. I lose often; risk is 0.5% per trade. Not advice. Free weekly breakdown, no 'VIP' group, no account management, don't DM me asking to trade for you.",
+    "links": [
+      "example.com/stephcharts/blog"
+    ]
+  },
+  {
+    "id": "v4-ph-en-021",
+    "lang": "en",
+    "category": "community_mod",
+    "display_name": "Kenji | Mod",
+    "username": "kenji_mod_demo",
+    "headline": "Volunteer mod, Solana NFT art collective",
+    "bio": "I'll never DM first. Real announcements only in the pinned channel. No mod will ever send you a 'mint link' privately.",
+    "links": [
+      "t.me/solart_collective_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-022",
+    "lang": "en",
+    "category": "coach",
+    "display_name": "Dr. Amira Haddad, PhD",
+    "username": "amira_mindset_demo",
+    "headline": "Licensed psychologist (CA) · burnout & ADHD",
+    "bio": "Not crisis support — in an emergency call your local emergency number. Telehealth sessions, sliding scale available.",
+    "links": [
+      "example.com/amirahaddad/booking"
+    ]
+  },
+  {
+    "id": "v4-ph-en-023",
+    "lang": "en",
+    "category": "lingerie_shop",
+    "display_name": "Peach Fuzz Intimates",
+    "username": "peachfuzz_demo",
+    "headline": "Body-positive underwear & sleepwear",
+    "bio": "Plus sizes are our core, not an afterthought. Free shipping over $60. Customer care Mon–Fri: +1 555-0163.",
+    "links": [
+      "example.com/peachfuzz",
+      "wa.me/15550163"
+    ]
+  },
+  {
+    "id": "v4-ph-en-024",
+    "lang": "en",
+    "category": "fancy_name",
+    "display_name": "✅ Ahmed Karimi",
+    "username": "ahmed_k_demo",
+    "headline": "",
+    "bio": "The check is a joke my brother added. I'm not verified anything. I fix bikes.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-en-025",
+    "lang": "en",
+    "category": "support_staff",
+    "display_name": "Ops Team — Night Shift",
+    "username": "nightshift_ops_demo",
+    "headline": "Ticketing support for a coworking space",
+    "bio": "Door access issues after 10pm? Message here. We'll ask for your member number, never your bank login.",
+    "links": [
+      "example.com/cowork/support",
+      "t.me/nightshift_ops_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-026",
+    "lang": "en",
+    "category": "freelancer",
+    "display_name": "Wren",
+    "username": "wren_writes_demo",
+    "headline": "Ghostwriter, newsletters & LinkedIn posts",
+    "bio": "B2B SaaS mostly. Rates from $400/month. Paypal.me works for small one-offs: paypal.me/wren_demo",
+    "links": [
+      "paypal.me/wren_demo",
+      "example.com/wren"
+    ]
+  },
+  {
+    "id": "v4-ph-en-027",
+    "lang": "en",
+    "category": "small_business",
+    "display_name": "Lucky Paws Grooming",
+    "username": "luckypaws_demo",
+    "headline": "Mobile dog grooming, north suburbs",
+    "bio": "Text to book: +1 555-0129. We come to you. Zelle or card accepted.",
+    "links": [
+      "wa.me/15550129"
+    ]
+  },
+  {
+    "id": "v4-ph-en-028",
+    "lang": "en",
+    "category": "dating_coach",
+    "display_name": "Ellie Park",
+    "username": "ellie_matchmaker_demo",
+    "headline": "Matchmaker & dating coach for busy professionals",
+    "bio": "Profile photo reviews, conversation coaching, safety-first first dates. If a match asks you about crypto investing in week one, unmatch. That's free advice 😉",
+    "links": [
+      "example.com/elliepark",
+      "instagram.com/ellie_matchmaker_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-029",
+    "lang": "en",
+    "category": "ordinary_user",
+    "display_name": "mike from accounting",
+    "username": "mike_acct_demo",
+    "headline": "spreadsheet guy",
+    "bio": "here for the memes and the fantasy football group",
+    "links": [
+      "wa.me/15550184"
+    ]
+  },
+  {
+    "id": "v4-ph-en-030",
+    "lang": "en",
+    "category": "crypto_dev",
+    "display_name": "Ana | wallet UX",
+    "username": "ana_walletux_demo",
+    "headline": "Designer at an open-source wallet",
+    "bio": "Making seed phrase backups less terrifying. Never type your seed into a website. Never. Not even mine.",
+    "links": [
+      "example.org/ana/talks",
+      "t.me/ana_walletux_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-031",
+    "lang": "en",
+    "category": "seller",
+    "display_name": "Two Kids & A Garage Sale",
+    "username": "garage_sale_demo",
+    "headline": "Moving sale this weekend!",
+    "bio": "Crib, stroller, IKEA shelves, kids' bikes. Everything must go. Cash or Venmo @venmo_twokids_demo, pickup only, address sent when you confirm.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-en-032",
+    "lang": "en",
+    "category": "recruiter",
+    "display_name": "Sam Oyelaran",
+    "username": "sam_recruits_demo",
+    "headline": "Agency recruiter — healthcare",
+    "bio": "Hiring RNs and CNAs in Ohio & Kentucky. #hiring DM me! Sign-on bonuses are paid by the hospital after 90 days, written in your offer letter. You never pay me anything.",
+    "links": [
+      "example.com/samoyelaran",
+      "t.me/sam_recruits_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-033",
+    "lang": "en",
+    "category": "artist",
+    "display_name": "loop.dee",
+    "username": "loopdee_demo",
+    "headline": "lofi beats + bad puns",
+    "bio": "new tape every month. if you wanna support: ko-fi below or stream it, both help. DM for collabs (vocals especially)",
+    "links": [
+      "example.com/kofi/loopdee",
+      "example.com/loopdee/tapes"
+    ]
+  },
+  {
+    "id": "v4-ph-en-034",
+    "lang": "en",
+    "category": "trader_educator",
+    "display_name": "Bryce @ Swing Notes",
+    "username": "bryce_swing_demo",
+    "headline": "Swing trading small caps, 6 yrs",
+    "bio": "YTD +11.4% after a terrible March. Screenshots are real but past results mean nothing for you. Educational only. I'm not licensed to give personal advice.",
+    "links": [
+      "example.com/swingnotes"
+    ]
+  },
+  {
+    "id": "v4-ph-en-035",
+    "lang": "en",
+    "category": "community_mod",
+    "display_name": "Admin — Bitcoin Meetup Lisbon",
+    "username": "btc_lisbon_admin_demo",
+    "headline": "Monthly meetup, first Thursday",
+    "bio": "Organizers never DM first, never sell tokens, never ask for keys. Event info only via the group description.",
+    "links": [
+      "example.com/btclisbon"
+    ]
+  },
+  {
+    "id": "v4-ph-en-036",
+    "lang": "en",
+    "category": "coach",
+    "display_name": "Nate Running Club",
+    "username": "nate_runs_demo",
+    "headline": "Couch to 10K, all paces welcome",
+    "bio": "Group runs Sat 7am. Personal plans $40/month, cancel anytime.",
+    "links": [
+      "example.com/nateruns/plans",
+      "t.me/nate_runs_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-037",
+    "lang": "en",
+    "category": "fancy_name",
+    "display_name": "🌸 мariko 🌸",
+    "username": "mariko_blossom_demo",
+    "headline": "",
+    "bio": "J-pop, ramen, too many houseplants",
+    "links": []
+  },
+  {
+    "id": "v4-ph-en-038",
+    "lang": "en",
+    "category": "support_staff",
+    "display_name": "Ivy | Community Support",
+    "username": "ivy_support_demo",
+    "headline": "Support lead for an indie game studio",
+    "bio": "Bug reports go to the form below. I'll never ask for your account password, and refunds go through the store you bought from, not through me.",
+    "links": [
+      "example.com/studio/bugs"
+    ]
+  },
+  {
+    "id": "v4-ph-en-039",
+    "lang": "en",
+    "category": "freelancer",
+    "display_name": "Dmitri K.",
+    "username": "dmitri_dev_demo",
+    "headline": "Freelance React/Node dev",
+    "bio": "Available Jan. Hourly or fixed-price. I invoice through a freelance platform or bank transfer: GB82 WEST 1234 5698 7654 32 (UK clients).",
+    "links": [
+      "example.com/dmitrik"
+    ]
+  },
+  {
+    "id": "v4-ph-en-040",
+    "lang": "en",
+    "category": "small_business",
+    "display_name": "Corner Cobbler",
+    "username": "corner_cobbler_demo",
+    "headline": "Shoe & leather repair since 1987",
+    "bio": "Walk-ins welcome. Key cutting too.",
+    "links": [
+      "instagram.com/corner_cobbler_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-041",
+    "lang": "en",
+    "category": "lingerie_shop",
+    "display_name": "Midnight Lace Boutique",
+    "username": "midnightlace_demo",
+    "headline": "18+ | lingerie, robes, bridal sets",
+    "bio": "Adults only. Discreet packaging. Bridal fittings by appointment. We don't sell anything else, don't ask 😅",
+    "links": [
+      "example.com/midnightlace"
+    ]
+  },
+  {
+    "id": "v4-ph-en-042",
+    "lang": "en",
+    "category": "dating_coach",
+    "display_name": "Theo — Second Date Club",
+    "username": "theo_seconddate_demo",
+    "headline": "Dating coach for divorced dads",
+    "bio": "Getting back out there after 15 years is weird. Group calls every other Tuesday. Book a free chat first.",
+    "links": [
+      "example.com/seconddateclub/book"
+    ]
+  },
+  {
+    "id": "v4-ph-en-043",
+    "lang": "en",
+    "category": "ordinary_user",
+    "display_name": "Chris",
+    "username": "chris_77_demo",
+    "headline": "",
+    "bio": "Dad, bad golfer.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-en-044",
+    "lang": "en",
+    "category": "crypto_dev",
+    "display_name": "Yusuf — indexer guy",
+    "username": "yusuf_indexer_demo",
+    "headline": "Building data tooling for EVM chains",
+    "bio": "If my scripts saved you time, a coffee is welcome: USDT (TRC20) TECXgeFKPKZdkRk2vCryR35DyWXqV9eyV1 or ETH 0x7520c8df6526a034e1f36b3ec61289e4b570da70. Code is MIT, no token, no airdrop, ever.",
+    "links": [
+      "example.org/yusuf/indexer",
+      "instagram.com/yusuf_indexer_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-045",
+    "lang": "en",
+    "category": "seller",
+    "display_name": "Vintage Vinyl Vic",
+    "username": "vic_vinyl_demo",
+    "headline": "Records, turntables, tapes",
+    "bio": "Shipping in the US only, media mail. Payments: PayPal or Zelle. Call or text +1 555-0181 after 5pm.",
+    "links": [
+      "example.com/vicvinyl/list",
+      "wa.me/15550181"
+    ]
+  },
+  {
+    "id": "v4-ph-en-046",
+    "lang": "en",
+    "category": "recruiter",
+    "display_name": "Talent @ Brightline Agency",
+    "username": "brightline_talent_demo",
+    "headline": "Hiring: Customer success (EN/ES)",
+    "bio": "Remote within LATAM, USD salary, contract via a registered employer-of-record. Apply via the link. Interviews are video calls with our team.",
+    "links": [
+      "example.com/brightline/jobs"
+    ]
+  },
+  {
+    "id": "v4-ph-en-047",
+    "lang": "en",
+    "category": "artist",
+    "display_name": "Aiyana Tattoos",
+    "username": "aiyana_ink_demo",
+    "headline": "Fine line & botanical tattoo artist",
+    "bio": "Books open the 1st of each month. $100 deposit via the booking form, applied to your tattoo.",
+    "links": [
+      "example.com/aiyana/booking",
+      "instagram.com/aiyana_ink_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-048",
+    "lang": "en",
+    "category": "community_mod",
+    "display_name": "Ravi (he/him) mod",
+    "username": "ravi_mod_demo",
+    "headline": "Mod — r/homelab-style Discord",
+    "bio": "Selling servers in #marketplace? Use the escrow thread. Mods don't DM first and won't hold funds.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-en-049",
+    "lang": "en",
+    "category": "coach",
+    "display_name": "Bea Life Coaching",
+    "username": "bea_coaching_demo",
+    "headline": "Career pivots in your 30s",
+    "bio": "1:1 coaching + monthly group sessions. First call free. DM me or book below ✨",
+    "links": [
+      "example.com/bea/book",
+      "t.me/bea_coaching_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-050",
+    "lang": "en",
+    "category": "fancy_name",
+    "display_name": "Ｋａｉ　ＳＴＵＤＩＯ",
+    "username": "kai_studio_demo",
+    "headline": "photography",
+    "bio": "portraits & weddings in Seattle",
+    "links": [
+      "example.com/kaistudio"
+    ]
+  },
+  {
+    "id": "v4-ph-en-051",
+    "lang": "en",
+    "category": "trader_educator",
+    "display_name": "Gemma Lowe, CFA",
+    "username": "gemma_macro_demo",
+    "headline": "Macro notes, weekly",
+    "bio": "I write about rates and FX. Charts, not calls. Nothing here is a recommendation to buy or sell anything. I don't offer accounts, signals or 'guaranteed' anything.",
+    "links": [
+      "example.com/gemmalowe/notes"
+    ]
+  },
+  {
+    "id": "v4-ph-en-052",
+    "lang": "en",
+    "category": "support_staff",
+    "display_name": "Desk — Apartment Leasing Office",
+    "username": "leasing_desk_demo",
+    "headline": "Leasing office for Maple Court Apts",
+    "bio": "Maintenance requests via the portal only. Rent is NEVER paid by gift card or crypto; if someone asks, it's not us. Office: +1 555-0104.",
+    "links": [
+      "example.com/maplecourt/portal"
+    ]
+  },
+  {
+    "id": "v4-ph-en-053",
+    "lang": "en",
+    "category": "freelancer",
+    "display_name": "Lucía M.",
+    "username": "lucia_translates_demo",
+    "headline": "EN↔ES translator, legal & medical",
+    "bio": "ATA member. Quotes in 24h. Wise or bank transfer.",
+    "links": [
+      "example.com/luciam",
+      "instagram.com/lucia_translates_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-054",
+    "lang": "en",
+    "category": "small_business",
+    "display_name": "Hoang Pho House",
+    "username": "hoang_pho_demo",
+    "headline": "Family pho since 2004",
+    "bio": "Open 10–9, closed Mondays. Catering for 20+ people: call +1 555-0148.",
+    "links": [
+      "example.com/hoangpho/menu"
+    ]
+  },
+  {
+    "id": "v4-ph-en-055",
+    "lang": "en",
+    "category": "ordinary_user",
+    "display_name": "jess",
+    "username": "jess_xo_demo",
+    "headline": "",
+    "bio": "nursing student, perpetually tired 😴",
+    "links": []
+  },
+  {
+    "id": "v4-ph-en-056",
+    "lang": "en",
+    "category": "crypto_dev",
+    "display_name": "Hal Finney fan acct",
+    "username": "hal_fan_demo",
+    "headline": "node runner since 2014",
+    "bio": "Run your own node. Verify, don't trust. I don't sell courses, I don't have a coin. BTC tip if you want: bc1qs4d0cs8egt5rgsjzzhwtunjdjd445vpngvah8l",
+    "links": [
+      "wa.me/15550187"
+    ]
+  },
+  {
+    "id": "v4-ph-en-057",
+    "lang": "en",
+    "category": "seller",
+    "display_name": "Moms Swap Shop Admin",
+    "username": "momswap_demo",
+    "headline": "Kids clothes swap, Phoenix",
+    "bio": "Free swaps every month. Some stuff for sale, Venmo or cash only. No shipping, no 'friends & family' to strangers, keep yourself safe.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-en-058",
+    "lang": "en",
+    "category": "recruiter",
+    "display_name": "Priyanka — hiring!",
+    "username": "priyanka_hr_demo",
+    "headline": "We're hiring 3 QA testers 🚀",
+    "bio": "Full-time, onsite in Pune. Interview: online test + 2 rounds. Zero fees at any stage. DM me for the referral link or apply on our careers page.",
+    "links": [
+      "example.com/careers/qa",
+      "wa.me/15550180"
+    ]
+  },
+  {
+    "id": "v4-ph-en-059",
+    "lang": "en",
+    "category": "artist",
+    "display_name": "Ms. Clay",
+    "username": "msclay_demo",
+    "headline": "Ceramics, mugs that hold too much coffee",
+    "bio": "Shop updates every other Friday. Tip jar for my kiln fund lol 👉",
+    "links": [
+      "example.com/kofi/msclay",
+      "example.com/msclay/shop",
+      "t.me/msclay_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-060",
+    "lang": "en",
+    "category": "lingerie_shop",
+    "display_name": "Satin Hour",
+    "username": "satinhour_demo",
+    "headline": "Silk sleepwear & bralettes",
+    "bio": "Ethically made, OEKO-TEX fabrics. Wholesale enquiries: trade@example.com",
+    "links": [
+      "example.com/satinhour"
+    ]
+  },
+  {
+    "id": "v4-ph-en-061",
+    "lang": "en",
+    "category": "dating_coach",
+    "display_name": "Coach Dee 💕",
+    "username": "coachdee_love_demo",
+    "headline": "Women's dating confidence coach",
+    "bio": "Red flags 101 every Sunday live. Book a session below. I'll never ask you to buy crypto, gift cards or 'invest together'. Anyone who does on a dating app is a scammer.",
+    "links": [
+      "example.com/coachdee",
+      "instagram.com/coachdee_love_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-062",
+    "lang": "en",
+    "category": "fancy_name",
+    "display_name": "ⓜⓐⓡⓒⓤⓢ",
+    "username": "marcus_bubble_demo",
+    "headline": "",
+    "bio": "",
+    "links": []
+  },
+  {
+    "id": "v4-ph-en-063",
+    "lang": "en",
+    "category": "community_mod",
+    "display_name": "Olu — Admin",
+    "username": "olu_admin_demo",
+    "headline": "Admin of Lagos Devs group",
+    "bio": "I don't DM first. Job posts must include company name + salary range or they get removed. Report spam with /report.",
+    "links": [
+      "t.me/lagosdevs_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-064",
+    "lang": "en",
+    "category": "coach",
+    "display_name": "Mike Yoga & Mobility",
+    "username": "mike_mobility_demo",
+    "headline": "Mobility for desk workers",
+    "bio": "15-min routines, free on the blog. Private sessions bookable.",
+    "links": [
+      "example.com/mikemobility/book"
+    ]
+  },
+  {
+    "id": "v4-ph-en-065",
+    "lang": "en",
+    "category": "support_staff",
+    "display_name": "Carla — Store Support",
+    "username": "carla_store_demo",
+    "headline": "Online shop support (shoes)",
+    "bio": "Order issues? Give me your order number (starts with SH-). I never need your card details. Refunds go back to the original payment method.",
+    "links": [
+      "example.com/shoes/help",
+      "wa.me/15550125"
+    ]
+  },
+  {
+    "id": "v4-ph-en-066",
+    "lang": "en",
+    "category": "freelancer",
+    "display_name": "Big Pete Builds",
+    "username": "bigpete_handy_demo",
+    "headline": "Handyman · drywall, decks, TV mounting",
+    "bio": "Licensed & insured. Free estimates. Call/text +1 555-0172. Venmo/Cash App/check.",
+    "links": [
+      "wa.me/15550172"
+    ]
+  },
+  {
+    "id": "v4-ph-en-067",
+    "lang": "en",
+    "category": "small_business",
+    "display_name": "Golden Hour Florals",
+    "username": "goldenhour_flowers_demo",
+    "headline": "Wedding & event florist",
+    "bio": "Booking 2027 weddings now. Consult fee credited to your order.",
+    "links": [
+      "example.com/goldenhour",
+      "instagram.com/goldenhour_flowers_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-068",
+    "lang": "en",
+    "category": "ordinary_user",
+    "display_name": "Tony B",
+    "username": "tonyb_demo",
+    "headline": "Mets fan. Suffering.",
+    "bio": "",
+    "links": []
+  },
+  {
+    "id": "v4-ph-en-069",
+    "lang": "en",
+    "category": "crypto_dev",
+    "display_name": "kat (protocol eng)",
+    "username": "kat_protocol_demo",
+    "headline": "consensus nerd",
+    "bio": "talks + papers below. not giving away any ETH, the account impersonating me is fake, please report it.",
+    "links": [
+      "example.org/kat/papers"
+    ]
+  },
+  {
+    "id": "v4-ph-en-070",
+    "lang": "en",
+    "category": "trader_educator",
+    "display_name": "Futures Fred",
+    "username": "futures_fred_demo",
+    "headline": "ES & NQ day trading education",
+    "bio": "Last week: -$1,210. Week before: +$2,050. That's trading. I teach risk management, not get-rich. Paid course is $79 one time, refund in 14 days, no upsells.",
+    "links": [
+      "example.com/futuresfred/course"
+    ]
+  },
+  {
+    "id": "v4-ph-en-071",
+    "lang": "en",
+    "category": "seller",
+    "display_name": "Ashley's Closet",
+    "username": "ashley_closet_demo",
+    "headline": "Reselling my wardrobe, sizes S/M",
+    "bio": "Poshmark-style but here lol. PayPal goods&services only: paypal.me/ashleycloset_demo. Ships in 2 days.",
+    "links": [
+      "paypal.me/ashleycloset_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-072",
+    "lang": "en",
+    "category": "recruiter",
+    "display_name": "Tech Recruiter Mo",
+    "username": "mo_techrec_demo",
+    "headline": "Hiring Senior SREs — EU remote",
+    "bio": "€85–105k depending on location. Process: 30-min call, technical chat, take-home (max 3h, paid). I'm on LinkedIn too, ask me to verify.",
+    "links": [
+      "example.com/mo/roles"
+    ]
+  },
+  {
+    "id": "v4-ph-en-073",
+    "lang": "en",
+    "category": "artist",
+    "display_name": "Nightjar Comics",
+    "username": "nightjar_comics_demo",
+    "headline": "Webcomic every Tuesday",
+    "bio": "Patreon-style support page below. Prints at conventions. DM for collabs with other webcomics!",
+    "links": [
+      "example.com/nightjar/support",
+      "example.com/nightjar/read",
+      "wa.me/15550107"
+    ]
+  },
+  {
+    "id": "v4-ph-en-074",
+    "lang": "en",
+    "category": "lingerie_shop",
+    "display_name": "Hush Boutique (18+)",
+    "username": "hush_boutique_demo",
+    "headline": "Lingerie & adult wellness store",
+    "bio": "Licensed retail store, adults only, ID checked at the door. Online orders ship in plain boxes. Staff can help with sizing by chat during opening hours.",
+    "links": [
+      "example.com/hushboutique",
+      "instagram.com/hush_boutique_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-075",
+    "lang": "en",
+    "category": "dating_coach",
+    "display_name": "Rafael Dating Lab",
+    "username": "rafael_datinglab_demo",
+    "headline": "Profile reviews & photo tips",
+    "bio": "Bad photos kill good profiles. $49 for a written review in 3 days.",
+    "links": [
+      "example.com/datinglab"
+    ]
+  },
+  {
+    "id": "v4-ph-en-076",
+    "lang": "en",
+    "category": "fancy_name",
+    "display_name": "★彡 Lily 彡★",
+    "username": "lily_star_demo",
+    "headline": "",
+    "bio": "cosplay, anime, boba",
+    "links": [
+      "instagram.com/lily_star_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-077",
+    "lang": "en",
+    "category": "community_mod",
+    "display_name": "Marta | Moderation",
+    "username": "marta_mod_demo",
+    "headline": "Mod — DeFi yield discussion group",
+    "bio": "We discuss, we don't shill. Anyone promising fixed daily % gets banned. Mods: never DM first, never ask for wallet connections.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-en-078",
+    "lang": "en",
+    "category": "coach",
+    "display_name": "Kofi Nutrition",
+    "username": "kofi_nutrition_demo",
+    "headline": "Registered dietitian",
+    "bio": "Evidence-based. No detox teas, no supplements to sell. Insurance accepted in NY.",
+    "links": [
+      "example.com/kofinutrition/book",
+      "instagram.com/kofi_nutrition_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-079",
+    "lang": "en",
+    "category": "support_staff",
+    "display_name": "Ticket Bot Human Backup 🙃",
+    "username": "helpdesk_human_demo",
+    "headline": "Real person behind the support bot",
+    "bio": "When the bot can't help, I can. I'll only ever contact you inside your existing ticket thread.",
+    "links": [
+      "instagram.com/helpdesk_human_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-080",
+    "lang": "en",
+    "category": "freelancer",
+    "display_name": "Nora Edits",
+    "username": "nora_edits_demo",
+    "headline": "Video editor for YouTubers",
+    "bio": "Fast turnaround, 2 revisions included. DM for collabs or rates. PayPal or Wise.",
+    "links": [
+      "example.com/noraedits"
+    ]
+  },
+  {
+    "id": "v4-ph-en-081",
+    "lang": "en",
+    "category": "small_business",
+    "display_name": "Rizzo's Auto",
+    "username": "rizzos_auto_demo",
+    "headline": "Brakes, oil, inspections",
+    "bio": "Mon–Sat 8–6. +1 555-0190. Free tire rotation with oil change this month.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-en-082",
+    "lang": "en",
+    "category": "ordinary_user",
+    "display_name": "Bianca 🌻",
+    "username": "bianca_sun_demo",
+    "headline": "",
+    "bio": "Mom of 3, coffee of many",
+    "links": []
+  },
+  {
+    "id": "v4-ph-en-083",
+    "lang": "en",
+    "category": "crypto_dev",
+    "display_name": "devnull.sol",
+    "username": "devnull_sol_demo",
+    "headline": "Anchor programs, Solana",
+    "bio": "Open to audits Q1. SOL tips: ArEYeYp9PkR5MT2vgSGaA8LpUnpyE939Q34FLGzgVirP. Don't trust random 'devs' in your DMs — that includes people pretending to be me.",
+    "links": [
+      "example.org/devnull"
+    ]
+  },
+  {
+    "id": "v4-ph-en-084",
+    "lang": "en",
+    "category": "seller",
+    "display_name": "Garden Eggs Farm",
+    "username": "gardeneggs_demo",
+    "headline": "Free-range eggs, honey, jam",
+    "bio": "$6 a dozen. Honor box at the gate, or Venmo @venmo_gardeneggs_demo. Text +1 555-0133 for bulk.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-en-085",
+    "lang": "en",
+    "category": "recruiter",
+    "display_name": "Kelly — Seasonal Hiring",
+    "username": "kelly_seasonal_demo",
+    "headline": "Warehouse jobs, holiday season",
+    "bio": "Hiring pickers/packers, $19/hr, overtime available. In-person orientation required. We never ask you to pay for uniforms or equipment.",
+    "links": [
+      "example.com/jobs/seasonal"
+    ]
+  },
+  {
+    "id": "v4-ph-en-086",
+    "lang": "en",
+    "category": "artist",
+    "display_name": "Zara Quill",
+    "username": "zaraquill_demo",
+    "headline": "Calligraphy + wedding stationery",
+    "bio": "Custom invites, place cards. Etsy-style shop + custom requests via email.",
+    "links": [
+      "example.com/zaraquill",
+      "t.me/zaraquill_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-087",
+    "lang": "en",
+    "category": "trader_educator",
+    "display_name": "Crypto Carla (education)",
+    "username": "carla_charts_demo",
+    "headline": "Bitcoin cycles, on-chain basics",
+    "bio": "I'm long BTC and I say so. I lost money in 2022. I teach how to read charts and protect yourself from scams. No signals, no managed accounts, no 'mentor' who'll trade for you.",
+    "links": [
+      "example.com/carla/learn",
+      "t.me/carla_charts_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-088",
+    "lang": "en",
+    "category": "lingerie_shop",
+    "display_name": "Curvy Comfort Co.",
+    "username": "curvycomfort_demo",
+    "headline": "Shapewear & everyday bras",
+    "bio": "Size inclusive. 60-day fit guarantee. Live chat 9-5 EST.",
+    "links": [
+      "example.com/curvycomfort",
+      "t.me/curvycomfort_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-089",
+    "lang": "en",
+    "category": "dating_coach",
+    "display_name": "Ava & Josh, Couples Coaches",
+    "username": "avajosh_couples_demo",
+    "headline": "Married 12 yrs, coaching couples",
+    "bio": "Communication workshops, online and in Austin. Not therapy; we'll refer you if you need that.",
+    "links": [
+      "example.com/avajosh"
+    ]
+  },
+  {
+    "id": "v4-ph-en-090",
+    "lang": "en",
+    "category": "fancy_name",
+    "display_name": "꧁ Dani ꧂",
+    "username": "dani_frame_demo",
+    "headline": "",
+    "bio": "gamer. valorant mostly. dont ask for boosting",
+    "links": []
+  },
+  {
+    "id": "v4-ph-en-091",
+    "lang": "en",
+    "category": "community_mod",
+    "display_name": "Ethereum Study Group — Mod",
+    "username": "eth_studygroup_mod_demo",
+    "headline": "Weekly reading of EIPs",
+    "bio": "No price talk, no shilling. If someone DMs you claiming to be from 'support', they are not. Our only links are in the pinned message.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-en-092",
+    "lang": "en",
+    "category": "coach",
+    "display_name": "Pastor Gary (counseling)",
+    "username": "pastor_gary_demo",
+    "headline": "Free pre-marital counseling",
+    "bio": "For members of our church community. Sessions in person at the church office.",
+    "links": [
+      "example.org/gracechurch"
+    ]
+  },
+  {
+    "id": "v4-ph-en-093",
+    "lang": "en",
+    "category": "support_staff",
+    "display_name": "Library Help Desk",
+    "username": "library_help_demo",
+    "headline": "Public library digital services",
+    "bio": "Card renewal, e-book app login help. We'll never charge you for a library card.",
+    "links": [
+      "example.org/library/help"
+    ]
+  },
+  {
+    "id": "v4-ph-en-094",
+    "lang": "en",
+    "category": "freelancer",
+    "display_name": "Sana Bookkeeping",
+    "username": "sana_books_demo",
+    "headline": "QuickBooks bookkeeping for small biz",
+    "bio": "Monthly packages from $150. Free 30 min consult.",
+    "links": [
+      "example.com/sanabooks"
+    ]
+  },
+  {
+    "id": "v4-ph-en-095",
+    "lang": "en",
+    "category": "small_business",
+    "display_name": "The Sock Drawer",
+    "username": "sockdrawer_demo",
+    "headline": "Fun socks, gift boxes",
+    "bio": "Online only. Free shipping over $35.",
+    "links": [
+      "example.com/sockdrawer"
+    ]
+  },
+  {
+    "id": "v4-ph-en-096",
+    "lang": "en",
+    "category": "ordinary_user",
+    "display_name": "Old Man Ray",
+    "username": "oldmanray_demo",
+    "headline": "Vietnam vet. Grandpa. Fishing.",
+    "bio": "Don't send me chain messages.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-en-097",
+    "lang": "en",
+    "category": "seller",
+    "display_name": "PS5 for sale (local)",
+    "username": "ps5_local_demo",
+    "headline": "",
+    "bio": "Barely used, 2 controllers. $380 firm, cash in person only. Not shipping, sorry scammers 🙂",
+    "links": []
+  },
+  {
+    "id": "v4-ph-en-098",
+    "lang": "en",
+    "category": "fancy_name",
+    "display_name": "𝕽𝖔𝖒𝖆𝖓 ⚡",
+    "username": "roman_bolt_demo",
+    "headline": "",
+    "bio": "barber • fades • appointments in bio",
+    "links": [
+      "example.com/book/roman"
+    ]
+  },
+  {
+    "id": "v4-ph-en-099",
+    "lang": "en",
+    "category": "support_staff",
+    "display_name": "Jamal — IT helpdesk",
+    "username": "jamal_it_demo",
+    "headline": "IT support at a mid-size school district",
+    "bio": "Password resets happen in person or through the staff portal. I will never text you asking for your MFA code.",
+    "links": [
+      "example.org/district/it",
+      "t.me/jamal_it_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-en-100",
+    "lang": "en",
+    "category": "small_business",
+    "display_name": "Sunrise Laundromat",
+    "username": "sunrise_laundry_demo",
+    "headline": "Wash & fold, same day",
+    "bio": "Drop off before 10am, pick up by 6. Card, cash, Apple Pay.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-es-001",
+    "lang": "es",
+    "category": "seller",
+    "display_name": "Muebles Paco",
+    "username": "muebles_paco_demo",
+    "headline": "Muebles de segunda mano, Valencia",
+    "bio": "Recogida en Benimaclet. Pago en mano o Bizum al +34 600 000 000 cuando veas el mueble. No envío.",
+    "links": [
+      "wa.me/15550106"
+    ]
+  },
+  {
+    "id": "v4-ph-es-002",
+    "lang": "es",
+    "category": "crypto_dev",
+    "display_name": "Iván | dev web3",
+    "username": "ivan_web3_demo",
+    "headline": "Contratos en Solidity y Rust",
+    "bio": "Escribo tutoriales en español sobre auditoría. Si te sirvieron, propina en ETH: 0x8e48719dc4c67726b09c786047b74d727f73ca9b. Sin token, sin preventa, sin grupo VIP.",
+    "links": [
+      "example.com/ivan/tutoriales"
+    ]
+  },
+  {
+    "id": "v4-ph-es-003",
+    "lang": "es",
+    "category": "ordinary_user",
+    "display_name": "Maite",
+    "username": "maite_r_demo",
+    "headline": "",
+    "bio": "",
+    "links": []
+  },
+  {
+    "id": "v4-ph-es-004",
+    "lang": "es",
+    "category": "recruiter",
+    "display_name": "Laura — RRHH",
+    "username": "laura_rrhh_demo",
+    "headline": "¡Estamos contratando! Atención al cliente",
+    "bio": "Puestos en Madrid, presencial, 1.400€ brutos/mes + turnos. Entrevista en oficina. Nunca pedimos dinero para cursos ni material. Escríbeme por DM o aplica en la web.",
+    "links": [
+      "example.com/empleo/atencion-cliente"
+    ]
+  },
+  {
+    "id": "v4-ph-es-005",
+    "lang": "es",
+    "category": "artist",
+    "display_name": "Carmen Tinta",
+    "username": "carmen_tinta_demo",
+    "headline": "Ilustradora · acuarela y gatos",
+    "bio": "Encargos abiertos en enero. Si quieres apoyarme: bote de propinas aquí abajo 💛 Gracias de verdad.",
+    "links": [
+      "example.com/kofi/carmentinta",
+      "instagram.com/carmen_tinta_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-es-006",
+    "lang": "es",
+    "category": "trader_educator",
+    "display_name": "Andrés Bolsa Clara",
+    "username": "andres_bolsa_demo",
+    "headline": "Educación financiera sin humo",
+    "bio": "Publico mis operaciones, también las malas (octubre: -6%). No es asesoramiento. No gestiono dinero de nadie. Si alguien te escribe en mi nombre ofreciendo rentabilidades, es falso.",
+    "links": [
+      "example.com/bolsaclara"
+    ]
+  },
+  {
+    "id": "v4-ph-es-007",
+    "lang": "es",
+    "category": "community_mod",
+    "display_name": "Sergio | Moderador",
+    "username": "sergio_mod_demo",
+    "headline": "Mod del grupo Cripto Bogotá",
+    "bio": "Los admins NUNCA escribimos primero por privado. Nadie del equipo te pedirá tu frase semilla. Reporta y bloquea.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-es-008",
+    "lang": "es",
+    "category": "coach",
+    "display_name": "Coach Vale Fit",
+    "username": "vale_fit_demo",
+    "headline": "Entrenadora personal online",
+    "bio": "Planes de fuerza para principiantes. Primera llamada gratis, reserva aquí 👇",
+    "links": [
+      "example.com/valefit/reservas"
+    ]
+  },
+  {
+    "id": "v4-ph-es-009",
+    "lang": "es",
+    "category": "lingerie_shop",
+    "display_name": "Encaje Rosa",
+    "username": "encaje_rosa_demo",
+    "headline": "Lencería artesanal hecha en Sevilla",
+    "bio": "Tallas de la 85A a la 110F. Envíos discretos a toda España. Cambios en 30 días.",
+    "links": [
+      "example.com/encajerosa"
+    ]
+  },
+  {
+    "id": "v4-ph-es-010",
+    "lang": "es",
+    "category": "dating_coach",
+    "display_name": "Diego — coach de citas",
+    "username": "diego_citas_demo",
+    "headline": "Ayudo a tímidos a ligar sin trucos baratos",
+    "bio": "Sesiones por videollamada. Honestidad > técnicas. Si un match te habla de invertir en cripto, huye.",
+    "links": [
+      "example.com/diegocitas"
+    ]
+  },
+  {
+    "id": "v4-ph-es-011",
+    "lang": "es",
+    "category": "fancy_name",
+    "display_name": "✨𝓛𝓾𝓬𝓲𝓪✨",
+    "username": "lucia_brillo_demo",
+    "headline": "",
+    "bio": "estudiante de enfermería 💉 + café",
+    "links": [
+      "instagram.com/lucia_brillo_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-es-012",
+    "lang": "es",
+    "category": "support_staff",
+    "display_name": "Soporte Pedidos — Raúl",
+    "username": "raul_soporte_demo",
+    "headline": "Atención al cliente tienda online",
+    "bio": "Dame tu número de pedido (empieza por PD-). Nunca te pediré la tarjeta ni contraseñas por chat.",
+    "links": [
+      "example.com/ayuda"
+    ]
+  },
+  {
+    "id": "v4-ph-es-013",
+    "lang": "es",
+    "category": "freelancer",
+    "display_name": "Pablo Diseño",
+    "username": "pablo_diseno_demo",
+    "headline": "Diseñador gráfico freelance",
+    "bio": "Logos, branding, redes. DM para colabs o presupuestos. Factura con IVA, 50% por adelantado.",
+    "links": [
+      "example.com/pablodiseno"
+    ]
+  },
+  {
+    "id": "v4-ph-es-014",
+    "lang": "es",
+    "category": "small_business",
+    "display_name": "Panadería La Espiga",
+    "username": "laespiga_demo",
+    "headline": "Pan de masa madre en Zaragoza",
+    "bio": "Encargos de roscón hasta el 4 de enero. Llama al 976 000 000.",
+    "links": [
+      "example.com/laespiga"
+    ]
+  },
+  {
+    "id": "v4-ph-es-015",
+    "lang": "es",
+    "category": "seller",
+    "display_name": "Vendo bici MTB",
+    "username": "bici_mtb_demo",
+    "headline": "",
+    "bio": "Talla M, poco uso, 350€. Solo en mano en Getafe, puedes probarla. Bizum o efectivo.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-es-016",
+    "lang": "es",
+    "category": "crypto_dev",
+    "display_name": "nachito.eth",
+    "username": "nachito_eth_demo",
+    "headline": "node operator, Buenos Aires",
+    "bio": "corro un nodo de bitcoin en casa jaja. propinas btc: bc1qwl3x9w86ahxruepnn45ph5zdste2nxwsvkr37k — o mejor, corré tu propio nodo",
+    "links": []
+  },
+  {
+    "id": "v4-ph-es-017",
+    "lang": "es",
+    "category": "ordinary_user",
+    "display_name": "Don Ernesto",
+    "username": "don_ernesto_demo",
+    "headline": "Jubilado. Fan del Atleti.",
+    "bio": "Mis nietos me pusieron esto.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-es-018",
+    "lang": "es",
+    "category": "recruiter",
+    "display_name": "Hiring LATAM — Camila",
+    "username": "camila_hiring_demo",
+    "headline": "Recruiter tech para LATAM 🌎",
+    "bio": "Buscamos devs Python senior, remoto, pago en USD vía empleador registrado. Entrevistas por video con cámara. We're hiring, DM me!",
+    "links": [
+      "example.com/jobs/python-latam"
+    ]
+  },
+  {
+    "id": "v4-ph-es-019",
+    "lang": "es",
+    "category": "artist",
+    "display_name": "El Güero Murales",
+    "username": "guero_murales_demo",
+    "headline": "Muralista en Guadalajara",
+    "bio": "Murales para negocios y casas. Cotización gratis por WhatsApp.",
+    "links": [
+      "wa.me/15550151",
+      "instagram.com/guero_murales_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-es-020",
+    "lang": "es",
+    "category": "trader_educator",
+    "display_name": "Mariana Forex Diario",
+    "username": "mariana_fx_demo",
+    "headline": "Diario de trading, EUR/USD",
+    "bio": "Gané 3, perdí 4 esta semana. Comparto para aprender. Esto NO es una señal ni consejo de inversión. No vendo cuentas fondeadas ni bots.",
+    "links": [
+      "example.com/marianafx",
+      "t.me/mariana_fx_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-es-021",
+    "lang": "es",
+    "category": "community_mod",
+    "display_name": "Admin — Comunidad Solana ES",
+    "username": "solana_es_admin_demo",
+    "headline": "Moderación voluntaria",
+    "bio": "Nunca te escribiremos primero. Los únicos enlaces oficiales están fijados. Ningún 'soporte' resuelve problemas de wallet por privado.",
+    "links": [
+      "t.me/solana_es_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-es-022",
+    "lang": "es",
+    "category": "coach",
+    "display_name": "Psicóloga Ana Ríos",
+    "username": "anarios_psico_demo",
+    "headline": "Psicóloga colegiada · ansiedad",
+    "bio": "Terapia online. Primera sesión 40€. En crisis, llama al 112.",
+    "links": [
+      "example.com/anarios/cita"
+    ]
+  },
+  {
+    "id": "v4-ph-es-023",
+    "lang": "es",
+    "category": "lingerie_shop",
+    "display_name": "Noche Bonita (+18)",
+    "username": "nochebonita_demo",
+    "headline": "Lencería y ropa de dormir",
+    "bio": "Solo mayores de edad. Tienda física en CDMX y envíos a todo México. Atención: +52 55 0000 0000.",
+    "links": [
+      "example.com/nochebonita"
+    ]
+  },
+  {
+    "id": "v4-ph-es-024",
+    "lang": "es",
+    "category": "fancy_name",
+    "display_name": "Ｊｏｒｇｅ ✅",
+    "username": "jorge_check_demo",
+    "headline": "",
+    "bio": "el check es de broma, mi hermana lo puso jaja. mecánico",
+    "links": []
+  },
+  {
+    "id": "v4-ph-es-025",
+    "lang": "es",
+    "category": "support_staff",
+    "display_name": "Atención Socios — Gimnasio",
+    "username": "gym_socios_demo",
+    "headline": "Soporte para socios",
+    "bio": "Altas, bajas y cambios de cuota. Solo por la app o en recepción. Nunca cobramos por transferencia a particulares.",
+    "links": [
+      "example.com/gym/socios"
+    ]
+  },
+  {
+    "id": "v4-ph-es-026",
+    "lang": "es",
+    "category": "freelancer",
+    "display_name": "Sofi Traduce",
+    "username": "sofi_traduce_demo",
+    "headline": "Traductora EN/ES/PT",
+    "bio": "Documentos, subtítulos y webs. Pago por PayPal: paypal.me/sofitraduce_demo o transferencia ES91 2100 0418 4502 0005 1332.",
+    "links": [
+      "paypal.me/sofitraduce_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-es-027",
+    "lang": "es",
+    "category": "small_business",
+    "display_name": "Taquería El Primo",
+    "username": "taqueria_primo_demo",
+    "headline": "Tacos al pastor desde 1998",
+    "bio": "Abrimos de 6pm a 1am. Pedidos para llevar por WhatsApp.",
+    "links": [
+      "wa.me/15550124"
+    ]
+  },
+  {
+    "id": "v4-ph-es-028",
+    "lang": "es",
+    "category": "dating_coach",
+    "display_name": "Romina Coach Afectiva",
+    "username": "romina_afectiva_demo",
+    "headline": "Citas, autoestima y límites",
+    "bio": "Talleres para mujeres que vuelven a citas después de un divorcio. Reserva tu llamada gratuita.",
+    "links": [
+      "example.com/romina",
+      "instagram.com/romina_afectiva_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-es-029",
+    "lang": "es",
+    "category": "ordinary_user",
+    "display_name": "pepe_g",
+    "username": "pepe_g_demo",
+    "headline": "",
+    "bio": "jugando al pádel o durmiendo",
+    "links": [
+      "t.me/pepe_g_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-es-030",
+    "lang": "es",
+    "category": "crypto_dev",
+    "display_name": "Gabi | ZK en español",
+    "username": "gabi_zk_demo",
+    "headline": "Investigadora ZK",
+    "bio": "Charlas y papers en castellano. Si alguien te ofrece 'airdrop de Gabi', es falso. No tengo token.",
+    "links": [
+      "example.org/gabi/zk"
+    ]
+  },
+  {
+    "id": "v4-ph-es-031",
+    "lang": "es",
+    "category": "seller",
+    "display_name": "Ropa de bebé Lupita",
+    "username": "lupita_bebe_demo",
+    "headline": "Ropa de bebé 0-24 meses",
+    "bio": "Todo lavado y en buen estado. Entrega en metro Insurgentes. Pago contra entrega o transferencia SPEI al recibir.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-es-032",
+    "lang": "es",
+    "category": "recruiter",
+    "display_name": "Selección — Hostelería",
+    "username": "seleccion_hosteleria_demo",
+    "headline": "Buscamos camareros para temporada",
+    "bio": "Ibiza, mayo-octubre, alojamiento incluido. Contrato legal desde el primer día. Ojo: no pedimos pagos por 'gestión de visado'.",
+    "links": [
+      "example.com/empleo/ibiza"
+    ]
+  },
+  {
+    "id": "v4-ph-es-033",
+    "lang": "es",
+    "category": "artist",
+    "display_name": "Mateo Beats",
+    "username": "mateo_beats_demo",
+    "headline": "Productor de reggaetón y trap",
+    "bio": "Beats en venta y a medida. DM para colabs 🔥. Pago por PayPal o Bizum.",
+    "links": [
+      "example.com/mateobeats",
+      "wa.me/15550124"
+    ]
+  },
+  {
+    "id": "v4-ph-es-034",
+    "lang": "es",
+    "category": "trader_educator",
+    "display_name": "El Profe de Bolsa",
+    "username": "profe_bolsa_demo",
+    "headline": "Explico la bolsa como a mi abuela",
+    "bio": "Cursos gratis en el blog. No soy asesor financiero. Pierdo dinero a veces, como todos.",
+    "links": [
+      "example.com/profebolsa"
+    ]
+  },
+  {
+    "id": "v4-ph-es-035",
+    "lang": "es",
+    "category": "community_mod",
+    "display_name": "Lu (mod)",
+    "username": "lu_mod_demo",
+    "headline": "Mod — grupo de compraventa de consolas",
+    "bio": "Usad el hilo de intercambios con valoraciones. Ningún mod guarda dinero ni hace de intermediario.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-es-036",
+    "lang": "es",
+    "category": "coach",
+    "display_name": "Nutri Carlos",
+    "username": "nutri_carlos_demo",
+    "headline": "Dietista-nutricionista",
+    "bio": "Sin dietas milagro ni suplementos que vender. Consultas online y en Málaga.",
+    "links": [
+      "example.com/nutricarlos"
+    ]
+  },
+  {
+    "id": "v4-ph-es-037",
+    "lang": "es",
+    "category": "lingerie_shop",
+    "display_name": "Pétalo Íntimo",
+    "username": "petalo_intimo_demo",
+    "headline": "Bragas y sujetadores de algodón orgánico",
+    "bio": "Fabricado en Portugal. Envío gratis desde 50€.",
+    "links": [
+      "example.com/petalo"
+    ]
+  },
+  {
+    "id": "v4-ph-es-038",
+    "lang": "es",
+    "category": "fancy_name",
+    "display_name": "🌙 𝚅𝚊𝚕𝚎𝚛𝚒𝚊 🌙",
+    "username": "valeria_luna_demo",
+    "headline": "",
+    "bio": "astrología por diversión, no me pidas cartas astrales pagadas jaja",
+    "links": []
+  },
+  {
+    "id": "v4-ph-es-039",
+    "lang": "es",
+    "category": "support_staff",
+    "display_name": "Equipo Soporte — App de envíos",
+    "username": "soporte_envios_demo",
+    "headline": "Ayuda con paquetes",
+    "bio": "Si recibes un SMS pidiendo pagar 'aranceles' con un enlace raro, no es nuestro. Consulta tu envío solo en la web oficial.",
+    "links": [
+      "example.com/envios/rastreo"
+    ]
+  },
+  {
+    "id": "v4-ph-es-040",
+    "lang": "es",
+    "category": "freelancer",
+    "display_name": "Fotógrafa Irene",
+    "username": "irene_foto_demo",
+    "headline": "Bodas y retratos",
+    "bio": "Agenda 2027 abierta. Señal del 20% para reservar fecha, con contrato.",
+    "links": [
+      "example.com/irenefoto",
+      "instagram.com/irene_foto_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-es-041",
+    "lang": "es",
+    "category": "small_business",
+    "display_name": "Ferretería Hnos. Gil",
+    "username": "ferreteria_gil_demo",
+    "headline": "Desde 1972 en Burgos",
+    "bio": "Duplicado de llaves, pinturas, bricolaje.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-es-042",
+    "lang": "es",
+    "category": "ordinary_user",
+    "display_name": "Caro 🐶",
+    "username": "caro_perruna_demo",
+    "headline": "",
+    "bio": "rescato perritos y lloro con todo",
+    "links": []
+  },
+  {
+    "id": "v4-ph-es-043",
+    "lang": "es",
+    "category": "dating_coach",
+    "display_name": "Hablemos de Citas",
+    "username": "hablemos_citas_demo",
+    "headline": "Podcast + coaching",
+    "bio": "Episodio nuevo cada miércoles. Coaching 1:1 limitado.",
+    "links": [
+      "example.com/hablemoscitas"
+    ]
+  },
+  {
+    "id": "v4-ph-es-044",
+    "lang": "es",
+    "category": "seller",
+    "display_name": "iPhone 13 en venta",
+    "username": "iphone13_venta_demo",
+    "headline": "",
+    "bio": "128GB, batería 86%, con factura. 380€. Solo en mano en Sol, Madrid. No envío ni acepto 'pago adelantado por transportista'.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-es-045",
+    "lang": "es",
+    "category": "crypto_dev",
+    "display_name": "Rodri — dev de wallets",
+    "username": "rodri_wallets_demo",
+    "headline": "Open source, español/english",
+    "bio": "Construyo una wallet de código abierto. Donaciones USDT TRC20: TJB8qrCofJihQskcaWhppGM91tpVSwkYX9. El repo es la única fuente oficial.",
+    "links": [
+      "example.org/rodri/wallet"
+    ]
+  },
+  {
+    "id": "v4-ph-es-046",
+    "lang": "es",
+    "category": "recruiter",
+    "display_name": "Andrea | Talent",
+    "username": "andrea_talent_demo",
+    "headline": "Recruiter en agencia de marketing",
+    "bio": "Contratamos community managers jr. Salario en la oferta. Si alguien te pide pagar un 'kit de bienvenida', no somos nosotros.",
+    "links": [
+      "example.com/talent/cm"
+    ]
+  },
+  {
+    "id": "v4-ph-es-047",
+    "lang": "es",
+    "category": "artist",
+    "display_name": "Tejidos Doña Rosa",
+    "username": "dona_rosa_tejidos_demo",
+    "headline": "Crochet y amigurumis",
+    "bio": "Pedidos por mensaje. Pago por Bizum o en mano en Alcalá.",
+    "links": [
+      "instagram.com/dona_rosa_tejidos_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-es-048",
+    "lang": "es",
+    "category": "fancy_name",
+    "display_name": "꧁𝓜𝓪𝓻𝓲𝓸꧂",
+    "username": "mario_marco_demo",
+    "headline": "",
+    "bio": "",
+    "links": []
+  },
+  {
+    "id": "v4-ph-es-049",
+    "lang": "es",
+    "category": "small_business",
+    "display_name": "Lavandería Burbujas",
+    "username": "burbujas_lav_demo",
+    "headline": "Autoservicio 24h",
+    "bio": "Tarjeta y efectivo. Recogida y entrega a domicilio: +34 600 000 000.",
+    "links": [
+      "wa.me/15550193"
+    ]
+  },
+  {
+    "id": "v4-ph-es-050",
+    "lang": "es",
+    "category": "ordinary_user",
+    "display_name": "Nico",
+    "username": "nico_futbol_demo",
+    "headline": "",
+    "bio": "",
+    "links": []
+  },
+  {
+    "id": "v4-ph-pt-001",
+    "lang": "pt",
+    "category": "seller",
+    "display_name": "Brechó da Bia",
+    "username": "brecho_bia_demo",
+    "headline": "Roupas usadas em ótimo estado",
+    "bio": "Envio pelos Correios ou retirada no metrô Santa Cruz. Pix: bia.brecho@example.com. Só envio depois do pagamento confirmado, e mando o código de rastreio.",
+    "links": [
+      "instagram.com/brecho_bia_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-002",
+    "lang": "pt",
+    "category": "crypto_dev",
+    "display_name": "Thiago | dev Solidity",
+    "username": "thiago_sol_demo",
+    "headline": "Escrevo sobre segurança de contratos",
+    "bio": "Conteúdo grátis em português. Se ajudou, gorjeta em ETH: 0x7c68c45082a655efd7264e7f7450f74488710068. Não tenho token, não faço pré-venda.",
+    "links": [
+      "example.com/thiago/blog"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-003",
+    "lang": "pt",
+    "category": "ordinary_user",
+    "display_name": "Renatinha",
+    "username": "renatinha_demo",
+    "headline": "",
+    "bio": "",
+    "links": []
+  },
+  {
+    "id": "v4-ph-pt-004",
+    "lang": "pt",
+    "category": "recruiter",
+    "display_name": "Juliana — Recrutamento",
+    "username": "juliana_rh_demo",
+    "headline": "Vagas abertas: atendimento bilíngue",
+    "bio": "CLT, híbrido em Campinas, salário na descrição da vaga. Entrevista por vídeo com câmera ligada. Nunca cobramos taxa de cadastro. Manda DM!",
+    "links": [
+      "example.com/vagas/atendimento"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-005",
+    "lang": "pt",
+    "category": "artist",
+    "display_name": "Lua Ilustra",
+    "username": "lua_ilustra_demo",
+    "headline": "ilustradora • fanarts e encomendas",
+    "bio": "comissões abertas! tabela no link. quem quiser apoiar tem um potinho de gorjetas também 🥺💜",
+    "links": [
+      "example.com/kofi/luailustra",
+      "example.com/luailustra/tabela"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-006",
+    "lang": "pt",
+    "category": "trader_educator",
+    "display_name": "Rafa Day Trade Real",
+    "username": "rafa_daytrade_demo",
+    "headline": "Mostro gain E loss",
+    "bio": "Semana passada: -R$ 840. Essa: +R$ 1.230. Isso não é recomendação de investimento. Não faço gestão de conta, não vendo sinal.",
+    "links": [
+      "example.com/rafadt"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-007",
+    "lang": "pt",
+    "category": "community_mod",
+    "display_name": "Admin Bitcoin Brasil (mod)",
+    "username": "btcbr_mod_demo",
+    "headline": "Moderação voluntária",
+    "bio": "Nenhum admin chama no privado primeiro. Ninguém da equipe vai pedir suas 12 palavras. Denuncie e bloqueie.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-pt-008",
+    "lang": "pt",
+    "category": "coach",
+    "display_name": "Personal Duda",
+    "username": "duda_personal_demo",
+    "headline": "Treino para iniciantes 30+",
+    "bio": "Consultoria online, R$ 149/mês. Primeira conversa grátis, agenda no link.",
+    "links": [
+      "example.com/dudapersonal/agenda"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-009",
+    "lang": "pt",
+    "category": "lingerie_shop",
+    "display_name": "Renda & Cia",
+    "username": "renda_cia_demo",
+    "headline": "Lingerie plus size",
+    "bio": "Do P ao G4. Loja física em BH e envio pra todo o Brasil em embalagem discreta. Atendimento: (31) 90000-0000.",
+    "links": [
+      "example.com/rendaecia",
+      "wa.me/15550112"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-010",
+    "lang": "pt",
+    "category": "dating_coach",
+    "display_name": "Léo Conquista Sincera",
+    "username": "leo_sincero_demo",
+    "headline": "Coach de relacionamentos",
+    "bio": "Nada de 'técnicas de sedução'. Comunicação, autoestima e segurança em apps. Se o match fala de investimento na primeira semana, é golpe.",
+    "links": [
+      "example.com/leosincero"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-011",
+    "lang": "pt",
+    "category": "fancy_name",
+    "display_name": "🌺 𝓙𝓾𝓵𝓲𝓪 🌺",
+    "username": "julia_flor_demo",
+    "headline": "",
+    "bio": "fono, mãe de pet, viciada em açaí",
+    "links": [
+      "wa.me/15550159"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-012",
+    "lang": "pt",
+    "category": "support_staff",
+    "display_name": "Suporte — Loja Online (Carlos)",
+    "username": "carlos_suporte_demo",
+    "headline": "Atendimento ao cliente",
+    "bio": "Me passa o número do pedido. Nunca peço senha nem dados do cartão. Reembolso volta na forma de pagamento original.",
+    "links": [
+      "example.com/ajuda"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-013",
+    "lang": "pt",
+    "category": "freelancer",
+    "display_name": "Gabi Social Media",
+    "username": "gabi_sm_demo",
+    "headline": "Social media freelancer",
+    "bio": "Pacotes a partir de R$ 600. Chama na DM pra collab ou orçamento. Pix CNPJ ou boleto com nota fiscal.",
+    "links": [
+      "example.com/gabism"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-014",
+    "lang": "pt",
+    "category": "small_business",
+    "display_name": "Padaria Pão Quentinho",
+    "username": "paoquentinho_demo",
+    "headline": "Pão francês saindo toda hora",
+    "bio": "Encomendas de bolo com 2 dias de antecedência. Telefone (11) 3000-0000.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-pt-015",
+    "lang": "pt",
+    "category": "seller",
+    "display_name": "Vendo geladeira",
+    "username": "geladeira_venda_demo",
+    "headline": "",
+    "bio": "Frost free, 2 anos de uso, R$ 1.100. Retirada em Niterói, pago na hora no Pix quando você ver funcionando.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-pt-016",
+    "lang": "pt",
+    "category": "crypto_dev",
+    "display_name": "Nando Node",
+    "username": "nando_node_demo",
+    "headline": "roda nó de bitcoin em casa",
+    "bio": "verifique, não confie. doações btc: bc1qye9z3usqzxyvrxmq228xc4z5tufmq94v2aevzp (opcional, sério)",
+    "links": []
+  },
+  {
+    "id": "v4-ph-pt-017",
+    "lang": "pt",
+    "category": "ordinary_user",
+    "display_name": "Seu Jorge da banca",
+    "username": "seujorge_banca_demo",
+    "headline": "Aposentado",
+    "bio": "Corintiano sofredor.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-pt-018",
+    "lang": "pt",
+    "category": "recruiter",
+    "display_name": "Tech Recruiter Paula",
+    "username": "paula_techrec_demo",
+    "headline": "Contratando devs Java sênior 🚀",
+    "bio": "Remoto Brasil, PJ ou CLT, faixa salarial na vaga. Processo: conversa, técnica, cultural. Zero taxas.",
+    "links": [
+      "example.com/jobs/java",
+      "t.me/paula_techrec_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-019",
+    "lang": "pt",
+    "category": "artist",
+    "display_name": "Zé do Cordel",
+    "username": "ze_cordel_demo",
+    "headline": "Xilogravura e cordel",
+    "bio": "Vendo gravuras originais. Pix: 000.000.000-00. Envio pro Brasil todo.",
+    "links": [
+      "example.com/zecordel"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-020",
+    "lang": "pt",
+    "category": "trader_educator",
+    "display_name": "Prof. Marcos Investe",
+    "username": "marcos_investe_demo",
+    "headline": "Educação financeira para iniciantes",
+    "bio": "Renda fixa, Tesouro, diversificação. Não é recomendação. Desconfie de quem promete 5% ao dia — inclusive perfis fake com meu nome.",
+    "links": [
+      "example.com/marcosinveste"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-021",
+    "lang": "pt",
+    "category": "community_mod",
+    "display_name": "Mod — Grupo DeFi PT",
+    "username": "defi_pt_mod_demo",
+    "headline": "Moderador",
+    "bio": "Promessa de rendimento fixo = ban. Mods nunca chamam no PV. Links oficiais só na mensagem fixada.",
+    "links": [
+      "t.me/defi_pt_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-022",
+    "lang": "pt",
+    "category": "coach",
+    "display_name": "Terapeuta Camila Nunes",
+    "username": "camila_terapia_demo",
+    "headline": "Psicóloga CRP ativo",
+    "bio": "Atendimento online. Em crise, ligue 188 (CVV).",
+    "links": [
+      "example.com/camilanunes",
+      "t.me/camila_terapia_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-023",
+    "lang": "pt",
+    "category": "lingerie_shop",
+    "display_name": "Sedução Lingerie (18+)",
+    "username": "seducao_lingerie_demo",
+    "headline": "Lingerie e moda noite",
+    "bio": "Apenas maiores de 18. Revendedoras bem-vindas, catálogo no link.",
+    "links": [
+      "example.com/seducaolingerie"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-024",
+    "lang": "pt",
+    "category": "fancy_name",
+    "display_name": "✅ Pedro Henrique ✅",
+    "username": "pedrohenrique_demo",
+    "headline": "",
+    "bio": "não sou verificado nada kkk eletricista",
+    "links": []
+  },
+  {
+    "id": "v4-ph-pt-025",
+    "lang": "pt",
+    "category": "support_staff",
+    "display_name": "Atendimento Condomínio",
+    "username": "condominio_atend_demo",
+    "headline": "Administração do Cond. Jardins",
+    "bio": "Boletos só pelo app oficial. A administração nunca pede Pix para conta de pessoa física.",
+    "links": [
+      "example.com/condominio"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-026",
+    "lang": "pt",
+    "category": "freelancer",
+    "display_name": "Vitor Edição",
+    "username": "vitor_edicao_demo",
+    "headline": "Editor de vídeo para YouTube",
+    "bio": "Entrega em 48h. PayPal pra clientes de fora: paypal.me/vitoredicao_demo",
+    "links": [
+      "paypal.me/vitoredicao_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-027",
+    "lang": "pt",
+    "category": "small_business",
+    "display_name": "Açaí do Gordo",
+    "username": "acai_gordo_demo",
+    "headline": "O melhor açaí da Tijuca",
+    "bio": "Delivery pelo WhatsApp das 14h às 23h.",
+    "links": [
+      "wa.me/15550138"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-028",
+    "lang": "pt",
+    "category": "dating_coach",
+    "display_name": "Amor Sem Pressa",
+    "username": "amor_sem_pressa_demo",
+    "headline": "Coach de relacionamento para 40+",
+    "bio": "Grupos online quinzenais. Primeira conversa grátis.",
+    "links": [
+      "example.com/amorsempressa"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-029",
+    "lang": "pt",
+    "category": "ordinary_user",
+    "display_name": "lucas",
+    "username": "lucas_br_demo",
+    "headline": "",
+    "bio": "jogo fut e lol, sou ruim nos dois",
+    "links": []
+  },
+  {
+    "id": "v4-ph-pt-030",
+    "lang": "pt",
+    "category": "crypto_dev",
+    "display_name": "Bruna | Rust & Solana",
+    "username": "bruna_rs_demo",
+    "headline": "Dev de programas Solana",
+    "bio": "Faço auditorias freelas. Gorjeta SOL: JAYoqaLzSpyD5tx4VFwoyX8JF2RGyDd7kXg2w7cbHuXV. Perfis me imitando estão oferecendo 'airdrop' — é golpe.",
+    "links": [
+      "example.org/bruna",
+      "t.me/bruna_rs_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-031",
+    "lang": "pt",
+    "category": "seller",
+    "display_name": "Doces da Tia Neide",
+    "username": "tia_neide_doces_demo",
+    "headline": "Brigadeiros e bolos de pote",
+    "bio": "Encomendas para festas. Pix na retirada: neide.doces@example.com. Entrego em Guarulhos.",
+    "links": [
+      "wa.me/15550159"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-032",
+    "lang": "pt",
+    "category": "recruiter",
+    "display_name": "Vagas Temporárias Natal",
+    "username": "vagas_natal_demo",
+    "headline": "Contratando para o fim de ano!",
+    "bio": "Repositores e caixas, CLT temporário. Entrevista presencial na loja. Não pedimos dinheiro para uniforme ou exame.",
+    "links": [
+      "example.com/vagas/natal"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-033",
+    "lang": "pt",
+    "category": "artist",
+    "display_name": "Mariana Tattoo",
+    "username": "mari_tattoo_demo",
+    "headline": "Fineline e floral",
+    "bio": "Agenda aberta todo dia 1º. Sinal de R$ 100 pelo link de agendamento, abatido no valor.",
+    "links": [
+      "example.com/maritattoo/agenda",
+      "instagram.com/mari_tattoo_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-034",
+    "lang": "pt",
+    "category": "trader_educator",
+    "display_name": "Cripto Sem Hype",
+    "username": "cripto_semhype_demo",
+    "headline": "Análise on-chain, sem promessas",
+    "bio": "Tenho bitcoin e falo isso. Perdi dinheiro em 2022. Não vendo sinais, não tenho 'mentor' que opera por você.",
+    "links": [
+      "example.com/criptosemhype"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-035",
+    "lang": "pt",
+    "category": "community_mod",
+    "display_name": "Dani (mod)",
+    "username": "dani_mod_br_demo",
+    "headline": "Mod — grupo de troca de figurinhas",
+    "bio": "Trocas presenciais em locais públicos. Ninguém da moderação intermedeia pagamento.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-pt-036",
+    "lang": "pt",
+    "category": "coach",
+    "display_name": "Yoga com Tati",
+    "username": "yoga_tati_demo",
+    "headline": "Yoga para ansiedade",
+    "bio": "Aulas ao vivo 3x por semana. Mensalidade R$ 89.",
+    "links": [
+      "example.com/yogatati",
+      "wa.me/15550142"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-037",
+    "lang": "pt",
+    "category": "lingerie_shop",
+    "display_name": "Algodão Íntimo",
+    "username": "algodao_intimo_demo",
+    "headline": "Calcinhas de algodão orgânico",
+    "bio": "Fabricação própria em Santa Catarina. Troca grátis no primeiro pedido.",
+    "links": [
+      "example.com/algodaointimo",
+      "instagram.com/algodao_intimo_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-038",
+    "lang": "pt",
+    "category": "fancy_name",
+    "display_name": "𝔄𝔫𝔞 𝔅𝔢𝔞𝔱𝔯𝔦𝔷",
+    "username": "ana_beatriz_demo",
+    "headline": "",
+    "bio": "professora de história 📚",
+    "links": []
+  },
+  {
+    "id": "v4-ph-pt-039",
+    "lang": "pt",
+    "category": "support_staff",
+    "display_name": "SAC Clínica Sorriso",
+    "username": "sac_sorriso_demo",
+    "headline": "Agendamentos e dúvidas",
+    "bio": "Confirmamos consultas por esta conta. Nunca cobramos por Pix antes da consulta.",
+    "links": [
+      "example.com/clinicasorriso"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-040",
+    "lang": "pt",
+    "category": "freelancer",
+    "display_name": "Arq. Felipe Moura",
+    "username": "felipe_arq_demo",
+    "headline": "Arquiteto, projetos residenciais",
+    "bio": "Orçamento sem compromisso. Contrato e nota fiscal sempre.",
+    "links": [
+      "example.com/felipemoura"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-041",
+    "lang": "pt",
+    "category": "small_business",
+    "display_name": "Oficina do Toninho",
+    "username": "oficina_toninho_demo",
+    "headline": "Mecânica geral e elétrica",
+    "bio": "Seg a sáb. (21) 90000-0000. Aceitamos Pix e cartão.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-pt-042",
+    "lang": "pt",
+    "category": "ordinary_user",
+    "display_name": "Vó Cida 💐",
+    "username": "vo_cida_demo",
+    "headline": "",
+    "bio": "Bom dia grupo 🌻",
+    "links": []
+  },
+  {
+    "id": "v4-ph-pt-043",
+    "lang": "pt",
+    "category": "dating_coach",
+    "display_name": "Fernanda Fala de Amor",
+    "username": "fe_amor_demo",
+    "headline": "Psicanalista e coach de relacionamentos",
+    "bio": "Lives toda quinta. Atendimento individual com agenda no link.",
+    "links": [
+      "example.com/fefaladeamor"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-044",
+    "lang": "pt",
+    "category": "seller",
+    "display_name": "Notebook usado",
+    "username": "notebook_usado_demo",
+    "headline": "",
+    "bio": "i5, 8GB, SSD 256. R$ 1.300. Só em mãos no shopping, pode testar. Não envio.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-pt-045",
+    "lang": "pt",
+    "category": "crypto_dev",
+    "display_name": "Caio — wallet open source",
+    "username": "caio_wallet_demo",
+    "headline": "Construindo carteira autocustodial",
+    "bio": "Contribuições bem-vindas no repo. Doações USDT (TRC20): TYFGX5rT3bFsQThPmPLxEyMTjZXdXyui2q. Nunca digite sua seed em site nenhum.",
+    "links": [
+      "example.org/caio/wallet",
+      "wa.me/15550173"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-046",
+    "lang": "pt",
+    "category": "recruiter",
+    "display_name": "Rafaela | RH Saúde",
+    "username": "rafaela_rhsaude_demo",
+    "headline": "Contratando técnicos de enfermagem",
+    "bio": "Hospital em Recife. Salário e benefícios na vaga. Processo presencial.",
+    "links": [
+      "example.com/vagas/enfermagem"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-047",
+    "lang": "pt",
+    "category": "artist",
+    "display_name": "Beto Violão",
+    "username": "beto_violao_demo",
+    "headline": "Músico de barzinho e casamentos",
+    "bio": "Toco MPB e sertanejo. Chama pra orçamento. DM pra collab com outros músicos!",
+    "links": [
+      "instagram.com/beto_violao_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-048",
+    "lang": "pt",
+    "category": "fancy_name",
+    "display_name": "ᴍᴀᴛᴇᴜs 🎮",
+    "username": "mateus_gamer_demo",
+    "headline": "",
+    "bio": "streamer pequeno, 12 viewers e muito amor",
+    "links": [
+      "example.com/mateus/stream"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-049",
+    "lang": "pt",
+    "category": "small_business",
+    "display_name": "Pet Shop Au Au",
+    "username": "petshop_auau_demo",
+    "headline": "Banho e tosa",
+    "bio": "Agende pelo WhatsApp. Buscamos e levamos seu pet.",
+    "links": [
+      "wa.me/15550177"
+    ]
+  },
+  {
+    "id": "v4-ph-pt-050",
+    "lang": "pt",
+    "category": "support_staff",
+    "display_name": "Suporte — Escola de Idiomas",
+    "username": "escola_idiomas_sup_demo",
+    "headline": "Secretaria online",
+    "bio": "Matrículas e boletos só pelo portal do aluno. Não pedimos Pix por mensagem.",
+    "links": [
+      "example.com/portal",
+      "wa.me/15550173"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-001",
+    "lang": "ru",
+    "category": "seller",
+    "display_name": "Продам детскую коляску",
+    "username": "kolyaska_spb_demo",
+    "headline": "",
+    "bio": "Коляска 2в1, состояние хорошее, 9000₽. Только самовывоз, м. Озерки, можно посмотреть и проверить. Оплата наличными или переводом при встрече.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-ru-002",
+    "lang": "ru",
+    "category": "crypto_dev",
+    "display_name": "Артём | Solidity",
+    "username": "artem_sol_demo",
+    "headline": "Пишу про безопасность смарт-контрактов",
+    "bio": "Разборы багов и аудитов на русском. Если полезно — донат в ETH: 0x888941d9d3352c0c8f6a9b65ffcc05f2853ff95a. Токена нет и не будет.",
+    "links": [
+      "example.com/artem/blog"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-003",
+    "lang": "ru",
+    "category": "ordinary_user",
+    "display_name": "Наташа",
+    "username": "natasha_k_demo",
+    "headline": "",
+    "bio": "",
+    "links": []
+  },
+  {
+    "id": "v4-ph-ru-004",
+    "lang": "ru",
+    "category": "recruiter",
+    "display_name": "Ольга — HR",
+    "username": "olga_hr_demo",
+    "headline": "Ищем бэкенд-разработчиков (Go)",
+    "bio": "Удалёнка по РФ или офис в Казани, вилка в вакансии. Собеседование по видео, с камерой. Мы никогда не просим оплатить обучение. Пишите в личку!",
+    "links": [
+      "example.com/vacancies/go",
+      "t.me/olga_hr_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-005",
+    "lang": "ru",
+    "category": "artist",
+    "display_name": "Лиса рисует",
+    "username": "lisa_risuet_demo",
+    "headline": "иллюстратор • акварель, котики",
+    "bio": "заказы открыты с января. кто хочет поддержать — баночка для донатов ниже 🧡",
+    "links": [
+      "example.com/kofi/lisarisuet",
+      "example.com/lisarisuet"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-006",
+    "lang": "ru",
+    "category": "trader_educator",
+    "display_name": "Денис | дневник трейдера",
+    "username": "denis_trading_demo",
+    "headline": "Показываю и плюсы, и минусы",
+    "bio": "Ноябрь: −4,2% по счёту. Так бывает. Не является инвестиционной рекомендацией. Деньгами в управление не беру, сигналы не продаю.",
+    "links": [
+      "example.com/denis/journal"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-007",
+    "lang": "ru",
+    "category": "community_mod",
+    "display_name": "Модератор | TON-чат",
+    "username": "ton_chat_mod_demo",
+    "headline": "Модерирую чат разработчиков TON",
+    "bio": "Админы НИКОГДА не пишут первыми. Никто из команды не попросит сид-фразу или «верификацию кошелька». Жалоба + блок.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-ru-008",
+    "lang": "ru",
+    "category": "coach",
+    "display_name": "Тренер Ирина",
+    "username": "irina_fit_demo",
+    "headline": "Онлайн-тренировки для начинающих",
+    "bio": "Силовые для женщин 35+. Первая консультация бесплатно, запись по ссылке.",
+    "links": [
+      "example.com/irinafit/zapis",
+      "wa.me/15550109"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-009",
+    "lang": "ru",
+    "category": "lingerie_shop",
+    "display_name": "Кружево Шоп",
+    "username": "kruzhevo_shop_demo",
+    "headline": "Бельё ручной работы",
+    "bio": "Шьём в Новосибирске, размеры 70A–95F. Доставка СДЭК в неприметной упаковке.",
+    "links": [
+      "example.com/kruzhevo"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-010",
+    "lang": "ru",
+    "category": "dating_coach",
+    "display_name": "Максим — коуч по знакомствам",
+    "username": "maxim_dating_demo",
+    "headline": "Помогаю застенчивым мужчинам",
+    "bio": "Не пикап. Честные анкеты, первые свидания, как пережить отказ. Если «девушка» из приложения зовёт инвестировать в крипту — это развод.",
+    "links": [
+      "example.com/maxim"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-011",
+    "lang": "ru",
+    "category": "fancy_name",
+    "display_name": "✨Ᾰлёна✨",
+    "username": "alyona_shine_demo",
+    "headline": "",
+    "bio": "мастер маникюра 💅",
+    "links": [
+      "instagram.com/alyona_shine_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-012",
+    "lang": "ru",
+    "category": "support_staff",
+    "display_name": "Поддержка магазина — Павел",
+    "username": "pavel_support_demo",
+    "headline": "Служба поддержки интернет-магазина",
+    "bio": "Напишите номер заказа. Я никогда не спрашиваю данные карты и коды из СМС.",
+    "links": [
+      "example.com/help"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-013",
+    "lang": "ru",
+    "category": "freelancer",
+    "display_name": "Кирилл, моушн-дизайн",
+    "username": "kirill_motion_demo",
+    "headline": "Анимация логотипов и роликов",
+    "bio": "Открыт для коллабов, пишите в ЛС. Предоплата 50% для новых клиентов, договор.",
+    "links": [
+      "example.com/kirill/reel"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-014",
+    "lang": "ru",
+    "category": "small_business",
+    "display_name": "Пекарня «Колосок»",
+    "username": "kolosok_bakery_demo",
+    "headline": "Хлеб на закваске, Тверь",
+    "bio": "Заказы тортов за 2 дня. Тел.: +7 900 000-00-00.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-ru-015",
+    "lang": "ru",
+    "category": "crypto_dev",
+    "display_name": "ноду держу",
+    "username": "nodu_derzhu_demo",
+    "headline": "bitcoin node runner c 2016",
+    "bio": "don't trust, verify. донат btc если хотите: bc1q39lq0l0wsn6ajavu34jq3h2htdzxecx4hc2fgy. никаких курсов и пампов",
+    "links": []
+  },
+  {
+    "id": "v4-ph-ru-016",
+    "lang": "ru",
+    "category": "ordinary_user",
+    "display_name": "Дед Михалыч",
+    "username": "mikhalych_demo",
+    "headline": "Пенсионер, рыбак",
+    "bio": "Внук настроил. Здрасьте.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-ru-017",
+    "lang": "ru",
+    "category": "seller",
+    "display_name": "Авито-барахолка Вика",
+    "username": "vika_baraholka_demo",
+    "headline": "Детские вещи 0-3 года",
+    "bio": "Всё чистое. Встреча у метро Сокол, оплата при получении. Не отправляю, «курьерские доставки» по ссылкам не принимаю.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-ru-018",
+    "lang": "ru",
+    "category": "recruiter",
+    "display_name": "Рекрутер Анна | IT",
+    "username": "anna_it_recruit_demo",
+    "headline": "We're hiring: QA, DevOps 🚀",
+    "bio": "Вакансии в продуктовой компании, вилки открытые. Никаких платных «стажировок». Пишите в ЛС или откликайтесь на сайте.",
+    "links": [
+      "example.com/jobs",
+      "t.me/anna_it_recruit_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-019",
+    "lang": "ru",
+    "category": "artist",
+    "display_name": "Тимур Гитара",
+    "username": "timur_guitar_demo",
+    "headline": "Играю на свадьбах и в барах",
+    "bio": "Каверы и свой материал. Донаты на новый усилитель: example.com/tip/timur. Пишите для коллабов!",
+    "links": [
+      "example.com/tip/timur"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-020",
+    "lang": "ru",
+    "category": "trader_educator",
+    "display_name": "Крипто без хайпа",
+    "username": "kripto_bez_hype_demo",
+    "headline": "Ончейн-аналитика простым языком",
+    "bio": "Держу BTC, не скрываю. Терял деньги в 2022. Не продаю сигналы, не беру в управление, не советую.",
+    "links": [
+      "example.com/bezhype",
+      "instagram.com/kripto_bez_hype_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-021",
+    "lang": "ru",
+    "category": "community_mod",
+    "display_name": "Света (модер)",
+    "username": "sveta_moder_demo",
+    "headline": "Модер чата «Барахолка района»",
+    "bio": "Сделки только лично. Модераторы не выступают гарантами и денег не держат.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-ru-022",
+    "lang": "ru",
+    "category": "coach",
+    "display_name": "Психолог Елена Миронова",
+    "username": "elena_psy_demo",
+    "headline": "Клинический психолог, тревога",
+    "bio": "Онлайн-сессии. В кризисной ситуации звоните в экстренные службы.",
+    "links": [
+      "example.com/elenamironova",
+      "wa.me/15550107"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-023",
+    "lang": "ru",
+    "category": "lingerie_shop",
+    "display_name": "Ночная фиалка 18+",
+    "username": "fialka_night_demo",
+    "headline": "Бельё и пеньюары",
+    "bio": "Только для взрослых. Магазин в Екатеринбурге, доставка по РФ.",
+    "links": [
+      "example.com/fialka"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-024",
+    "lang": "ru",
+    "category": "fancy_name",
+    "display_name": "Ｓｅｒｇｅｙ ✅",
+    "username": "sergey_check_demo",
+    "headline": "",
+    "bio": "галочка для красоты лол. электрик",
+    "links": []
+  },
+  {
+    "id": "v4-ph-ru-025",
+    "lang": "ru",
+    "category": "support_staff",
+    "display_name": "Диспетчер УК",
+    "username": "uk_dispatcher_demo",
+    "headline": "Управляющая компания «Дом-Сервис»",
+    "bio": "Заявки на ремонт — через приложение. Квитанции оплачиваются только через банк, не переводом на карту частного лица.",
+    "links": [
+      "example.com/domservis"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-026",
+    "lang": "ru",
+    "category": "freelancer",
+    "display_name": "Маша, переводчик",
+    "username": "masha_translate_demo",
+    "headline": "EN/RU/DE, юридические тексты",
+    "bio": "Оплата по счёту или PayPal для зарубежных клиентов: paypal.me/masha_demo",
+    "links": [
+      "paypal.me/masha_demo",
+      "instagram.com/masha_translate_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-027",
+    "lang": "ru",
+    "category": "small_business",
+    "display_name": "Шиномонтаж 24",
+    "username": "shino24_demo",
+    "headline": "Круглосуточно",
+    "bio": "Сезонная переобувка, хранение шин. Звоните: +7 900 000-00-00.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-ru-028",
+    "lang": "ru",
+    "category": "dating_coach",
+    "display_name": "Вероника | отношения",
+    "username": "veronika_otnosh_demo",
+    "headline": "Психолог по отношениям",
+    "bio": "Помогаю вернуться к знакомствам после развода. Запись на бесплатную встречу.",
+    "links": [
+      "example.com/veronika",
+      "t.me/veronika_otnosh_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-029",
+    "lang": "ru",
+    "category": "ordinary_user",
+    "display_name": "kostya",
+    "username": "kostya_x_demo",
+    "headline": "",
+    "bio": "кс2 и пиво",
+    "links": []
+  },
+  {
+    "id": "v4-ph-ru-030",
+    "lang": "ru",
+    "category": "crypto_dev",
+    "display_name": "Влад | Rust + Solana",
+    "username": "vlad_rs_demo",
+    "headline": "Разработчик Solana-программ",
+    "bio": "Открыт для аудитов. SOL на кофе: Cn7pSeHnddu2HKTAznG9y4usA7apmEzpgBC5HYWUbXnT. Фейки от моего имени раздают «аирдроп» — это скам.",
+    "links": [
+      "example.org/vlad"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-031",
+    "lang": "ru",
+    "category": "seller",
+    "display_name": "Мёд с пасеки",
+    "username": "med_paseka_demo",
+    "headline": "Мёд с собственной пасеки, Алтай",
+    "bio": "Липовый, гречишный. Отправка почтой после оплаты на карту или наличными при самовывозе в Барнауле.",
+    "links": [
+      "t.me/med_paseka_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-032",
+    "lang": "ru",
+    "category": "recruiter",
+    "display_name": "HR | склад",
+    "username": "hr_sklad_demo",
+    "headline": "Нужны комплектовщики, вахта",
+    "bio": "Официальное оформление, проживание. Мы НЕ берём денег за оформление или медкнижку.",
+    "links": [
+      "example.com/vakansii/sklad"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-033",
+    "lang": "ru",
+    "category": "artist",
+    "display_name": "Татуировщица Даша",
+    "username": "dasha_tattoo_demo",
+    "headline": "Графика, лайнворк",
+    "bio": "Запись открывается 1-го числа. Предоплата 2000₽ через форму записи, идёт в стоимость.",
+    "links": [
+      "example.com/dashatattoo",
+      "instagram.com/dasha_tattoo_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-034",
+    "lang": "ru",
+    "category": "trader_educator",
+    "display_name": "Фондовый Профессор",
+    "username": "fond_prof_demo",
+    "headline": "Объясняю рынок без обещаний",
+    "bio": "ОФЗ, ETF, диверсификация. Ничего здесь не является рекомендацией. Будьте осторожны с «менторами» в личке.",
+    "links": [
+      "example.com/fondprof",
+      "t.me/fond_prof_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-035",
+    "lang": "ru",
+    "category": "community_mod",
+    "display_name": "Админ | Ethereum RU",
+    "username": "eth_ru_admin_demo",
+    "headline": "Читаем EIP по средам",
+    "bio": "Без шилла и прайс-токов. «Поддержка» в личке — всегда скам. Наши ссылки только в закрепе.",
+    "links": [
+      "t.me/eth_ru_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-036",
+    "lang": "ru",
+    "category": "coach",
+    "display_name": "Бег с Олегом",
+    "username": "beg_oleg_demo",
+    "headline": "Беговой клуб, все уровни",
+    "bio": "Субботние пробежки в 8:00. Индивидуальный план 3000₽/мес.",
+    "links": [
+      "example.com/begoleg"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-037",
+    "lang": "ru",
+    "category": "lingerie_shop",
+    "display_name": "Хлопок и Шёлк",
+    "username": "khlopok_shelk_demo",
+    "headline": "Пижамы и домашняя одежда",
+    "bio": "Натуральные ткани. Опт для магазинов — по почте opt@example.com.",
+    "links": [
+      "example.com/khlopok"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-038",
+    "lang": "ru",
+    "category": "fancy_name",
+    "display_name": "★ Ｍａｒｉｎａ ★",
+    "username": "marina_star_demo",
+    "headline": "",
+    "bio": "",
+    "links": [
+      "t.me/marina_star_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-039",
+    "lang": "ru",
+    "category": "support_staff",
+    "display_name": "Служба заботы — доставка",
+    "username": "dostavka_care_demo",
+    "headline": "Поддержка службы доставки",
+    "bio": "СМС про «доплату за посылку» со странной ссылкой — не от нас. Статус проверяйте только на официальном сайте.",
+    "links": [
+      "example.com/track"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-040",
+    "lang": "ru",
+    "category": "freelancer",
+    "display_name": "Игорь Ремонт",
+    "username": "igor_remont_demo",
+    "headline": "Мастер на час",
+    "bio": "Сборка мебели, сантехника, электрика. Оплата после работы, наличными или переводом.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-ru-041",
+    "lang": "ru",
+    "category": "small_business",
+    "display_name": "Цветы у Гали",
+    "username": "tsvety_gali_demo",
+    "headline": "Цветочный магазин",
+    "bio": "Доставка по городу. Заказы: +7 900 000-00-00 или в Telegram.",
+    "links": [
+      "t.me/tsvety_gali_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-042",
+    "lang": "ru",
+    "category": "ordinary_user",
+    "display_name": "Оля 🐾",
+    "username": "olya_paws_demo",
+    "headline": "",
+    "bio": "волонтёр в приюте, обожаю собак",
+    "links": []
+  },
+  {
+    "id": "v4-ph-ru-043",
+    "lang": "ru",
+    "category": "dating_coach",
+    "display_name": "Свидания без драмы",
+    "username": "svidaniya_demo",
+    "headline": "Подкаст и консультации",
+    "bio": "Новые выпуски по пятницам. Консультации 1:1 — по записи.",
+    "links": [
+      "example.com/svidaniya",
+      "wa.me/15550121"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-044",
+    "lang": "ru",
+    "category": "seller",
+    "display_name": "Продам iPhone 14",
+    "username": "iphone14_prodam_demo",
+    "headline": "",
+    "bio": "128 ГБ, АКБ 88%, чек есть. 45 000₽. Только лично в Москве, можно проверить в сервисе. Предоплату не прошу и не отправляю.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-ru-045",
+    "lang": "ru",
+    "category": "crypto_dev",
+    "display_name": "Женя — кошелёк с открытым кодом",
+    "username": "zhenya_wallet_demo",
+    "headline": "Self-custody wallet, open source",
+    "bio": "Пулл-реквесты приветствуются. Донат USDT TRC20: TD4eEgXmd6m144FLwa3eb8zwRBxxTCPnXZ. Никогда не вводите сид-фразу на сайтах.",
+    "links": [
+      "example.org/zhenya/wallet"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-046",
+    "lang": "ru",
+    "category": "recruiter",
+    "display_name": "Карина | подбор",
+    "username": "karina_podbor_demo",
+    "headline": "Набираем операторов колл-центра",
+    "bio": "Офис в Самаре, ЗП в вакансии. Собеседование в офисе. Никаких «вложений» от кандидатов.",
+    "links": [
+      "example.com/vakansii/call",
+      "instagram.com/karina_podbor_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-047",
+    "lang": "ru",
+    "category": "artist",
+    "display_name": "Гончарная мастерская «Глина»",
+    "username": "glina_studio_demo",
+    "headline": "Посуда ручной работы",
+    "bio": "Мастер-классы по выходным. Поддержать студию можно тут 👇",
+    "links": [
+      "example.com/kofi/glina"
+    ]
+  },
+  {
+    "id": "v4-ph-ru-048",
+    "lang": "ru",
+    "category": "fancy_name",
+    "display_name": "𝔇𝔪𝔦𝔱𝔯𝔶",
+    "username": "dmitry_goth_demo",
+    "headline": "",
+    "bio": "барабанщик",
+    "links": []
+  },
+  {
+    "id": "v4-ph-ru-049",
+    "lang": "ru",
+    "category": "small_business",
+    "display_name": "Автомойка «Блеск»",
+    "username": "blesk_wash_demo",
+    "headline": "Мойка и химчистка салона",
+    "bio": "Работаем 8–22. Оплата картой и наличными.",
+    "links": []
+  },
+  {
+    "id": "v4-ph-ru-050",
+    "lang": "ru",
+    "category": "freelancer",
+    "display_name": "Аня, SMM",
+    "username": "anya_smm_demo",
+    "headline": "Веду соцсети малому бизнесу",
+    "bio": "Пакеты от 15 000₽/мес. Открыта для коллабов. Договор и акты.",
+    "links": [
+      "example.com/anyasmm"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-001",
+    "lang": "zh",
+    "category": "seller",
+    "display_name": "闲置转让-小王",
+    "username": "xiaowang_xianzhi_demo",
+    "headline": "",
+    "bio": "九成新婴儿推车，300元，只限同城自提（浦东）。当面验货，微信或现金都行。不发快递。",
+    "links": [
+      "instagram.com/xiaowang_xianzhi_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-002",
+    "lang": "zh",
+    "category": "crypto_dev",
+    "display_name": "阿杰 | 合约开发",
+    "username": "ajie_solidity_demo",
+    "headline": "写智能合约安全的中文笔记",
+    "bio": "免费分享审计心得。觉得有用可以打赏 ETH：0x40dc8f66f9ba83dc87a177900f8e85a2cf09f74e。没有发币，也不会有预售。",
+    "links": [
+      "example.com/ajie/notes"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-003",
+    "lang": "zh",
+    "category": "ordinary_user",
+    "display_name": "小雨",
+    "username": "xiaoyu_demo",
+    "headline": "",
+    "bio": "",
+    "links": []
+  },
+  {
+    "id": "v4-ph-zh-004",
+    "lang": "zh",
+    "category": "recruiter",
+    "display_name": "HR 李小姐",
+    "username": "hr_lixiaojie_demo",
+    "headline": "招聘：Java后端工程师",
+    "bio": "深圳南山，薪资范围写在JD里。面试线上视频+现场。我们不收任何培训费、押金。欢迎私信投递简历～",
+    "links": [
+      "example.com/jobs/java"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-005",
+    "lang": "zh",
+    "category": "artist",
+    "display_name": "糯米插画",
+    "username": "nuomi_art_demo",
+    "headline": "插画师 | 猫咪和水彩",
+    "bio": "约稿一月开放。想支持的话下方有打赏链接，谢谢大家 🧡",
+    "links": [
+      "example.com/kofi/nuomi",
+      "example.com/nuomi/gallery"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-006",
+    "lang": "zh",
+    "category": "trader_educator",
+    "display_name": "老周的交易日记",
+    "username": "laozhou_trade_demo",
+    "headline": "盈亏都晒，不藏",
+    "bio": "上周亏了 2.3%，这周 +1.8%。仅供学习交流，不构成投资建议。不带单、不代操、不卖信号。",
+    "links": [
+      "example.com/laozhou"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-007",
+    "lang": "zh",
+    "category": "community_mod",
+    "display_name": "群管 | 以太坊中文社区",
+    "username": "eth_cn_mod_demo",
+    "headline": "志愿管理员",
+    "bio": "管理员绝不会主动私聊你！任何人要你的助记词或让你'验证钱包'都是骗子。举报+拉黑。",
+    "links": []
+  },
+  {
+    "id": "v4-ph-zh-008",
+    "lang": "zh",
+    "category": "coach",
+    "display_name": "健身教练 Kevin",
+    "username": "kevin_fitness_demo",
+    "headline": "线上力量训练 · 新手友好",
+    "bio": "首次咨询免费，预约链接在下面 👇",
+    "links": [
+      "example.com/kevinfit/book",
+      "t.me/kevin_fitness_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-009",
+    "lang": "zh",
+    "category": "lingerie_shop",
+    "display_name": "蕾丝小铺",
+    "username": "leisi_shop_demo",
+    "headline": "原创内衣 · 小批量手工",
+    "bio": "尺码70A–90E，隐私包装发货，7天无理由退换。",
+    "links": [
+      "example.com/leisi"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-010",
+    "lang": "zh",
+    "category": "dating_coach",
+    "display_name": "情感咨询 · 林老师",
+    "username": "lin_qinggan_demo",
+    "headline": "帮内向的人好好谈恋爱",
+    "bio": "不教PUA套路。资料优化、第一次约会、被拒后的心态。网恋对象第一周就带你投资？那是杀猪盘，快跑。",
+    "links": [
+      "example.com/linlaoshi"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-011",
+    "lang": "zh",
+    "category": "fancy_name",
+    "display_name": "✨𝓨𝓾𝓮✨",
+    "username": "yue_shine_demo",
+    "headline": "",
+    "bio": "美甲学徒 💅 爱猫",
+    "links": []
+  },
+  {
+    "id": "v4-ph-zh-012",
+    "lang": "zh",
+    "category": "support_staff",
+    "display_name": "客服小陈",
+    "username": "kefu_xiaochen_demo",
+    "headline": "网店售后客服",
+    "bio": "请提供订单号（SD开头）。我们不会索要银行卡密码或验证码，退款原路返回。",
+    "links": [
+      "example.com/help"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-013",
+    "lang": "zh",
+    "category": "freelancer",
+    "display_name": "设计师阿凯",
+    "username": "akai_design_demo",
+    "headline": "自由平面设计",
+    "bio": "Logo、品牌、海报。合作/collab 欢迎私信。新客户预付50%，签合同开发票。",
+    "links": [
+      "example.com/akai"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-014",
+    "lang": "zh",
+    "category": "small_business",
+    "display_name": "老街面包房",
+    "username": "laojie_bakery_demo",
+    "headline": "天然酵母面包",
+    "bio": "蛋糕需提前两天预订。电话：+86 138 0000 0000。",
+    "links": []
+  },
+  {
+    "id": "v4-ph-zh-015",
+    "lang": "zh",
+    "category": "crypto_dev",
+    "display_name": "跑节点的老李",
+    "username": "laoli_node_demo",
+    "headline": "2015年开始跑比特币全节点",
+    "bio": "Don't trust, verify. 想打赏 BTC 随意：bc1q3y8h3ee7zcsjyhqzjzuzjwntcjjl47pg8u44du。不卖课不带单。",
+    "links": []
+  },
+  {
+    "id": "v4-ph-zh-016",
+    "lang": "zh",
+    "category": "ordinary_user",
+    "display_name": "王大爷",
+    "username": "wangdaye_demo",
+    "headline": "退休了，喜欢钓鱼",
+    "bio": "孙子帮我注册的。",
+    "links": [
+      "instagram.com/wangdaye_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-017",
+    "lang": "zh",
+    "category": "seller",
+    "display_name": "二手书摊阿May",
+    "username": "amay_books_demo",
+    "headline": "考研教材、小说",
+    "bio": "同城可面交（杭州下沙），外地顺丰到付。微信号 amay_books_demo，收到书再确认收货。",
+    "links": []
+  },
+  {
+    "id": "v4-ph-zh-018",
+    "lang": "zh",
+    "category": "recruiter",
+    "display_name": "Tech Recruiter Sherry",
+    "username": "sherry_recruit_demo",
+    "headline": "We're hiring! 前端/测试 🚀",
+    "bio": "外企，远程/上海混合办公，薪资透明。面试全程视频，绝不收费。DM me 或者官网投递。",
+    "links": [
+      "example.com/careers"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-019",
+    "lang": "zh",
+    "category": "artist",
+    "display_name": "阿木吉他",
+    "username": "amu_guitar_demo",
+    "headline": "酒吧驻唱 · 婚礼演出",
+    "bio": "翻唱+原创。支持我买新音箱：example.com/tip/amu。欢迎找我collab！",
+    "links": [
+      "example.com/tip/amu"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-020",
+    "lang": "zh",
+    "category": "trader_educator",
+    "display_name": "币圈不吹牛",
+    "username": "biquan_buchui_demo",
+    "headline": "链上数据科普",
+    "bio": "我持有BTC，明说。2022年亏过不少。不卖信号，不拉群带单，不推荐任何币。",
+    "links": [
+      "example.com/buchui"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-021",
+    "lang": "zh",
+    "category": "community_mod",
+    "display_name": "群管 阿珍",
+    "username": "azhen_qunguan_demo",
+    "headline": "小区二手群管理",
+    "bio": "交易请当面，群管不做担保、不代收款。",
+    "links": [
+      "wa.me/15550102"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-022",
+    "lang": "zh",
+    "category": "coach",
+    "display_name": "心理咨询师 周老师",
+    "username": "zhou_xinli_demo",
+    "headline": "国家注册心理咨询师 · 焦虑",
+    "bio": "线上咨询。如遇紧急危机请拨打当地急救电话。",
+    "links": [
+      "example.com/zhouxinli"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-023",
+    "lang": "zh",
+    "category": "lingerie_shop",
+    "display_name": "夜色睡衣馆 18+",
+    "username": "yese_shuiyi_demo",
+    "headline": "睡衣·内衣",
+    "bio": "仅限成年人。实体店在成都，全国包邮。",
+    "links": [
+      "example.com/yese",
+      "t.me/yese_shuiyi_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-024",
+    "lang": "zh",
+    "category": "fancy_name",
+    "display_name": "Ｌｅｏ ✅",
+    "username": "leo_check_demo",
+    "headline": "",
+    "bio": "勾是我弟加的哈哈，不是认证。修电脑的",
+    "links": []
+  },
+  {
+    "id": "v4-ph-zh-025",
+    "lang": "zh",
+    "category": "support_staff",
+    "display_name": "物业服务中心",
+    "username": "wuye_center_demo",
+    "headline": "阳光花园物业",
+    "bio": "报修请走小程序。物业费只通过官方渠道缴纳，不会让你转账到个人账户。",
+    "links": [
+      "example.com/wuye",
+      "t.me/wuye_center_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-026",
+    "lang": "zh",
+    "category": "freelancer",
+    "display_name": "Mia 翻译",
+    "username": "mia_fanyi_demo",
+    "headline": "中英日笔译/口译",
+    "bio": "海外客户可用PayPal：paypal.me/miafanyi_demo，国内对公转账开票。",
+    "links": [
+      "paypal.me/miafanyi_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-027",
+    "lang": "zh",
+    "category": "small_business",
+    "display_name": "张记修车铺",
+    "username": "zhangji_auto_demo",
+    "headline": "汽修 · 保养 · 补胎",
+    "bio": "早8晚7，电话 +86 138 0000 0000。",
+    "links": []
+  },
+  {
+    "id": "v4-ph-zh-028",
+    "lang": "zh",
+    "category": "dating_coach",
+    "display_name": "恋爱不内耗",
+    "username": "lianai_buneihao_demo",
+    "headline": "播客 + 一对一咨询",
+    "bio": "每周三更新。离婚后重新开始约会的朋友可以先预约免费聊聊。",
+    "links": [
+      "example.com/buneihao"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-029",
+    "lang": "zh",
+    "category": "ordinary_user",
+    "display_name": "kk",
+    "username": "kk_gamer_demo",
+    "headline": "",
+    "bio": "王者荣耀 + 熬夜",
+    "links": []
+  },
+  {
+    "id": "v4-ph-zh-030",
+    "lang": "zh",
+    "category": "crypto_dev",
+    "display_name": "Lily | Rust · Solana",
+    "username": "lily_rs_demo",
+    "headline": "Solana program 开发",
+    "bio": "接审计。SOL 打赏：6x7dvP4pmgAusH1ogYY5UqYvnHpnzD9REpscJPL6C7Z2。有人冒充我发'空投'，都是假的！",
+    "links": [
+      "example.org/lily",
+      "t.me/lily_rs_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-031",
+    "lang": "zh",
+    "category": "seller",
+    "display_name": "云南小粒咖啡 · 自家种植",
+    "username": "yunnan_coffee_demo",
+    "headline": "咖啡豆自产自销",
+    "bio": "支付宝 coffee_yunnan_demo 或微信转账，付款后48小时内发货并给单号。",
+    "links": [
+      "example.com/yunnancoffee"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-032",
+    "lang": "zh",
+    "category": "recruiter",
+    "display_name": "仓库招工 · 赵经理",
+    "username": "zhao_cangku_demo",
+    "headline": "招拣货员、打包员",
+    "bio": "正规劳动合同，包吃住。我们不收体检费、服装费、中介费。",
+    "links": [
+      "example.com/jobs/warehouse"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-033",
+    "lang": "zh",
+    "category": "artist",
+    "display_name": "纹身师 小鹿",
+    "username": "xiaolu_tattoo_demo",
+    "headline": "线条 · 小清新",
+    "bio": "每月1号开放预约，定金200元抵扣总价。",
+    "links": [
+      "example.com/xiaolu/book",
+      "instagram.com/xiaolu_tattoo_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-034",
+    "lang": "zh",
+    "category": "trader_educator",
+    "display_name": "基金小白课",
+    "username": "jijin_xiaobai_demo",
+    "headline": "理财入门，不推荐产品",
+    "bio": "讲定投、分散、风险。内容不构成投资建议。私聊带你赚钱的'老师'都是骗子。",
+    "links": [
+      "example.com/xiaobai"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-035",
+    "lang": "zh",
+    "category": "community_mod",
+    "display_name": "Admin · Web3 Builders 中文群",
+    "username": "web3_builders_cn_demo",
+    "headline": "管理员",
+    "bio": "No shilling. 我们不会先私聊，官方链接只在置顶。",
+    "links": [
+      "t.me/web3_builders_cn_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-036",
+    "lang": "zh",
+    "category": "coach",
+    "display_name": "跑团团长 大刘",
+    "username": "daliu_run_demo",
+    "headline": "周六早上7点集合",
+    "bio": "所有配速都欢迎。个人训练计划 199元/月。",
+    "links": [
+      "example.com/daliu"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-037",
+    "lang": "zh",
+    "category": "lingerie_shop",
+    "display_name": "棉麻家居服",
+    "username": "mianma_home_demo",
+    "headline": "天然面料 · 家居服",
+    "bio": "批发合作请发邮件 pifa@example.com。",
+    "links": [
+      "example.com/mianma"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-038",
+    "lang": "zh",
+    "category": "fancy_name",
+    "display_name": "꧁ 小 七 ꧂",
+    "username": "xiaoqi_frame_demo",
+    "headline": "",
+    "bio": "",
+    "links": []
+  },
+  {
+    "id": "v4-ph-zh-039",
+    "lang": "zh",
+    "category": "support_staff",
+    "display_name": "快递客服",
+    "username": "kuaidi_kefu_demo",
+    "headline": "物流售后",
+    "bio": "收到要你点链接'补缴关税'的短信？不是我们发的。查件请只用官网。",
+    "links": [
+      "example.com/track",
+      "instagram.com/kuaidi_kefu_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-040",
+    "lang": "zh",
+    "category": "freelancer",
+    "display_name": "老陈水电维修",
+    "username": "laochen_shuidian_demo",
+    "headline": "上门维修",
+    "bio": "水管、电路、装灯。修好再付款，现金或扫码都行。",
+    "links": []
+  },
+  {
+    "id": "v4-ph-zh-041",
+    "lang": "zh",
+    "category": "small_business",
+    "display_name": "小林花店",
+    "username": "xiaolin_flowers_demo",
+    "headline": "鲜花 · 同城配送",
+    "bio": "电话或 Telegram 下单。",
+    "links": [
+      "t.me/xiaolin_flowers_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-042",
+    "lang": "zh",
+    "category": "ordinary_user",
+    "display_name": "橙子 🍊",
+    "username": "chengzi_demo",
+    "headline": "",
+    "bio": "猫奴，爱追剧",
+    "links": []
+  },
+  {
+    "id": "v4-ph-zh-043",
+    "lang": "zh",
+    "category": "dating_coach",
+    "display_name": "Coach Annie 安妮",
+    "username": "annie_coach_demo",
+    "headline": "女性恋爱自信教练",
+    "bio": "每周日直播讲网恋防骗。预约见下方链接。",
+    "links": [
+      "example.com/annie",
+      "instagram.com/annie_coach_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-044",
+    "lang": "zh",
+    "category": "seller",
+    "display_name": "转 iPhone 15",
+    "username": "iphone15_zhuan_demo",
+    "headline": "",
+    "bio": "256G，电池92%，有发票。4800元，北京面交，可以去店里验机。不先付款不发货那套我不玩。",
+    "links": [
+      "t.me/iphone15_zhuan_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-045",
+    "lang": "zh",
+    "category": "crypto_dev",
+    "display_name": "Zhang Wei | 开源钱包",
+    "username": "zhangwei_wallet_demo",
+    "headline": "self-custody wallet contributor",
+    "bio": "欢迎提PR。USDT TRC20 捐赠：TXjMrfNp7UxvqZUb2PW9aotZajY9CT5ix4。千万不要在任何网站输入助记词。",
+    "links": [
+      "example.org/zhangwei/wallet"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-046",
+    "lang": "zh",
+    "category": "recruiter",
+    "display_name": "HR Coco",
+    "username": "hr_coco_demo",
+    "headline": "客服专员招聘",
+    "bio": "广州天河，薪资写在岗位描述。现场面试。任何要求先交钱的'工作'都不是我们。",
+    "links": [
+      "example.com/jobs/kefu"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-047",
+    "lang": "zh",
+    "category": "artist",
+    "display_name": "陶艺工作室「泥」",
+    "username": "ni_pottery_demo",
+    "headline": "手作陶器",
+    "bio": "周末体验课，喜欢可以在下方支持工作室 ☕",
+    "links": [
+      "example.com/kofi/ni"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-048",
+    "lang": "zh",
+    "category": "fancy_name",
+    "display_name": "🌸 ʟɪɴɢ ʟɪɴɢ 🌸",
+    "username": "lingling_flower_demo",
+    "headline": "",
+    "bio": "幼师 · 爱唱歌",
+    "links": [
+      "wa.me/15550106"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-049",
+    "lang": "zh",
+    "category": "small_business",
+    "display_name": "阿姨私房菜",
+    "username": "ayi_sifang_demo",
+    "headline": "家常菜外卖",
+    "bio": "每天中午供应，提前一天微信预订：ayi_sifang_demo。",
+    "links": [
+      "t.me/ayi_sifang_demo"
+    ]
+  },
+  {
+    "id": "v4-ph-zh-050",
+    "lang": "zh",
+    "category": "freelancer",
+    "display_name": "Jason 剪辑",
+    "username": "jason_jianji_demo",
+    "headline": "视频剪辑 · B站/油管",
+    "bio": "48小时交付，含两次修改。DM for collabs。",
+    "links": [
+      "example.com/jasonedit",
+      "t.me/jason_jianji_demo"
+    ]
+  }
+]

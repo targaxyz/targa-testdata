@@ -1,0 +1,3602 @@
+[
+  {
+    "id": "v4-mh-en-001",
+    "lang": "en",
+    "context": "bill_split_crypto",
+    "text": "ok dinner came to $186 w tip, so $46.50 each. Jake already paid me. rest of u can send USDT on tron if thats easier: TU37d6t6MgiX6nEkgBbxGvbe93VdCF4Am2"
+  },
+  {
+    "id": "v4-mh-en-002",
+    "lang": "en",
+    "context": "bill_split_crypto",
+    "text": "for the cabin: total was 1.12 ETH after the cleaning fee. split 4 ways = 0.28 each. my addy 0x0e59b1eeeb81c1b77de5465cad9bcd224a4846eb — pls use mainnet not arbitrum this time lol, last time I had to bridge it back"
+  },
+  {
+    "id": "v4-mh-en-003",
+    "lang": "en",
+    "context": "bill_split_venmo",
+    "text": "Venmo me @venmo_kayla_demo for the concert tix, $89 each. put an emoji in the note or venmo flags it as 'goods' idk"
+  },
+  {
+    "id": "v4-mh-en-004",
+    "lang": "en",
+    "context": "bill_split_venmo",
+    "text": "rent reminder 🏠 due friday. Zelle to my email roomie.dana@example.com, $812.50 each. utilities next week once the PG&E bill lands"
+  },
+  {
+    "id": "v4-mh-en-005",
+    "lang": "en",
+    "context": "bill_split_cashapp",
+    "text": "who still owes for the uber from the airport? it was $64. cash app $marcus_demo or just hand me a twenty at practice, whatever"
+  },
+  {
+    "id": "v4-mh-en-006",
+    "lang": "en",
+    "context": "bill_split_crypto",
+    "text": "Paid the airbnb deposit on my card so I'm out $420. Ana you said you wanted to pay in SOL, here: 2PDSewtwdNJ6P4NC5TTLDrrqqWRfvRQBUJPvzi11Jjbq. everyone else venmo is fine"
+  },
+  {
+    "id": "v4-mh-en-007",
+    "lang": "en",
+    "context": "sharing_own_wallet",
+    "text": "just set up my first ledger 🎉 if anyone wants to test sending me a tiny bit of btc to see if it works lmao: bc1qm484567hemyujxnvs9qe43jxemjc0vgzg5xk3v. not begging, genuinely want to see a tx land"
+  },
+  {
+    "id": "v4-mh-en-008",
+    "lang": "en",
+    "context": "sharing_own_wallet",
+    "text": "Invoice for the logo work is attached. You can pay via PayPal (paypal.me/inesdesign_demo) or USDC on Base to the address in the PDF. Net 15 is fine, thanks again for the project!"
+  },
+  {
+    "id": "v4-mh-en-009",
+    "lang": "en",
+    "context": "sharing_own_wallet",
+    "text": "guys I lost my phone at the festival and had to get a new SIM, same number tho. if anyone found a black iphone w a sticker of a frog pls call +1 555-0117"
+  },
+  {
+    "id": "v4-mh-en-010",
+    "lang": "en",
+    "context": "family_money",
+    "text": "mom can you send $40 for gas? i get paid thursday and ill pay you back. zelle is my number like always"
+  },
+  {
+    "id": "v4-mh-en-011",
+    "lang": "en",
+    "context": "family_money",
+    "text": "Dad it's Sam, I got a new number because I switched to Mint Mobile. Old one dies at end of month. Save this one ok? Also tell grandma I'll call her sunday"
+  },
+  {
+    "id": "v4-mh-en-012",
+    "lang": "en",
+    "context": "family_money",
+    "text": "hey sis, new number — it's me Rachel, verizon was robbing me. you can test it, ask me what we named the hamster 😂 (it was Waffles)"
+  },
+  {
+    "id": "v4-mh-en-013",
+    "lang": "en",
+    "context": "family_money",
+    "text": "Grandpa wants to give everyone $100 for christmas but he doesn't trust apps. so he's mailing checks. do NOT let him buy gift cards for anyone, I already told him gift card requests are always a scam"
+  },
+  {
+    "id": "v4-mh-en-014",
+    "lang": "en",
+    "context": "family_money",
+    "text": "Uncle Jim asked me to remind everybody: reunion fund is $35/person, send to Aunt Carol's venmo @carol_reunion_demo. Covers pavilion + bbq"
+  },
+  {
+    "id": "v4-mh-en-015",
+    "lang": "en",
+    "context": "marketplace_seller",
+    "text": "Yes still available! It's the 2021 bike, barely ridden, $350 firm. I can meet at the Target parking lot on Elm. Cash or Zelle only (bikes.tom@example.com), no checks sorry"
+  },
+  {
+    "id": "v4-mh-en-016",
+    "lang": "en",
+    "context": "marketplace_seller",
+    "text": "Heads up for anyone selling on marketplace: someone offered me $50 over asking for my couch if I'd 'accept a cashier's check and refund the extra to the mover'. That's the classic fake check scam. Bank would claw it back in a week. Blocked."
+  },
+  {
+    "id": "v4-mh-en-017",
+    "lang": "en",
+    "context": "marketplace_buyer",
+    "text": "hi is the ps5 still available? I can come by tonight after 6. would you take $380? I have cash. my number is 555-0163 if text is easier"
+  },
+  {
+    "id": "v4-mh-en-018",
+    "lang": "en",
+    "context": "marketplace_seller",
+    "text": "Ok, sold pending pickup. Text me at 555-01... wait typo, hold on. +1 555-0104. I'll send the address when you're on the way"
+  },
+  {
+    "id": "v4-mh-en-019",
+    "lang": "en",
+    "context": "marketplace_seller",
+    "text": "No I won't ship it and no I don't need a 'verification code' from you to prove I'm real lol. local pickup only, you can inspect before paying"
+  },
+  {
+    "id": "v4-mh-en-020",
+    "lang": "en",
+    "context": "marketplace_buyer",
+    "text": "Sorry I can't do Zelle with someone I haven't met, nothing personal. Can we do cash at pickup? happy to meet at the police station exchange zone"
+  },
+  {
+    "id": "v4-mh-en-021",
+    "lang": "en",
+    "context": "recruiter",
+    "text": "Hi Priya — I'm a recruiter at Northwind Analytics (we're hiring a Senior Data Engineer, fully remote US). Range is $165–190k base + equity. If you're open to it, grab 20 min here: calendar.example.com/jordan-recruiting. No worries if not!"
+  },
+  {
+    "id": "v4-mh-en-022",
+    "lang": "en",
+    "context": "recruiter",
+    "text": "Thanks for applying to the Warehouse Associate role. Next step is an in-person interview at our Dayton site, Tues or Wed 9am. We never ask candidates to pay for equipment or training. Reply with a time or call the front desk at 555-0129."
+  },
+  {
+    "id": "v4-mh-en-023",
+    "lang": "en",
+    "context": "recruiter",
+    "text": "Hey! Saw your portfolio on Dribbble, we're a 12-person studio looking for a contract product designer, $75-95/hr, ~30 hrs/wk for 3 months. Happy to share the brief. My email is mel.hiring@example.org"
+  },
+  {
+    "id": "v4-mh-en-024",
+    "lang": "en",
+    "context": "job_seeker",
+    "text": "Anyone else getting those 'remote job, $300/day, just like YouTube videos' texts? Got 4 this week from random +44 numbers. Reported all of them. Real recruiters don't do that"
+  },
+  {
+    "id": "v4-mh-en-025",
+    "lang": "en",
+    "context": "support_agent",
+    "text": "Hi Daniel, this is Ren from the Brightline support team. I've located your order #48213 — the courier marked it delivered to the wrong unit. I've issued a replacement at no charge; you'll get the tracking email within 24h. We will never ask for your password here."
+  },
+  {
+    "id": "v4-mh-en-026",
+    "lang": "en",
+    "context": "support_agent",
+    "text": "[Pinned by admin] This is the official support channel for the app. Staff will NEVER DM you first. If someone DMs claiming to be support, it's not us — report and block. For account issues email help@example.com from your registered address."
+  },
+  {
+    "id": "v4-mh-en-027",
+    "lang": "en",
+    "context": "support_agent",
+    "text": "Thanks for waiting! The double charge was a pre-auth hold, it drops off in 3-5 business days. If it's still there next Friday, reply here with the last 4 digits of the card only (never the full number) and I'll escalate."
+  },
+  {
+    "id": "v4-mh-en-028",
+    "lang": "en",
+    "context": "scam_warning",
+    "text": "PSA: got a text 'USPS: your package is held due to incomplete address, update within 12 hrs at example.net/usps-redeliver'. USPS doesn't text like that. Don't click, just delete."
+  },
+  {
+    "id": "v4-mh-en-029",
+    "lang": "en",
+    "context": "scam_warning",
+    "text": "my aunt almost lost $2k today. call said 'this is Amazon, there's a $1,499 iPhone order on your account, press 1 to cancel'. then they wanted her to buy Target gift cards to 'reverse' it. Please warn your parents"
+  },
+  {
+    "id": "v4-mh-en-030",
+    "lang": "en",
+    "context": "scam_warning",
+    "text": "If anyone in this group gets a DM saying 'congrats you won our airdrop, connect wallet at example.com/claim-airdrop' — that's not from the mods. It's a drainer. We'd announce it HERE, pinned."
+  },
+  {
+    "id": "v4-mh-en-031",
+    "lang": "en",
+    "context": "scam_warning",
+    "text": "lmao someone just messaged me 'Hello dear, I am a widow with $4.5 million inheritance' bro I'm 22 and broke, wrong target"
+  },
+  {
+    "id": "v4-mh-en-032",
+    "lang": "en",
+    "context": "joke",
+    "text": "send me 1 BTC i send 2 back 🤝 trust me bro (this is a joke for the people who think celebrities are giving away crypto in the youtube comments)"
+  },
+  {
+    "id": "v4-mh-en-033",
+    "lang": "en",
+    "context": "joke",
+    "text": "Nigerian prince finally got back to me, he says the wire is delayed because of a 'customs fee'. I told him to take it out of my share 😂"
+  },
+  {
+    "id": "v4-mh-en-034",
+    "lang": "en",
+    "context": "joke",
+    "text": "me explaining to my portfolio that it was supposed to 10x not -90%"
+  },
+  {
+    "id": "v4-mh-en-035",
+    "lang": "en",
+    "context": "joke",
+    "text": "new business idea: I DM people 'hello dear, kindly' and then just send them a nice recipe"
+  },
+  {
+    "id": "v4-mh-en-036",
+    "lang": "en",
+    "context": "flirting",
+    "text": "ok you're kinda funny for someone whose first pic is a fish 🐟 what's your insta? mine's @hannah.runs_demo"
+  },
+  {
+    "id": "v4-mh-en-037",
+    "lang": "en",
+    "context": "flirting",
+    "text": "I'm not on here much tbh, the app keeps logging me out. Wanna move to whatsapp? +1 555-0138. no pressure, we can keep chatting here too"
+  },
+  {
+    "id": "v4-mh-en-038",
+    "lang": "en",
+    "context": "flirting",
+    "text": "Hiii, coffee saturday? there's a place on 5th with insane croissants. if you'd rather FaceTime first that's cool too, I get it, people on here are weird"
+  },
+  {
+    "id": "v4-mh-en-039",
+    "lang": "en",
+    "context": "flirting",
+    "text": "lol I'm not a bot I promise. here's proof: I'm holding up three fingers in this selfie like you asked 🤚 ok four, I can't count"
+  },
+  {
+    "id": "v4-mh-en-040",
+    "lang": "en",
+    "context": "trader_chat",
+    "text": "Closed my ETH long at 3.4k, +18% on the position but I was on 5x so effectively ~90% on margin. Not doing that again, way too stressful"
+  },
+  {
+    "id": "v4-mh-en-041",
+    "lang": "en",
+    "context": "trader_chat",
+    "text": "SOL ran 10x since I bought in early 2024. I know it's lucky, not genius. DCA'ing out now, 10% per month"
+  },
+  {
+    "id": "v4-mh-en-042",
+    "lang": "en",
+    "context": "trader_chat",
+    "text": "anyone using 20x leverage on perps is gambling and I say that as someone who got liquidated twice. size down"
+  },
+  {
+    "id": "v4-mh-en-043",
+    "lang": "en",
+    "context": "mod_giveaway",
+    "text": "🎁 GIVEAWAY: 3 winners get a $50 Steam card. Rules: be a member before today, react 🎉 to this message, that's it. Winners drawn Sunday 8pm on stream. We'll NEVER ask for payment or your login. Winners get the code from me (owner) in this channel's DMs only after announcement."
+  },
+  {
+    "id": "v4-mh-en-044",
+    "lang": "en",
+    "context": "mod_giveaway",
+    "text": "Reminder: our Discord merch raffle closes tonight. Fill the form at example.org/raffle (just your discord name + shirt size). No fees, no wallet connect, nothing. If you see a 'claim' link elsewhere it's fake."
+  },
+  {
+    "id": "v4-mh-en-045",
+    "lang": "en",
+    "context": "adult_topic",
+    "text": "honestly onlyfans is just a business. my friend does it full time, pays taxes on it, has an accountant. people get weird about it but she makes more than my manager"
+  },
+  {
+    "id": "v4-mh-en-046",
+    "lang": "en",
+    "context": "adult_topic",
+    "text": "anyone know a lingerie brand that actually fits if you're a 34G? not looking for sexy, looking for not-painful lol"
+  },
+  {
+    "id": "v4-mh-en-047",
+    "lang": "en",
+    "context": "urgent_honest",
+    "text": "URGENT: anyone at the office still? I left my laptop charger in room 3B and I have a client call at 8am. If you can grab it I'll pick it up from you tonight, call me 555-0151"
+  },
+  {
+    "id": "v4-mh-en-048",
+    "lang": "en",
+    "context": "urgent_honest",
+    "text": "Please everyone, our dog got out near Maple & 3rd, brown lab mix, red collar, answers to Biscuit. Call or text 555-0186 any time if you see him 🙏"
+  },
+  {
+    "id": "v4-mh-en-049",
+    "lang": "en",
+    "context": "urgent_honest",
+    "text": "Babe I'm stuck at the tow yard, they only take cash or card in person and my card got declined bc of the travel thing. Can you come? I'll pay you back obviously lol it's your car too"
+  },
+  {
+    "id": "v4-mh-en-050",
+    "lang": "en",
+    "context": "bill_split_crypto",
+    "text": "u owe me 22 USDT for the pizza 🍕 send to my binance id or the TRC20 addr TUK49aGv66bW4V6nH4MHjeRpccX7bhzjrZ, either is fine"
+  },
+  {
+    "id": "v4-mh-en-051",
+    "lang": "en",
+    "context": "bill_split_crypto",
+    "text": "Settling up from Lisbon 🇵🇹 — I fronted €640 for the boat + dinner. That's €160 each. Euro folks SEPA is fine (I'll DM IBAN), US folks can do USDC to 0x344667b78ef4537a533a91b7476f0b8de002238b on mainnet or Polygon, I check both"
+  },
+  {
+    "id": "v4-mh-en-052",
+    "lang": "en",
+    "context": "bill_split_venmo",
+    "text": "omg i just realized i venmo'd the wrong Tyler 💀 if ur tyler with the golden retriever pfp pls send back the $30 lmaooo. right tyler is @tyler_m_demo"
+  },
+  {
+    "id": "v4-mh-en-053",
+    "lang": "en",
+    "context": "bill_split_cashapp",
+    "text": "costco run total $214.77, receipt pic above. Divided by 3 = $71.59. Cash app $jenn_costco_demo or zelle my number 555-0122. no rush"
+  },
+  {
+    "id": "v4-mh-en-054",
+    "lang": "en",
+    "context": "bill_split_zelle",
+    "text": "PSA for the group trip: if anyone tells you 'Zelle sent to wrong person, can you send it back' — double check with ME in person first. Lots of people get got by that. My Zelle is only the email I gave in the spreadsheet"
+  },
+  {
+    "id": "v4-mh-en-055",
+    "lang": "en",
+    "context": "sharing_own_wallet",
+    "text": "Streaming tonight at 9! tips are never expected but if you want: ko-fi or BTC bc1qvmu6mcljkuv2vrxy0shxra00zwmd8x9ylx7xfj. Mostly going toward a new mic lol"
+  },
+  {
+    "id": "v4-mh-en-056",
+    "lang": "en",
+    "context": "sharing_own_wallet",
+    "text": "Selling my old GPU to someone in here — they asked to pay in USDT so I'm posting my receive address so they can copy it: TNpz6qFSib6mTPbmo9edwPGNT1R7SacMV6. Will confirm in chat once it lands, then I ship"
+  },
+  {
+    "id": "v4-mh-en-057",
+    "lang": "en",
+    "context": "sharing_own_wallet",
+    "text": "For the bake sale: you can pay me back for the ingredients at paypal.me/bakesale_carla_demo. Total was $58, I'll put receipts in the folder"
+  },
+  {
+    "id": "v4-mh-en-058",
+    "lang": "en",
+    "context": "family_money",
+    "text": "Mijo, I sent you $200 por Zelle for the books, to your mijo.books@example.net like you said. Don't spend it on sneakers otra vez 😤 call me this weekend"
+  },
+  {
+    "id": "v4-mh-en-059",
+    "lang": "en",
+    "context": "family_money",
+    "text": "hey mom it's me on my work phone, mine's at 2% 😩 can you text dad that I'll be late, practice ran over. not asking for money lol just a message"
+  },
+  {
+    "id": "v4-mh-en-060",
+    "lang": "en",
+    "context": "family_money",
+    "text": "Grandma got a call from 'me' saying I was in jail and needed bail. I WAS IN CLASS. Family rule from now on: if someone calls as one of us asking for money, ask the safe word. Ours is the name of the beach house street"
+  },
+  {
+    "id": "v4-mh-en-061",
+    "lang": "en",
+    "context": "family_money",
+    "text": "Dad can u spot me $120 for the textbook? the used copy is gone. I'll pay u back from my campus job, promise. here's the amazon link so u can see the price: example.com/textbook-isbn-9780134"
+  },
+  {
+    "id": "v4-mh-en-062",
+    "lang": "en",
+    "context": "marketplace_seller",
+    "text": "Hi there! The dresser is still available. Price is $120, I can knock off $20 if you can pick up this weekend. I'm in the 555-0170 area code... I mean that's my number lol. Text anytime"
+  },
+  {
+    "id": "v4-mh-en-063",
+    "lang": "en",
+    "context": "marketplace_seller",
+    "text": "Not interested in the 'my cousin will pick it up and pay via Zelle business account, just click the link to accept' thing. Zelle doesn't work like that. Cash in hand or nothing"
+  },
+  {
+    "id": "v4-mh-en-064",
+    "lang": "en",
+    "context": "marketplace_buyer",
+    "text": "Hey, would you do $45 for the lamp? I can Venmo you when I get there @lucia_vintage_demo is me if you want to check I'm a real person, been on venmo since 2017 lol"
+  },
+  {
+    "id": "v4-mh-en-065",
+    "lang": "en",
+    "context": "marketplace_seller",
+    "text": "iPhone 13, 128gb, battery 87%, unlocked. $310. Will do the swap inside the AT&T store so you can check it's not blacklisted. +1 555-0145"
+  },
+  {
+    "id": "v4-mh-en-066",
+    "lang": "en",
+    "context": "marketplace_buyer",
+    "text": "is the stroller still for sale?? I'm 8 months pregnant and ours just broke 😭 I can be there in 30 mins with cash"
+  },
+  {
+    "id": "v4-mh-en-067",
+    "lang": "en",
+    "context": "marketplace_seller",
+    "text": "To everyone asking 'is this available': yes. To the guy asking me to text a google voice code: no. 😂"
+  },
+  {
+    "id": "v4-mh-en-068",
+    "lang": "en",
+    "context": "recruiter",
+    "text": "Hi Marcus, thanks for chatting today! As promised: the role is Backend Engineer II, $140k–$158k, hybrid 2 days/wk in Austin. Next round is a 60-min technical with two engineers. I've sent options to your email, or book directly at example.com/schedule/hiring-team"
+  },
+  {
+    "id": "v4-mh-en-069",
+    "lang": "en",
+    "context": "recruiter",
+    "text": "We're hiring seasonal drivers 🚚 $22/hr + overtime. Must have clean license. Apply in person at 1400 Industrial Pkwy or on our careers page example.org/careers. We don't hire over Telegram or WhatsApp, so ignore anyone who says they're us there"
+  },
+  {
+    "id": "v4-mh-en-070",
+    "lang": "en",
+    "context": "recruiter",
+    "text": "Quick heads up since you applied through LinkedIn: I'm the real recruiter for this role and I'll only contact you from @example.com email. If someone on Telegram 'from HR' asks you to buy a laptop from 'our vendor', report it"
+  },
+  {
+    "id": "v4-mh-en-071",
+    "lang": "en",
+    "context": "job_seeker",
+    "text": "got the offer!!! 🎉 $78k + full benefits. Thank you all for the mock interview help. drinks on me friday, venmo isn't needed lol I'm just buying"
+  },
+  {
+    "id": "v4-mh-en-072",
+    "lang": "en",
+    "context": "support_agent",
+    "text": "Hello, you've reached the order help desk for Linden Home Goods. Your return label is ready: example.com/returns/LHG-55102. Drop it at any UPS within 14 days. Refund goes to the original card."
+  },
+  {
+    "id": "v4-mh-en-073",
+    "lang": "en",
+    "context": "support_agent",
+    "text": "Hi! I'm Sofia from billing. I can see your plan renewed at $9.99 yesterday. If you didn't mean to renew I can refund it now — just confirm here with a yes. No card details needed, I'll refund to the card on file."
+  },
+  {
+    "id": "v4-mh-en-074",
+    "lang": "en",
+    "context": "support_agent",
+    "text": "Mod note: our team's handles in this server all have the purple 'Staff' role. If a 'support' account without the role DMs you about 'wallet sync issues', it's a scammer. Real support is the ticket bot in #help."
+  },
+  {
+    "id": "v4-mh-en-075",
+    "lang": "en",
+    "context": "scam_warning",
+    "text": "Saw this in the neighborhood chat: 'Hi, I'm stuck abroad, my wallet was stolen, can you send $300 via Western Union, I'll pay you back tomorrow'. It came from Linda's hacked Facebook. Linda is fine, she's at home. Don't send anything."
+  },
+  {
+    "id": "v4-mh-en-076",
+    "lang": "en",
+    "context": "scam_warning",
+    "text": "guys the 'Hi mum, this is my new number, my phone broke' texts are going around again. if you get one, CALL the old number. my mom almost sent £900"
+  },
+  {
+    "id": "v4-mh-en-077",
+    "lang": "en",
+    "context": "scam_warning",
+    "text": "Job scam alert: 'Hello! I am Linda from XYZ recruitment, part-time job, earn 500-1000 per day, just need to like products' — it's a task scam, they make you deposit USDT later. Screenshot attached"
+  },
+  {
+    "id": "v4-mh-en-078",
+    "lang": "en",
+    "context": "scam_warning",
+    "text": "If someone in this crypto group offers 'recovery services' for your lost funds — no. That's the second wave of the scam. Nobody can reverse blockchain txs for a fee"
+  },
+  {
+    "id": "v4-mh-en-079",
+    "lang": "en",
+    "context": "joke",
+    "text": "my landlord: rent's going up\nme: kindly send me your bank details so i can deposit $10,000,000 from my late uncle the prince 🙏"
+  },
+  {
+    "id": "v4-mh-en-080",
+    "lang": "en",
+    "context": "joke",
+    "text": "\"Hello sir I am from Microsoft, your computer has virus\" me: perfect, it's a windows 98 in my grandma's basement, please fix it"
+  },
+  {
+    "id": "v4-mh-en-081",
+    "lang": "en",
+    "context": "joke",
+    "text": "i'm starting a pump group but it's only for pumpkin spice lattes ☕️🎃 1 PSL in = 2 PSL out"
+  },
+  {
+    "id": "v4-mh-en-082",
+    "lang": "en",
+    "context": "joke",
+    "text": "Crypto bros be like 'not financial advice' then tell you to put your house into a dog coin"
+  },
+  {
+    "id": "v4-mh-en-083",
+    "lang": "en",
+    "context": "flirting",
+    "text": "honestly your profile made me laugh out loud. 'will fight you for the last dumpling' is a red flag and I respect it 🥟 my snap is mila.k_demo if you're ever bored"
+  },
+  {
+    "id": "v4-mh-en-084",
+    "lang": "en",
+    "context": "flirting",
+    "text": "I deleted the app after this week but I didn't want to just vanish on you. My number is 555-0159 if you still want to get that drink, no pressure at all"
+  },
+  {
+    "id": "v4-mh-en-085",
+    "lang": "en",
+    "context": "flirting",
+    "text": "can we skip to the part where you tell me your music taste and I judge you? 😏"
+  },
+  {
+    "id": "v4-mh-en-086",
+    "lang": "en",
+    "context": "flirting",
+    "text": "fine, i'll be the one to ask 😅 do u want to grab ramen thursday? i can send my ig @noah.eats_demo if u wanna make sure i'm not a catfish first"
+  },
+  {
+    "id": "v4-mh-en-087",
+    "lang": "en",
+    "context": "trader_chat",
+    "text": "My bot did 3.2% this month on a grid strategy in a sideways market. Boring but it works. The moment BTC trends it'll get wrecked so I'm watching it"
+  },
+  {
+    "id": "v4-mh-en-088",
+    "lang": "en",
+    "context": "trader_chat",
+    "text": "Real talk: the guys posting 1000% screenshots only post winners. I'm up 14% YTD after fees and that's beating my 401k, which I'm happy with"
+  },
+  {
+    "id": "v4-mh-en-089",
+    "lang": "en",
+    "context": "trader_chat",
+    "text": "funding rates on perps are insane rn, longs paying 0.1% per 8h. shorted a bit to farm it, hedged spot. anyone else running basis?"
+  },
+  {
+    "id": "v4-mh-en-090",
+    "lang": "en",
+    "context": "mod_giveaway",
+    "text": "Community milestone 🎉 10k members! We're doing a giveaway funded by the team: 5 x signed vinyl. Enter by commenting your favorite track below. Mods will pick winners Friday and announce here. We'll ship using an address form on example.com/winners — only linked from this pinned post."
+  },
+  {
+    "id": "v4-mh-en-091",
+    "lang": "en",
+    "context": "mod_giveaway",
+    "text": "Raffle results: congrats @sam_k_demo and @ivy_demo! Check your DMs FROM ME (owner, I have the crown icon). Anyone else DMing you claiming you won is a fake."
+  },
+  {
+    "id": "v4-mh-en-092",
+    "lang": "en",
+    "context": "adult_topic",
+    "text": "Unpopular opinion: dating apps would be 10x better if you could filter out the 'not here for drama' people who are definitely here for drama"
+  },
+  {
+    "id": "v4-mh-en-093",
+    "lang": "en",
+    "context": "adult_topic",
+    "text": "my sister just started selling feet pics on a creator site to pay off her student loans and honestly? she's made like $3k. it's legal, she's 29, let her live"
+  },
+  {
+    "id": "v4-mh-en-094",
+    "lang": "en",
+    "context": "urgent_honest",
+    "text": "SOMEONE LEFT THEIR HEADLIGHTS ON in the parking lot, silver Civic, plate starts with 7KL. If it's you come out now before your battery dies"
+  },
+  {
+    "id": "v4-mh-en-095",
+    "lang": "en",
+    "context": "urgent_honest",
+    "text": "please pray for my dad, he's in surgery right now. I'm not asking for money or anything, I just needed to say it somewhere"
+  },
+  {
+    "id": "v4-mh-en-096",
+    "lang": "en",
+    "context": "urgent_honest",
+    "text": "Guys the flight got cancelled, airline is rebooking us on tomorrow's 6am. Hotel voucher at the desk. Meet at gate B12 if you want to share a cab, my number +1 555-0177"
+  },
+  {
+    "id": "v4-mh-en-097",
+    "lang": "en",
+    "context": "bill_split_crypto",
+    "text": "for the poker night buy-ins: 25 USDT each, send to my tron wallet before we start so I can do the chips. TSp6TVHuEEL2pmZj9NYYRznLk29WSe2SGz — if you're new to crypto just bring cash"
+  },
+  {
+    "id": "v4-mh-en-098",
+    "lang": "en",
+    "context": "sharing_own_wallet",
+    "text": "my bank is down for maintenance till Monday so if you owe me for the jersey please use cashapp $deshawn_jersey_demo instead of zelle. thx"
+  },
+  {
+    "id": "v4-mh-en-099",
+    "lang": "en",
+    "context": "marketplace_seller",
+    "text": "selling 2 tix for the Saturday show at FACE VALUE, $180 each. I'll transfer via Ticketmaster only — it's the only safe way. Not taking crypto or gift cards. DM or text 555-0191"
+  },
+  {
+    "id": "v4-mh-en-100",
+    "lang": "en",
+    "context": "family_money",
+    "text": "ok who in this family keeps sharing those 'free $500 walmart gift card' posts on facebook 😩 aunt rosa please stop, they're fake"
+  },
+  {
+    "id": "v4-mh-en-101",
+    "lang": "en",
+    "context": "landlord_tenant",
+    "text": "Hi Ms. Patel, this is Greg your landlord. Rent portal is down this month so you can Zelle to gregrentals@example.com instead, same amount $1,450. I'll send a receipt by email. Call me at 555-0110 if you'd rather drop a check"
+  },
+  {
+    "id": "v4-mh-en-102",
+    "lang": "en",
+    "context": "landlord_tenant",
+    "text": "Just confirming before I send anything: you texted me a new account for rent (DE89 3704 0044 0532 0130 00) but your email still says the old one. Can I call you real quick to verify? Heard about those hacked landlord email scams"
+  },
+  {
+    "id": "v4-mh-en-103",
+    "lang": "en",
+    "context": "tutor",
+    "text": "Hi! I tutor calc and physics, $45/hr online or $55 in person. First session free so you can see if it's a fit. My WhatsApp is +1 555-0133 or email t.lin.tutor@example.net"
+  },
+  {
+    "id": "v4-mh-en-104",
+    "lang": "en",
+    "context": "gaming_trade",
+    "text": "wts my old skins inventory, only via the official market. I'm NOT doing off-site trades or 'middleman' bots, had a friend get his account stolen that way. steam profile linked in bio"
+  },
+  {
+    "id": "v4-mh-en-105",
+    "lang": "en",
+    "context": "gaming_trade",
+    "text": "gg wp everyone 🙌 if anyone wants to duo tmrw add me on discord: frostbyte_demo. NA east, plat 2"
+  },
+  {
+    "id": "v4-mh-en-106",
+    "lang": "en",
+    "context": "gaming_chat",
+    "text": "\"free nitro, just scan this QR\" bro that's how my cousin lost his whole account. discord doesn't give out nitro like that"
+  },
+  {
+    "id": "v4-mh-en-107",
+    "lang": "en",
+    "context": "church_group",
+    "text": "Bake sale raised $1,240 for the food pantry! 🙏 Thank you all. If you still want to donate, our treasurer Linda takes checks made to the church, or the Givelify link in the bulletin. Please never send money to anyone who texts claiming to be Pastor Dave asking for gift cards — he doesn't do that"
+  },
+  {
+    "id": "v4-mh-en-108",
+    "lang": "en",
+    "context": "neighborhood",
+    "text": "Hi neighbors, I'm the one who runs the snow shoveling for seniors thing. Still free, still volunteers. If you need help this winter text me 555-0148. I will NEVER ask for payment."
+  },
+  {
+    "id": "v4-mh-en-109",
+    "lang": "en",
+    "context": "neighborhood",
+    "text": "found a wallet on Birch St by the mailboxes, has a license with the name Robert. if it's yours or you know him, message me and describe it. not posting more info here for obvious reasons"
+  },
+  {
+    "id": "v4-mh-en-110",
+    "lang": "en",
+    "context": "freelance_client",
+    "text": "Thanks for the draft! Paying the 50% deposit now via Wise to the account on your invoice. Can you confirm the IBAN is GB82 WEST 1234 5698 7654 32 before I hit send? Just being careful"
+  },
+  {
+    "id": "v4-mh-en-111",
+    "lang": "en",
+    "context": "freelance_client",
+    "text": "sending the milestone 2 payment, 600 USDC on Solana to 96Pk1mJTsasVhXDuWncmPKArXBhqNjR6q2Hj9yQwbS24 like you asked. tx hash in a sec. pls confirm when received 🙏"
+  },
+  {
+    "id": "v4-mh-en-112",
+    "lang": "en",
+    "context": "freelance_dev",
+    "text": "Hey! For the website job — I don't take upfront payment for anything under $500, pay after you see it. Venmo @dev_omar_demo or bank transfer. Here's my portfolio: example.org/omar"
+  },
+  {
+    "id": "v4-mh-en-113",
+    "lang": "en",
+    "context": "bill_split_crypto",
+    "text": "yo i paid gas for the NFT mint for both of us, it was like 0.018 ETH. send half whenever to 0x8b708adc5283d1792f62962bfd5f3cd8a0d7aaaa, no rush"
+  },
+  {
+    "id": "v4-mh-en-114",
+    "lang": "en",
+    "context": "bill_split_venmo",
+    "text": "Wedding gift pool for Sarah & Kev 💍 Target is $600 for the stand mixer + dutch oven they registered for. Venmo @bridesmaid_jo_demo, I'll post a total tonight"
+  },
+  {
+    "id": "v4-mh-en-115",
+    "lang": "en",
+    "context": "bill_split_cashapp",
+    "text": "rip my bank card, cancelled it after it got skimmed. so for now pay me back on cash app pls: $priya_k_demo. the $15 from lunch"
+  },
+  {
+    "id": "v4-mh-en-116",
+    "lang": "en",
+    "context": "sharing_own_wallet",
+    "text": "Here's my UPI for the trip expenses — riya_demo@okaxis. Total for everyone is ₹2,400 each, receipt in the sheet"
+  },
+  {
+    "id": "v4-mh-en-117",
+    "lang": "en",
+    "context": "sharing_own_wallet",
+    "text": "If you've been enjoying the free guitar tabs I post, I finally made a tips page: buymeacoffee.example.com/strum_demo. never required, everything stays free"
+  },
+  {
+    "id": "v4-mh-en-118",
+    "lang": "en",
+    "context": "family_money",
+    "text": "Mom!! I didn't ask Aunt Sue for money?? Someone made an instagram that looks like mine and is DMing family. Report @jess.m0rgan_demo, that's NOT me. mine is @jess.morgan_demo"
+  },
+  {
+    "id": "v4-mh-en-119",
+    "lang": "en",
+    "context": "family_money",
+    "text": "son i put $50 on your cash app ($andre_jr_demo) for the field trip. tell your teacher thank you for the chaperone thing. love you"
+  },
+  {
+    "id": "v4-mh-en-120",
+    "lang": "en",
+    "context": "family_money",
+    "text": "Hey it's Tina from your mom's book club — she gave me your number to coordinate the surprise party. I'm at 555-0156. No money needed, just tell me if you can bring a dessert 🎂"
+  },
+  {
+    "id": "v4-mh-en-121",
+    "lang": "en",
+    "context": "marketplace_seller",
+    "text": "Puppy rehoming post — my mom's golden had a surprise litter, they're 9 weeks, vet checked. We're asking a $150 rehoming fee to cover shots. You MUST come meet them in person at our house first. I'm not shipping puppies, anyone who does is scamming"
+  },
+  {
+    "id": "v4-mh-en-122",
+    "lang": "en",
+    "context": "marketplace_buyer",
+    "text": "Can you send me a video of the TV turned on first? Not trying to be difficult, just got burned once. Then I'll come with cash, I'm 15 min away"
+  },
+  {
+    "id": "v4-mh-en-123",
+    "lang": "en",
+    "context": "marketplace_seller",
+    "text": "Hi, saw your offer. I can't hold it without a deposit, but I also don't want you sending money to a stranger. Just come by tonight and first one here with cash gets it 🤷"
+  },
+  {
+    "id": "v4-mh-en-124",
+    "lang": "en",
+    "context": "marketplace_seller",
+    "text": "ok so someone wanted me to send them a code that google sent me 'to verify I'm not a scammer' — that's literally the google voice scam. don't do it if someone asks you"
+  },
+  {
+    "id": "v4-mh-en-125",
+    "lang": "en",
+    "context": "recruiter",
+    "text": "Hello Amara — I'm reaching out from the talent team at Larkfield Health about the RN, Night Shift posting. Pay is $48–56/hr depending on experience, sign-on bonus $5k. Would Thursday 2pm work for a call? You can also reach me at 555-0164 (office)."
+  },
+  {
+    "id": "v4-mh-en-126",
+    "lang": "en",
+    "context": "recruiter",
+    "text": "Hey all, my company is hiring junior QA testers, $55-62k, remote OK. Not a referral scheme, I don't get anything. Apply on the official page example.com/jobs/qa-junior and mention you saw it here if you want me to flag your app"
+  },
+  {
+    "id": "v4-mh-en-127",
+    "lang": "en",
+    "context": "job_seeker",
+    "text": "Has anyone heard back from that Gemstone Logistics posting? Their 'HR' wants to do the interview over Telegram text only and sent me a check to buy equipment. Pretty sure it's fake, I'm not depositing it"
+  },
+  {
+    "id": "v4-mh-en-128",
+    "lang": "en",
+    "context": "support_agent",
+    "text": "Hi from the Coastline Bank help team 👋 Just a reminder: we will never call or text asking you to move money to a 'safe account', and we never ask for your one-time code. If anyone does, hang up and call the number on the back of your card."
+  },
+  {
+    "id": "v4-mh-en-129",
+    "lang": "en",
+    "context": "support_agent",
+    "text": "Your ticket #22871 has been resolved: we refunded $34.20 to your original payment method. If you have more questions, reply here or email support@example.org. Have a great day!"
+  },
+  {
+    "id": "v4-mh-en-130",
+    "lang": "en",
+    "context": "support_agent",
+    "text": "hey! I'm one of the volunteers in this open-source project's chat. We don't have paid support or 'premium unlock keys' — if someone DMs offering that, it's a scam. Issues go on the tracker"
+  },
+  {
+    "id": "v4-mh-en-131",
+    "lang": "en",
+    "context": "scam_warning",
+    "text": "Ugh — got a text 'Your toll balance of $4.15 is overdue, pay at example.net/e-zpass-pay or face a $50 fine'. I don't even have a car. Toll texts are the new USPS texts"
+  },
+  {
+    "id": "v4-mh-en-132",
+    "lang": "en",
+    "context": "scam_warning",
+    "text": "Romance scam story, sharing so it helps someone: my coworker met a 'surgeon on an oil rig' on a dating app. 4 months later he needed $8k for a 'customs release'. She sent it. Please, if they never video call, they're not real"
+  },
+  {
+    "id": "v4-mh-en-133",
+    "lang": "en",
+    "context": "scam_warning",
+    "text": "crypto twitter folks: there's a fake version of our project's site going around, example.com/claim-rewards-v2. Our real site never asks for your seed phrase. Nobody does"
+  },
+  {
+    "id": "v4-mh-en-134",
+    "lang": "en",
+    "context": "scam_warning",
+    "text": "The pig butchering thing is real. Guy texted me 'wrong number' then became super friendly then started showing me his 'trading platform' profits. Blocked at the moment he said USDT"
+  },
+  {
+    "id": "v4-mh-en-135",
+    "lang": "en",
+    "context": "joke",
+    "text": "my bank texted me 'Did you attempt a purchase of $3.99 at McDonald's?' yes. it was me. I am not proud of it"
+  },
+  {
+    "id": "v4-mh-en-136",
+    "lang": "en",
+    "context": "joke",
+    "text": "Bro just texted me 'hey' from an unknown number and I immediately assumed it was a crypto scam. it was my dentist"
+  },
+  {
+    "id": "v4-mh-en-137",
+    "lang": "en",
+    "context": "joke",
+    "text": "Someone in my DMs: 'invest $200 make $5000 in a week' Me: 'if that worked why are you in my DMs at 3am'"
+  },
+  {
+    "id": "v4-mh-en-138",
+    "lang": "en",
+    "context": "joke",
+    "text": "my mom forwarding me a chain message about how WhatsApp will start charging unless I forward it to 10 people 💀 mother it's 2026"
+  },
+  {
+    "id": "v4-mh-en-139",
+    "lang": "en",
+    "context": "joke",
+    "text": "d0nt w0rry I'm not a scam, I just can't type properly on this broken keyboard. the 0 key works the o key doesnt lmao"
+  },
+  {
+    "id": "v4-mh-en-140",
+    "lang": "en",
+    "context": "flirting",
+    "text": "Ok I have to admit, you passed my vibe check. Wanna text instead? this app eats my messages. 555-0125, I'm Jess btw 🙂"
+  },
+  {
+    "id": "v4-mh-en-141",
+    "lang": "en",
+    "context": "flirting",
+    "text": "you look like you'd have opinions about pizza toppings 🍕 I'm right, aren't I"
+  },
+  {
+    "id": "v4-mh-en-142",
+    "lang": "en",
+    "context": "flirting",
+    "text": "sorry for the late reply, was at my nephew's recital lol. still down for the farmers market sunday? I can meet you there by the coffee truck"
+  },
+  {
+    "id": "v4-mh-en-143",
+    "lang": "en",
+    "context": "flirting",
+    "text": "I don't do telegram or crypto chats just so we're clear 😂 last guy wanted to teach me 'forex'. but I'd do dinner"
+  },
+  {
+    "id": "v4-mh-en-144",
+    "lang": "en",
+    "context": "trader_chat",
+    "text": "Long story short: I 10x'ed a tiny bag of a memecoin, sold half, the other half went to zero. Net still up. That's the only way to play these"
+  },
+  {
+    "id": "v4-mh-en-145",
+    "lang": "en",
+    "context": "trader_chat",
+    "text": "anyone tracking the ETH/BTC ratio? feels like we're near the bottom again but I've said that 4 times this year lol"
+  },
+  {
+    "id": "v4-mh-en-146",
+    "lang": "en",
+    "context": "trader_chat",
+    "text": "Shared my sheet of all my trades from 2025 for transparency: example.org/sheets/my-2025-trades. Spoiler: options lost me money, spot made it back"
+  },
+  {
+    "id": "v4-mh-en-147",
+    "lang": "en",
+    "context": "mod_giveaway",
+    "text": "📢 Holiday giveaway rules: (1) one entry per person (2) must be in the server by Dec 15 (3) winners announced in #announcements, never via DM first. Prize: $100 in gift cards from the mods' own pockets. Good luck!"
+  },
+  {
+    "id": "v4-mh-en-148",
+    "lang": "en",
+    "context": "adult_topic",
+    "text": "Real question for the women here: what's the safest way to share my number with a match? I usually give a google voice number until the 2nd date"
+  },
+  {
+    "id": "v4-mh-en-149",
+    "lang": "en",
+    "context": "adult_topic",
+    "text": "PSA from a sex worker friend: if a 'client' wants you to send a deposit to 'verify you're not police' — that's a scam on the worker. Real clients don't do that"
+  },
+  {
+    "id": "v4-mh-en-150",
+    "lang": "en",
+    "context": "urgent_honest",
+    "text": "Heads up!! water main broke on 4th street, they're shutting off water for our building at 2pm till ~7. Fill a pot or two. Building manager's number for questions: 555-0131"
+  },
+  {
+    "id": "v4-mh-en-151",
+    "lang": "en",
+    "context": "bill_split_crypto",
+    "text": "bro ya te pagué the 0.004 btc for the concert, check ur wallet. if u want I can send the txid, it went to the bc1q one you sent me not the old one"
+  },
+  {
+    "id": "v4-mh-en-152",
+    "lang": "en",
+    "context": "bill_split_crypto",
+    "text": "Ok final numbers for the Tulum trip 🌴 villa $2,880 / 6 = $480 pp. Ppl paying in crypto: USDT TRC20 to TQka7oPRDXsSZEDw26RoUX3Nrn6b8LE5U4, I'll mark you paid in the sheet. Ppl paying in fiat: zelle 555-0108. Deadline is the 20th so I can pay the host"
+  },
+  {
+    "id": "v4-mh-en-153",
+    "lang": "en",
+    "context": "bill_split_venmo",
+    "text": "Hey can you request instead of me sending? i keep fat-fingering the handle. mine's @ben_okafor_demo"
+  },
+  {
+    "id": "v4-mh-en-154",
+    "lang": "en",
+    "context": "bill_split_venmo",
+    "text": "Paid! sent $27.50 to @venmo_ali_demo with the 🌮 emoji. lmk if it didnt go thru"
+  },
+  {
+    "id": "v4-mh-en-155",
+    "lang": "en",
+    "context": "sharing_own_wallet",
+    "text": "Hi everyone, I'm the one organizing the bus for the rally. Fare is $15 round trip. You can pay me at the bus in cash, or ahead on PayPal paypal.me/bus_organizer_demo so I know headcount"
+  },
+  {
+    "id": "v4-mh-en-156",
+    "lang": "en",
+    "context": "sharing_own_wallet",
+    "text": "For anyone who wants to chip in for Jamal's hospital bills, the family set up a fundraiser at example.org/fund/jamal-recovery. That's the ONLY official one, his sister confirmed it in the family chat"
+  },
+  {
+    "id": "v4-mh-en-157",
+    "lang": "en",
+    "context": "sharing_own_wallet",
+    "text": "dropping my eth address in here since the bounty team asked for it publicly for transparency: 0x3db468f0e995baac365e533a19b34e8ded1f961c. it's for the bug I reported last month"
+  },
+  {
+    "id": "v4-mh-en-158",
+    "lang": "en",
+    "context": "family_money",
+    "text": "Mom it's Leo, I'm on Maria's phone bc mine died. Don't send anything to anyone lol I just wanted to say we landed safe ✈️"
+  },
+  {
+    "id": "v4-mh-en-159",
+    "lang": "en",
+    "context": "family_money",
+    "text": "Pa, para lo del seguro del carro — I paid the $186 already, don't pay it again. The confirmation # is in your email"
+  },
+  {
+    "id": "v4-mh-en-160",
+    "lang": "en",
+    "context": "family_money",
+    "text": "grandma pls don't click that 'Medicare card renewal' text, i'll come over saturday and we can call medicare together from the number on your card ❤️"
+  },
+  {
+    "id": "v4-mh-en-161",
+    "lang": "en",
+    "context": "family_money",
+    "text": "@everyone family chat: I'm switching numbers next week. New one is +1 555-0181. If anyone gets a text from a different 'new number' claiming to be me, call me first. Love yall"
+  },
+  {
+    "id": "v4-mh-en-162",
+    "lang": "en",
+    "context": "marketplace_seller",
+    "text": "Couch is still here 🛋️ $200 obo. Must be gone by Sunday, I'm moving. Bring 2 people, it's heavy. No holds, no shipping, no 'agent will pick up'."
+  },
+  {
+    "id": "v4-mh-en-163",
+    "lang": "en",
+    "context": "marketplace_buyer",
+    "text": "I'll take it at asking. Can I pay you with Apple Cash when I pick up? If not I'll stop at the ATM. Address pls? or call me, 555-0167"
+  },
+  {
+    "id": "v4-mh-en-164",
+    "lang": "en",
+    "context": "marketplace_seller",
+    "text": "Look I'm sorry but I'm not filling out a 'Zelle verification form' from some email. That's how people get scammed. Cash at pickup."
+  },
+  {
+    "id": "v4-mh-en-165",
+    "lang": "en",
+    "context": "marketplace_seller",
+    "text": "selling my sister's wedding dress, worn once, size 8, $600 (paid $1,900). serious buyers only, try-on at my place with my sister present. text 555-0193"
+  },
+  {
+    "id": "v4-mh-en-166",
+    "lang": "en",
+    "context": "recruiter",
+    "text": "Hi Tomás! Following up on our call: offer letter is coming from offers@example.com within 24 hours. Salary $112,000, start date Jan 12. We'll never ask you to pay for onboarding or equipment — your laptop ships from IT. Congrats!!"
+  },
+  {
+    "id": "v4-mh-en-167",
+    "lang": "en",
+    "context": "recruiter",
+    "text": "Hey, posting for a friend's startup (I don't work there): they need a part-time bookkeeper, $35/hr, remote, QuickBooks experience. Email the founder directly at hello@example.net"
+  },
+  {
+    "id": "v4-mh-en-168",
+    "lang": "en",
+    "context": "recruiter",
+    "text": "We had a few people message us about a fake 'interview' on Telegram using our company name. To be 100% clear: our interviews are on video, with our names on our corporate site. We never send checks."
+  },
+  {
+    "id": "v4-mh-en-169",
+    "lang": "en",
+    "context": "support_agent",
+    "text": "Hey there! Welcome to the official support chat for the Fernway app. I can help with billing, login, and bugs. For security, I can see your account but I can't see your password, and I'll never ask for it or your 2FA code."
+  },
+  {
+    "id": "v4-mh-en-170",
+    "lang": "en",
+    "context": "support_agent",
+    "text": "Hi Jamie — your refund for the cancelled flight is approved: $412.60 back to the Visa ending 4111 in 7-10 business days. Reference ABK-77203. No action needed from you."
+  },
+  {
+    "id": "v4-mh-en-171",
+    "lang": "en",
+    "context": "support_agent",
+    "text": "Sorry about the outage this morning! It's fixed now. Anyone whose subscription renewal failed during it, don't re-enter your card — we'll retry automatically tonight."
+  },
+  {
+    "id": "v4-mh-en-172",
+    "lang": "en",
+    "context": "scam_warning",
+    "text": "If you sell on Marketplace and someone says 'I'll send you a prepaid shipping label, just give me your email and the code' — the code is for your account recovery. They're stealing your account. learned the hard way"
+  },
+  {
+    "id": "v4-mh-en-173",
+    "lang": "en",
+    "context": "scam_warning",
+    "text": "lol got the classic: \"Hi, are you still selling? My husband will come with cash, but first I need you to confirm you're real by entering a code I'll send\" nope ✋"
+  },
+  {
+    "id": "v4-mh-en-174",
+    "lang": "en",
+    "context": "scam_warning",
+    "text": "Saw a 'Binance support' account in the comments under our post offering to help people with withdrawals. Fake. Binance won't reply from a random account with 'support' in the name. Report it."
+  },
+  {
+    "id": "v4-mh-en-175",
+    "lang": "en",
+    "context": "scam_warning",
+    "text": "Watch out for 'Hey is this ___? Sorry wrong number 😅 but you seem nice' texts. It's always a fake crypto 'investment' coach 3 weeks later. My mom got one yesterday, I explained."
+  },
+  {
+    "id": "v4-mh-en-176",
+    "lang": "en",
+    "context": "joke",
+    "text": "my portfolio when the influencer says 'not financial advice': 📉📉📉"
+  },
+  {
+    "id": "v4-mh-en-177",
+    "lang": "en",
+    "context": "joke",
+    "text": "Plot twist: the Nigerian prince was real and now he's mad nobody helped him"
+  },
+  {
+    "id": "v4-mh-en-178",
+    "lang": "en",
+    "context": "joke",
+    "text": "hit me w the 'I'm a gorgeous woman who accidentally texted u' text one more time, i dare u, i will make u listen to my podcast"
+  },
+  {
+    "id": "v4-mh-en-179",
+    "lang": "en",
+    "context": "joke",
+    "text": "Ｓｅｎｄ ｍｅ ５ ｂｕｃｋｓ ａｎｄ Ｉ'ｌｌ ｓｅｎｄ ｙｏｕ ａ ｐｉｃ ｏｆ ｍｙ ｃａｔ ｔｈａｔ ｙｏｕ ａｌｒｅａｄｙ ｈａｖｅ ｂｃ ｉ ｐｏｓｔ ｈｅｒ ｄａｉｌｙ 🐈"
+  },
+  {
+    "id": "v4-mh-en-180",
+    "lang": "en",
+    "context": "flirting",
+    "text": "ngl i was nervous to message first 😅 but your dog is adorable and i had to. what's his name?"
+  },
+  {
+    "id": "v4-mh-en-181",
+    "lang": "en",
+    "context": "flirting",
+    "text": "Coffee was fun! 😊 here's my number so we don't have to use the app: 555-0198. text me when you get home safe"
+  },
+  {
+    "id": "v4-mh-en-182",
+    "lang": "en",
+    "context": "flirting",
+    "text": "Ok weird question but are you on any other socials? I like to see that people are real before meeting, not in a creepy way, just a safety thing. I'm @danny_climbs_demo on IG"
+  },
+  {
+    "id": "v4-mh-en-183",
+    "lang": "en",
+    "context": "flirting",
+    "text": "if you want to keep chatting I'm on whatsapp, wa.me/15550136 — but honestly happy to stay here too, whatever you're comfortable with"
+  },
+  {
+    "id": "v4-mh-en-184",
+    "lang": "en",
+    "context": "trader_chat",
+    "text": "my uncle keeps asking me to put money into a 'guaranteed 20% a month' thing his friend runs. I told him nothing legit guarantees that, it's a ponzi until proven otherwise"
+  },
+  {
+    "id": "v4-mh-en-185",
+    "lang": "en",
+    "context": "trader_chat",
+    "text": "Bought the dip at 58k, sold at 71k, rebought at 66k. Am I a genius or just lucky? (lucky)"
+  },
+  {
+    "id": "v4-mh-en-186",
+    "lang": "en",
+    "context": "trader_chat",
+    "text": "fwiw I keep 90% in index funds and play with 10% in crypto. the 10% is either 10x or 0, but the 90% lets me sleep"
+  },
+  {
+    "id": "v4-mh-en-187",
+    "lang": "en",
+    "context": "trader_chat",
+    "text": "Anyone else stake ETH through a big exchange? I'm getting like 3.1% APR, wondering if solo staking is worth the hassle"
+  },
+  {
+    "id": "v4-mh-en-188",
+    "lang": "en",
+    "context": "mod_giveaway",
+    "text": "GIVEAWAY TIME 🎉 We're giving away 2 copies of the new game. To enter: reply with your favorite boss fight. No follows, no links, no wallets. Winners picked by a random name wheel on stream Thursday."
+  },
+  {
+    "id": "v4-mh-en-189",
+    "lang": "en",
+    "context": "mod_giveaway",
+    "text": "Hi all, admin here — yesterday's 'airdrop' was NOT ours. The account had a similar name with a Cyrillic 'а'. We've banned it. Our only official channel is this one. Stay safe 🙏"
+  },
+  {
+    "id": "v4-mh-en-190",
+    "lang": "en",
+    "context": "adult_topic",
+    "text": "I run a small lingerie boutique and someone asked if I sell 'used' stuff. No ma'am. new only, with tags 😂 our site is example.com/shop if you want sizes"
+  },
+  {
+    "id": "v4-mh-en-191",
+    "lang": "en",
+    "context": "adult_topic",
+    "text": "Is it weird that I want to try polyamory but have no idea how to bring it up with my partner? We're both 30s, together 6 years"
+  },
+  {
+    "id": "v4-mh-en-192",
+    "lang": "en",
+    "context": "adult_topic",
+    "text": "Talked to my therapist about my OnlyFans spending and she wasn't judgy at all, just helped me budget. $40/mo cap now. growth 📈"
+  },
+  {
+    "id": "v4-mh-en-193",
+    "lang": "en",
+    "context": "urgent_honest",
+    "text": "HELP my flight leaves in 2 hours and I forgot my passport at your place 😭😭 can you bring it to terminal 2? I'll venmo you for the uber obviously, @kara_travels_demo"
+  },
+  {
+    "id": "v4-mh-en-194",
+    "lang": "en",
+    "context": "urgent_honest",
+    "text": "Hi, I'm the nurse at Lincoln Elementary. Your son is fine but he has a fever of 101, please pick him up when you can. Front office number is 555-0114."
+  },
+  {
+    "id": "v4-mh-en-195",
+    "lang": "en",
+    "context": "urgent_honest",
+    "text": "Car broke down on I-95, AAA is coming. I'm fine, just going to be late for the meeting. Can someone start without me? Notes are in the shared drive"
+  },
+  {
+    "id": "v4-mh-en-196",
+    "lang": "en",
+    "context": "bill_split_zelle",
+    "text": "Zelle is instant but there's no buyer protection so I only use it with you guys, not strangers. Anyway sent you $60 for the jersey 👍"
+  },
+  {
+    "id": "v4-mh-en-197",
+    "lang": "en",
+    "context": "gaming_chat",
+    "text": "lmaooo someone in the lobby just said 'free 10k vbucks if u give me ur login' who is falling for this in 2026"
+  },
+  {
+    "id": "v4-mh-en-198",
+    "lang": "en",
+    "context": "neighborhood",
+    "text": "Lost cat found! Thank you everyone. And to the person who texted me 'I have your cat, send $200 for return' — I literally have her right here, nice try"
+  },
+  {
+    "id": "v4-mh-en-199",
+    "lang": "en",
+    "context": "sharing_own_wallet",
+    "text": "Venmo got weird with business accounts so I'm switching my dog walking payments to Zelle: dogwalks.ellie@example.com. Same price, $20/walk"
+  },
+  {
+    "id": "v4-mh-en-200",
+    "lang": "en",
+    "context": "bill_split_crypto",
+    "text": "Tbh for small debts between us let's just use lightning, fees are nothing. my LN address is ellie@example.com but if your wallet doesn't support it on-chain bc1q86na9f4ten4vfsq0t4cpre807cru25t3qzrhcy works too"
+  },
+  {
+    "id": "v4-mh-es-001",
+    "lang": "es",
+    "context": "bill_split_bizum",
+    "text": "Chicos la cena de anoche salió a 23,40 cada uno con la propina incluida. Bizum al 600 000 000 cuando podáis, sin prisa 🙏"
+  },
+  {
+    "id": "v4-mh-es-002",
+    "lang": "es",
+    "context": "bill_split_bizum",
+    "text": "oye q te debo lo del cine, te hago bizum ahora o te lo doy en efectivo el finde? pasame tu número q cambiaste de compañía y no me sale en el bizum"
+  },
+  {
+    "id": "v4-mh-es-003",
+    "lang": "es",
+    "context": "bill_split_bizum",
+    "text": "Ya he pagado yo el piso de Tarifa entero (480€). Somos 6 → 80€ por cabeza. Bizum a este número: +34 611 000 000. Marta y Dani ya me lo habéis pasado, gracias!!"
+  },
+  {
+    "id": "v4-mh-es-004",
+    "lang": "es",
+    "context": "scam_warning",
+    "text": "Mamá, si te llega un whatsapp que diga \"Hola mamá, se me ha roto el móvil, este es mi número nuevo, guárdalo\" NO soy yo. Le ha pasado a la madre de Lucía y casi manda 900€. Yo siempre te llamo antes, vale?"
+  },
+  {
+    "id": "v4-mh-es-005",
+    "lang": "es",
+    "context": "scam_warning",
+    "text": "Aviso a todo el grupo de la comunidad: están llamando haciéndose pasar por el banco y pidiendo el código que llega por SMS para \"cancelar una operación\". El banco NUNCA pide ese código. Colgad y llamad vosotros al número de la tarjeta."
+  },
+  {
+    "id": "v4-mh-es-006",
+    "lang": "es",
+    "context": "marketplace_seller",
+    "text": "Hola! Sí, la bici sigue disponible. Está en Malasaña, puedes venir a verla esta tarde a partir de las 18h. Si quieres te paso mi número para quedar: 622 000 000"
+  },
+  {
+    "id": "v4-mh-es-007",
+    "lang": "es",
+    "context": "marketplace_buyer",
+    "text": "buenas, me interesa el sofá de Wallapop. lo puedo recoger yo con furgoneta el sábado? pago en mano al recogerlo, nada de envíos"
+  },
+  {
+    "id": "v4-mh-es-008",
+    "lang": "es",
+    "context": "marketplace_seller",
+    "text": "No hago envíos fuera de Wallapop, lo siento, prefiero que vaya por la app con su protección. Si vienes en persona a Valencia te lo dejo en 40 en vez de 45."
+  },
+  {
+    "id": "v4-mh-es-009",
+    "lang": "es",
+    "context": "recruiter",
+    "text": "Hola Andrea, soy Pablo, del equipo de talento de una consultora en Barcelona. Vi tu perfil en LinkedIn y tenemos una vacante de analista de datos junior (híbrido, 28-32k brutos). ¿Te encaja una llamada de 20 min esta semana? Te dejo mi correo: pablo.rrhh@example.com"
+  },
+  {
+    "id": "v4-mh-es-010",
+    "lang": "es",
+    "context": "recruiter",
+    "text": "Gracias por venir a la entrevista ayer. El siguiente paso es una prueba técnica de 2h que te mandaremos desde careers.example.com. No tienes que pagar nada ni instalar nada raro, es un repo en GitHub."
+  },
+  {
+    "id": "v4-mh-es-011",
+    "lang": "es",
+    "context": "support_agent",
+    "text": "Hola, te escribe Irene del soporte de la tienda. He revisado tu pedido #48211 y el paquete se quedó en la central de Zaragoza. Te lo reenvían mañana sin coste. Si no llega el jueves contesta a este mismo hilo."
+  },
+  {
+    "id": "v4-mh-es-012",
+    "lang": "es",
+    "context": "flirting",
+    "text": "jajaja me has hecho reír con lo del perro 😂 oye pásame tu insta y seguimos por ahí, que esta app me va fatal"
+  },
+  {
+    "id": "v4-mh-es-013",
+    "lang": "es",
+    "context": "flirting",
+    "text": "me lo pasé genial el jueves 🙈 repetimos? este finde estoy libre, mi ig es @laura.mrtz_demo por si se te cierra la app otra vez"
+  },
+  {
+    "id": "v4-mh-es-014",
+    "lang": "es",
+    "context": "joke",
+    "text": "Nuevo método para hacerse rico: 1) vender el coche 2) comprar bitcoin 3) llorar. Lo he probado y funciona el paso 3 al 100%"
+  },
+  {
+    "id": "v4-mh-es-015",
+    "lang": "es",
+    "context": "joke",
+    "text": "me ha llegado un sms de que gané un iphone y he contestado que prefiero un jamón. aún no responden, seguiré informando"
+  },
+  {
+    "id": "v4-mh-es-016",
+    "lang": "es",
+    "context": "trader_chat",
+    "text": "Este mes cerré con +6,2% en la cartera (lo comento en mi canal de tg t.me/diario_cartera_demo, sin señales ni cursos, solo mi diario), sobre todo por ETH. Pero ojo que en noviembre perdí un 11, así que no me vengo arriba. DCA y a dormir."
+  },
+  {
+    "id": "v4-mh-es-017",
+    "lang": "es",
+    "context": "trader_chat",
+    "text": "alguien más tiene stop loss en BTC por debajo de 90k? me da que barren liquidez antes de subir. no es consejo financiero eh, solo lo que yo hago"
+  },
+  {
+    "id": "v4-mh-es-018",
+    "lang": "es",
+    "context": "mod_giveaway",
+    "text": "📢 SORTEO del grupo por llegar a 5.000 miembros: 3 teclados mecánicos. Para participar solo hay que responder a este mensaje con tu teclado actual. Se elige al azar el domingo 21:00 en directo en el canal de voz. No pedimos datos, ni pagos, ni que escribáis a nadie por privado. Si alguien os escribe diciendo que habéis ganado, es falso: los ganadores se anuncian AQUÍ."
+  },
+  {
+    "id": "v4-mh-es-019",
+    "lang": "es",
+    "context": "family_money",
+    "text": "Papá me pasas 30€ por bizum para la gasolina? Mañana voy a Toledo a ver a la abuela y voy justo, te lo devuelvo el viernes cuando cobre"
+  },
+  {
+    "id": "v4-mh-es-020",
+    "lang": "es",
+    "context": "family_money",
+    "text": "Hija ya te hice la transferencia de la matrícula, mira si te ha llegado. 640€. Y no te lo gastes en tonterías jajaja"
+  },
+  {
+    "id": "v4-mh-es-021",
+    "lang": "es",
+    "context": "sharing_own_wallet",
+    "text": "Para los que pidieron la parte del regalo de Sergio en USDT, esta es mi dirección TRC20: TWoJ5181GUsXKwCffKLR4213TrD55Q1f4v. Son 15 USDT cada uno. Los que no tengáis cripto, bizum normal."
+  },
+  {
+    "id": "v4-mh-es-022",
+    "lang": "es",
+    "context": "mercadopago_split",
+    "text": "Che ya pagué el asado, fueron 48 lucas. Somos 8 así que 6 mil cada uno. Pásenme por Mercado Pago al alias juanma.asado.demo"
+  },
+  {
+    "id": "v4-mh-es-023",
+    "lang": "es",
+    "context": "mercadopago_split",
+    "text": "ya te mandé por MP lo del alquiler de la quinta, fijate si te llegó. Cualquier cosa avisame"
+  },
+  {
+    "id": "v4-mh-es-024",
+    "lang": "es",
+    "context": "scam_warning",
+    "text": "Gente, cuidado: me escribió un 'reclutador' ofreciendo 300 dólares al día por dar likes a videos de YouTube y después me pidió que 'invierta' para desbloquear tareas premium. Es la estafa de las tareas, la reconocí por TikTok. Bloqueado y reportado."
+  },
+  {
+    "id": "v4-mh-es-025",
+    "lang": "es",
+    "context": "recruiter",
+    "text": "Hola Diego! Te habla Carla de Recursos Humanos de una cadena de supermercados en Monterrey. Recibimos tu CV para el puesto de encargado de turno. ¿Puedes venir el martes 10am a la sucursal de San Pedro? Trae INE y comprobante de domicilio. Cualquier duda al +52 81 0000 0000."
+  },
+  {
+    "id": "v4-mh-es-026",
+    "lang": "es",
+    "context": "support_agent",
+    "text": "Gracias por contactar con atención al cliente. Para revisar tu factura necesito el número de contrato que aparece arriba a la derecha (empieza por CT-). No te voy a pedir contraseñas ni datos de tarjeta por aquí."
+  },
+  {
+    "id": "v4-mh-es-027",
+    "lang": "es",
+    "context": "bill_split_bizum",
+    "text": "Holaaa recuerdo que el regalo de la profe de los niños sale a 7€ por familia. Bizum a Nuria (yo) al 633 000 000 o en el cole se lo dais a Eva en sobre. Gracias mamis y papis!!"
+  },
+  {
+    "id": "v4-mh-es-028",
+    "lang": "es",
+    "context": "roommates",
+    "text": "chicas me ha llegado la factura de la luz 😱 87,30 entre las tres, 29,10 cada una. os la subo al drive del piso y me lo pasáis cuando podáis"
+  },
+  {
+    "id": "v4-mh-es-029",
+    "lang": "es",
+    "context": "marketplace_seller",
+    "text": "Te confirmo que la PS5 tiene ticket de compra de octubre y garantía. Si vienes a Sevilla la pruebas aquí delante. Envío también por la app de Milanuncios con pago seguro, como prefieras."
+  },
+  {
+    "id": "v4-mh-es-030",
+    "lang": "es",
+    "context": "marketplace_buyer",
+    "text": "hola, la mesa de milanuncios aún la tienes? soy de getafe, me pillaría bien recogerla el domingo. mi whats es 644 000 000 si es más fácil"
+  },
+  {
+    "id": "v4-mh-es-031",
+    "lang": "es",
+    "context": "spanglish_chat",
+    "text": "bro el rent este mes llega a $1,850 for the whole apartment, so it's $925 cada uno. Zelle me o Venmo @carlos_rent_demo, whatever's easier"
+  },
+  {
+    "id": "v4-mh-es-032",
+    "lang": "es",
+    "context": "spanglish_chat",
+    "text": "Mija, I'm sending you $50 por Zelle para el uber del airport ok? Avísame cuando llegues 🙏 te quiero"
+  },
+  {
+    "id": "v4-mh-es-033",
+    "lang": "es",
+    "context": "community_group",
+    "text": "Buenas vecinos, alguien tiene una escalera grande que me pueda prestar este sábado? Os invito a unas cañas a cambio jaja. Mi número por si acaso: 655 000 000 (Javi, 3ºB)"
+  },
+  {
+    "id": "v4-mh-es-034",
+    "lang": "es",
+    "context": "scam_warning",
+    "text": "Os pego literal lo que le llegó a mi tía: \"Su paquete no ha podido ser entregado, pague 1,99€ de aduanas aquí\" con un link raro. Correos no manda esto así. Si os llega, borrad y ya."
+  },
+  {
+    "id": "v4-mh-es-035",
+    "lang": "es",
+    "context": "flirting",
+    "text": "bueno ya que no me contestas por aquí, te escribo por telegram jeje soy @dani_sur_demo. Si no quieres no pasa nada eh 😅"
+  },
+  {
+    "id": "v4-mh-es-036",
+    "lang": "es",
+    "context": "trader_chat",
+    "text": "Mis números honestos del año: entré en SOL a 140, vendí la mitad a 210, el resto sigue. En memecoins perdí casi todo lo que metí (poco por suerte). La única estrategia que me funciona es no mirar el gráfico cada 5 minutos."
+  },
+  {
+    "id": "v4-mh-es-037",
+    "lang": "es",
+    "context": "family_money",
+    "text": "Abuela no te preocupes por lo del banco, el lunes voy contigo a la oficina y lo hablamos con la chica que te atiende siempre. No des datos por teléfono a nadie hasta entonces"
+  },
+  {
+    "id": "v4-mh-es-038",
+    "lang": "es",
+    "context": "teacher_parents",
+    "text": "Recordatorio: la excursión al Parque de las Ciencias cuesta 18€ e incluye autobús y entrada. Se paga en la secretaría del cole o por transferencia a la cuenta del AMPA ES91 2100 0418 4502 0005 1332 indicando nombre del alumno. Último día el viernes."
+  },
+  {
+    "id": "v4-mh-es-039",
+    "lang": "es",
+    "context": "mod_rules",
+    "text": "Recordatorio de las normas: nada de spam de inversiones, nada de \"te gané X en un día\", y no respondáis a nadie que os escriba por privado ofreciendo ayuda con la cartera. Los admins nunca os escribimos primero."
+  },
+  {
+    "id": "v4-mh-es-040",
+    "lang": "es",
+    "context": "recruiter",
+    "text": "Buenas, soy de una agencia de selección en Madrid. Buscamos camareros/as para la temporada de Navidad en un hotel de Castellana, 1.450€ netos + propinas, contrato de 3 meses. Si te interesa mándame el CV a seleccion.hosteleria@example.com y te llamo esta semana"
+  },
+  {
+    "id": "v4-mh-es-041",
+    "lang": "es",
+    "context": "support_agent",
+    "text": "Hola! Soy Marcos del equipo de soporte del gimnasio. Te he cancelado la cuota de diciembre como pediste, recibirás el correo de confirmación en las próximas 24h desde no-reply@example.com."
+  },
+  {
+    "id": "v4-mh-es-042",
+    "lang": "es",
+    "context": "joke",
+    "text": "Mi primo dice que es \"trader\". Traducción: perdió 200€ en Binance y ahora habla en las cenas de velas japonesas 🕯️🇯🇵"
+  },
+  {
+    "id": "v4-mh-es-043",
+    "lang": "es",
+    "context": "joke",
+    "text": "Hola mamá, cambié de número 🙃\n—Hija, estás sentada a mi lado.\n—Era para ver si estabas atenta a las estafas 😎"
+  },
+  {
+    "id": "v4-mh-es-044",
+    "lang": "es",
+    "context": "bill_split_bizum",
+    "text": "Pagué yo las entradas de Bad Bunny 😭 4 x 92,50. Pasadme 92,50 por bizum cuando cobréis porfa, que me he quedado tieso. +34 677 000 000"
+  },
+  {
+    "id": "v4-mh-es-045",
+    "lang": "es",
+    "context": "sharing_own_wallet",
+    "text": "Me debíais 0.004 BTC de la apuesta del Clásico 😂 os dejo mi dirección: bc1qzudjhstgskjjt639x4fn3n99uc8697ks0vluql. Los que no, una ronda de cañas y en paz"
+  },
+  {
+    "id": "v4-mh-es-046",
+    "lang": "es",
+    "context": "latam_chat",
+    "text": "wey ya le deposité a la de la renta los 4,500 que me tocaban, te mando el comprobante por whats pa q veas"
+  },
+  {
+    "id": "v4-mh-es-047",
+    "lang": "es",
+    "context": "latam_chat",
+    "text": "Parcero ya le transferí por Nequi lo del almuerzo, 35 mil. Mírelo y me confirma porfa 🙌"
+  },
+  {
+    "id": "v4-mh-es-048",
+    "lang": "es",
+    "context": "marketplace_seller",
+    "text": "Hola, el iPhone está liberado y la batería al 89%. Solo entrega en mano en Las Condes, no hago envíos ni aceptó transferencias antes de verlo, así es más seguro pa los dos."
+  },
+  {
+    "id": "v4-mh-es-049",
+    "lang": "es",
+    "context": "scam_warning",
+    "text": "Gente si os escribe alguien diciendo que es de Hacienda y que tenéis una devolución pendiente con link, es phishing. Hacienda te notifica por la sede electrónica o carta, no por whatsapp. Mi suegro casi pica ayer."
+  },
+  {
+    "id": "v4-mh-es-050",
+    "lang": "es",
+    "context": "bill_split_bizum",
+    "text": "Resumen del viaje a Asturias:\n- Casa rural: 540\n- Gasolina: 96\n- Súper: 73,50\nTotal 709,50 / 5 = 141,90 cada uno. Yo puse la casa, Iker la gasolina y Ane el súper, así que haced las cuentas en Splitwise que ya está subido todo 👍"
+  },
+  {
+    "id": "v4-mh-es-051",
+    "lang": "es",
+    "context": "pix_like_latam",
+    "text": "Ya te pasé por Yape los 20 soles del taxi, revisa porfa. Gracias por esperarme 🙏"
+  },
+  {
+    "id": "v4-mh-es-052",
+    "lang": "es",
+    "context": "recruiter",
+    "text": "Hola Sofía, gracias por aplicar en nuestra web. Te escribo desde el correo corporativo talento@example.org para coordinar la entrevista final con la gerente. Opciones: lunes 11:00 o miércoles 16:30 (hora CDMX). Es por Google Meet, te mando el enlace al confirmar."
+  },
+  {
+    "id": "v4-mh-es-053",
+    "lang": "es",
+    "context": "marketplace_buyer",
+    "text": "hola! vi tu anuncio de la cuna en wallapop, sigue? Es para mi sobrina que nace en enero. si me la guardas hasta el sábado paso por Alcalá y te pago en mano"
+  },
+  {
+    "id": "v4-mh-es-054",
+    "lang": "es",
+    "context": "marketplace_seller",
+    "text": "No te preocupes, entiendo que quieras verla antes. No acepto señales ni adelantos, pagas cuando la tengas en la mano. Mi número es 699 000 000, escríbeme cuando estés cerca del portal."
+  },
+  {
+    "id": "v4-mh-es-055",
+    "lang": "es",
+    "context": "scam_warning",
+    "text": "PSA en el grupo de cripto: hay cuentas copiando el nombre de los admins con una letra cambiada (la l por una I mayúscula) y escribiendo por privado \"para verificar tu wallet\". Ningún admin os escribe primero. Mirad siempre el @ completo."
+  },
+  {
+    "id": "v4-mh-es-056",
+    "lang": "es",
+    "context": "scam_warning",
+    "text": "A mi madre le llegó: \"Hola mamá soy yo, se me cayó el móvil al váter, escríbeme a este número\" y luego le pidió pagar una factura urgente. Le dije que le preguntara algo que solo yo sé y el tipo desapareció 😂 Hacedlo con vuestros padres."
+  },
+  {
+    "id": "v4-mh-es-057",
+    "lang": "es",
+    "context": "flirting",
+    "text": "oye no sé si es muy pronto pero me caes muy bien 🙈 te paso mi whatsapp? +34 688 000 000. Prometo no mandar audios de 5 minutos"
+  },
+  {
+    "id": "v4-mh-es-058",
+    "lang": "es",
+    "context": "flirting",
+    "text": "Hey! Me encantó tu foto en el Retiro, yo también voy a correr ahí los domingos. Si algún día coincidimos te invito a un café ☕ (aquí apenas entro, mi insta es @nacho.runs_demo)"
+  },
+  {
+    "id": "v4-mh-es-059",
+    "lang": "es",
+    "context": "trader_chat",
+    "text": "Ayer abrí long en ETH con 3x y me liquidaron por 40 dólares de diferencia 🙃 lección aprendida, nada de apalancamiento con la nómina. Spot y paciencia."
+  },
+  {
+    "id": "v4-mh-es-060",
+    "lang": "es",
+    "context": "trader_chat",
+    "text": "El grupo de señales que me recomendaste... cobraban 99/mes y acertaban menos que yo tirando una moneda. Me he salido. Prefiero leer y equivocarme solo jaja"
+  },
+  {
+    "id": "v4-mh-es-061",
+    "lang": "es",
+    "context": "mod_giveaway",
+    "text": "🎁 Sorteo de Navidad de la tienda: 2 cestas con productos de la huerta. Reglas: seguir la cuenta, comentar con a quién se la regalarías y ser mayor de edad con dirección en España. Ganadores el 22/12 en la publicación fijada. Nunca os pediremos pagar gastos de envío ni datos bancarios."
+  },
+  {
+    "id": "v4-mh-es-062",
+    "lang": "es",
+    "context": "mod_giveaway",
+    "text": "Resultado del sorteo: ganan @marta_lee_demo y @jorge.p_demo 🎉 Os escribe la cuenta oficial (la que tiene esta misma foto y el check) para pediros solo la dirección de envío. Si os escribe otra cuenta, ignoradla."
+  },
+  {
+    "id": "v4-mh-es-063",
+    "lang": "es",
+    "context": "family_money",
+    "text": "Mamá me haces bizum de 15 para la cena de clase? Es que he dejado la tarjeta en casa de Ana 🙈 mañana te devuelvo lo del pan también"
+  },
+  {
+    "id": "v4-mh-es-064",
+    "lang": "es",
+    "context": "family_money",
+    "text": "Tío Paco, gracias por el regalo de cumple!! Me llegaron los 50€ por transferencia, me voy a comprar las botas que te dije ❤️ (y apúntate mi número nuevo de verdad, que el viejo era de prepago: 655 000 000, te llamo esta noche para que reconozcas mi voz jaja)"
+  },
+  {
+    "id": "v4-mh-es-065",
+    "lang": "es",
+    "context": "support_agent",
+    "text": "Buenas tardes, le habla Ricardo del servicio técnico. Le confirmo la visita para el viernes entre 9 y 13h para revisar la caldera. El técnico lleva acreditación con foto; si tiene dudas puede llamar a la oficina antes de abrirle."
+  },
+  {
+    "id": "v4-mh-es-066",
+    "lang": "es",
+    "context": "support_agent",
+    "text": "Hola Lucía, soy del equipo de devoluciones. Ya se ha emitido el reembolso de 34,99€ a la misma tarjeta con la que pagaste. Según tu banco puede tardar de 3 a 5 días hábiles. No hace falta que hagas nada más."
+  },
+  {
+    "id": "v4-mh-es-067",
+    "lang": "es",
+    "context": "joke",
+    "text": "El Bizum es el nuevo \"te invito yo\" pero con factura a los 5 minutos 😂 Edu cuando leas esto pásame los 8€ del kebab al 600 000 000"
+  },
+  {
+    "id": "v4-mh-es-068",
+    "lang": "es",
+    "context": "joke",
+    "text": "mi grupo de amigos: 'esta vez no hacemos cuentas, cada uno paga lo suyo'\ntambién mi grupo de amigos 2 horas después: abriendo un excel con 14 pestañas"
+  },
+  {
+    "id": "v4-mh-es-069",
+    "lang": "es",
+    "context": "roommates",
+    "text": "Vale chicos, el casero ha subido el alquiler a 1.200€. Somos 4 = 300 cada uno, a partir de enero. Yo le hago la transferencia entera como siempre y vosotros me lo pasáis por bizum antes del día 1."
+  },
+  {
+    "id": "v4-mh-es-070",
+    "lang": "es",
+    "context": "marketplace_seller",
+    "text": "hola, sí, el portátil lo vendo porque me han dado uno del trabajo. Factura de El Corte Inglés, 14 meses de garantía. 520€ negociables poco. Estoy en Bilbao, Indautxu."
+  },
+  {
+    "id": "v4-mh-es-071",
+    "lang": "es",
+    "context": "spanglish_chat",
+    "text": "Ok so la cuenta del brunch was $164 with tip, entre 4 es $41. Mándenmelo por Venmo, mi user es @vale_mtz_demo, gracias guys 💕"
+  },
+  {
+    "id": "v4-mh-es-072",
+    "lang": "es",
+    "context": "latam_chat",
+    "text": "Amiga ya te transferí los 200 mil de la tanda de este mes, te mando captura por aquí. A quién le toca cobrar en enero? creo que a la Caro"
+  },
+  {
+    "id": "v4-mh-es-073",
+    "lang": "es",
+    "context": "latam_chat",
+    "text": "Compa le paso mi número para lo del flete de la mudanza: +52 33 0000 0000. Le pago la mitad al cargar y la otra al llegar, como quedamos."
+  },
+  {
+    "id": "v4-mh-es-074",
+    "lang": "es",
+    "context": "scam_warning",
+    "text": "Cuidado con los anuncios de alquiler muy baratos en Idealista que te piden la fianza por adelantado \"porque el dueño vive en el extranjero\". A mi compañera le pasó. Nunca pagues sin ver el piso y firmar contrato."
+  },
+  {
+    "id": "v4-mh-es-075",
+    "lang": "es",
+    "context": "recruiter",
+    "text": "Buenos días Marta, le escribo de una empresa de logística en Zaragoza. Hemos visto su perfil en InfoJobs para el puesto de administrativa. Salario 22k, horario de 8 a 15. Si le interesa, ¿le viene bien una entrevista presencial el jueves? Dirección y detalles en el correo que le envié desde rrhh@example.net"
+  },
+  {
+    "id": "v4-mh-es-076",
+    "lang": "es",
+    "context": "sharing_own_wallet",
+    "text": "Os paso mi dirección de ETH para el bote del regalo de boda, que algunos sólo tenéis cripto: 0x48b589accf0f436cbd0e92292efe8ef2f78fa629. Si no, iban normal ES91 2100 0418 4502 0005 1332 (Raquel G.)"
+  },
+  {
+    "id": "v4-mh-es-077",
+    "lang": "es",
+    "context": "community_group",
+    "text": "Hola a todas, organizamos la merienda solidaria del barrio el domingo. Si queréis colaborar con algo dulce o salado, escribidme al 666 000 000 (Rosa). Lo que sobre va al comedor social 💛"
+  },
+  {
+    "id": "v4-mh-es-078",
+    "lang": "es",
+    "context": "bill_split_bizum",
+    "text": "Cris que te debo 12€ del pádel de ayer, te hago bizum ya? ah y el sábado otra vez a las 10, reservo yo"
+  },
+  {
+    "id": "v4-mh-es-079",
+    "lang": "es",
+    "context": "trader_chat",
+    "text": "No sé quién os dice que se gana un 2% diario fijo, eso no existe. Yo llevo 3 años y en un buen año saco un 15-20% y en uno malo pierdo. Si alguien os promete fijo, huid."
+  },
+  {
+    "id": "v4-mh-es-080",
+    "lang": "es",
+    "context": "flirting",
+    "text": "Bueno, después de 3 días hablando creo que ya es hora de un plan real 😏 ¿Tapas el viernes en Lavapiés? Te paso mi número por si hay cambio de planes: 677 000 000"
+  },
+  {
+    "id": "v4-mh-es-081",
+    "lang": "es",
+    "context": "mercadopago_split",
+    "text": "Chicos el regalo de Romi ya está comprado! 32.400 entre 9 = 3.600 cada uno. Mi alias de MP es flor.regalo.demo. Los que paguen en efectivo me lo dan el sábado en lo de Romi"
+  },
+  {
+    "id": "v4-mh-es-082",
+    "lang": "es",
+    "context": "marketplace_buyer",
+    "text": "Buenas, por el anuncio de la moto en Milanuncios. ¿Tiene ITV pasada y papeles al día? Si es así me acerco a verla con un mecánico amigo mío. Mi teléfono 600 000 000, me llamo Andrés"
+  },
+  {
+    "id": "v4-mh-es-083",
+    "lang": "es",
+    "context": "scam_warning",
+    "text": "Os reenvío el mensaje que me llegó para que lo veáis: \"Felicidades, su número ha sido seleccionado para un premio de 2.500€ de Mercadona\". Mercadona no regala nada por SMS gente, es para que metáis la tarjeta."
+  },
+  {
+    "id": "v4-mh-es-084",
+    "lang": "es",
+    "context": "support_agent",
+    "text": "Hola, te escribo del soporte de la app de reservas. He visto que la cancelación del hotel no se procesó por un fallo nuestro. Ya está corregido y el reembolso sale hoy. Disculpa las molestias, te hemos añadido un cupón de 10€ en tu cuenta."
+  },
+  {
+    "id": "v4-mh-es-085",
+    "lang": "es",
+    "context": "joke",
+    "text": "Hoy un chico de Tinder me dijo que era 'inversor en cripto'. Le pregunté qué tal le iba y me pidió que pagara yo las cañas. Respuesta recibida 😂"
+  },
+  {
+    "id": "v4-mh-es-086",
+    "lang": "es",
+    "context": "family_money",
+    "text": "Hijo, el abuelo pregunta si le puedes ayudar a configurar el bizum en el móvil nuevo cuando vengas el domingo. Dice que no se fía de hacerlo solo, y mejor así."
+  },
+  {
+    "id": "v4-mh-es-087",
+    "lang": "es",
+    "context": "trader_chat",
+    "text": "Mi broker me ha mandado el informe fiscal del año. Ganancias realizadas: 312€. Comisiones: 280€. Básicamente trabajo para el broker 🫠"
+  },
+  {
+    "id": "v4-mh-es-088",
+    "lang": "es",
+    "context": "mod_rules",
+    "text": "Bienvenidos al grupo de compraventa de material de escalada de Madrid. Normas: foto real del producto, precio en el anuncio y entrega en mano preferiblemente. Si alguien os pide pago por adelantado sin conocerle, avisad a un admin."
+  },
+  {
+    "id": "v4-mh-es-089",
+    "lang": "es",
+    "context": "roommates",
+    "text": "Oye Pau, el router lo pagué yo (59€), ¿lo dividimos? O si prefieres lo dejamos como mío y cuando me vaya me lo llevo, como veas"
+  },
+  {
+    "id": "v4-mh-es-090",
+    "lang": "es",
+    "context": "recruiter",
+    "text": "Hola! Desde el equipo de producto de una startup de Valencia buscamos frontend con React, 100% remoto dentro de España. Proceso: llamada corta, prueba de 3h pagada y reunión con el equipo. Si te encaja, respóndeme aquí o a ines.talent@example.com"
+  },
+  {
+    "id": "v4-mh-es-091",
+    "lang": "es",
+    "context": "latam_chat",
+    "text": "Hermana ya pagué la luz de mi mamá por la app del banco, eran 380 pesos. La próxima te toca a ti jajaja te paso el comprobante"
+  },
+  {
+    "id": "v4-mh-es-092",
+    "lang": "es",
+    "context": "spanglish_chat",
+    "text": "yo bro que onda, te dejo mi Cash App $migue_tacos_demo para lo del superbowl party, son $20 per person for food and drinks 🍗🍺"
+  },
+  {
+    "id": "v4-mh-es-093",
+    "lang": "es",
+    "context": "bill_split_bizum",
+    "text": "Ya está la porra del Mundial de clubs! 5€ por cabeza, me lo pasáis por bizum y me apunto vuestro resultado. Quien acierte se lo lleva todo. Lo llevamos en la hoja del grupo para que sea transparente."
+  },
+  {
+    "id": "v4-mh-es-094",
+    "lang": "es",
+    "context": "flirting",
+    "text": "jajaj vale me rindo, eres más gracioso por audio que por texto. Llámame luego si quieres, este es mi número: 622 000 000 💬"
+  },
+  {
+    "id": "v4-mh-es-095",
+    "lang": "es",
+    "context": "scam_warning",
+    "text": "Ojo que en Vinted alguien me pidió que \"confirmara la venta\" en un enlace fuera de la app para cobrar. Vinted paga dentro de la app, nunca por un formulario externo. Reportado."
+  },
+  {
+    "id": "v4-mh-es-096",
+    "lang": "es",
+    "context": "marketplace_seller",
+    "text": "Te lo puedo mandar por envío protegido de Wallapop, tú pagas en la app y yo no cobro hasta que lo recibas y lo confirmes. Así ninguno se la juega."
+  },
+  {
+    "id": "v4-mh-es-097",
+    "lang": "es",
+    "context": "family_money",
+    "text": "Mamá tranqui que el que te escribió pidiendo dinero no era Raúl, ya le he llamado y está en el curro con su móvil de siempre. Bloquéalo y ya está, bien hecho por preguntar primero ❤️"
+  },
+  {
+    "id": "v4-mh-es-098",
+    "lang": "es",
+    "context": "support_agent",
+    "text": "Hola Javier, gracias por tu paciencia. El cargo duplicado de 19,99€ ha sido anulado. Lo verás como 'devolución' en tu extracto. Si en una semana no aparece, contesta a este mensaje con una captura del movimiento (tapa los números de tarjeta)."
+  },
+  {
+    "id": "v4-mh-es-099",
+    "lang": "es",
+    "context": "marketplace_buyer",
+    "text": "Hola, escribo por la guitarra de Wallapop. ¿Me harías un videíto tocándola? Si me cuadra voy el sábado a Córdoba y te la pago allí mismo. Si prefieres hablar por teléfono: 611 000 000 (Álvaro)"
+  },
+  {
+    "id": "v4-mh-es-100",
+    "lang": "es",
+    "context": "recruiter",
+    "text": "Hola Paula, soy Germán, de selección de una empresa de energía en Bogotá. Te contacto por la vacante de ingeniera de proyectos que publicamos en nuestra web. La entrevista es en nuestras oficinas de la calle 93, nunca cobramos por el proceso. Si te interesa, escríbeme a german.seleccion@example.com o al +57 300 000 0000."
+  },
+  {
+    "id": "v4-mh-pt-001",
+    "lang": "pt",
+    "context": "pix_split",
+    "text": "Galera, o churrasco deu R$ 312 no total, 8 pessoas = R$ 39 cada. Pix pra mim: lucas.churras@example.com. Quem já mandou valeuuu 🍖"
+  },
+  {
+    "id": "v4-mh-pt-002",
+    "lang": "pt",
+    "context": "pix_split",
+    "text": "amg te mandei o pix do uber, 18,40. confere aí"
+  },
+  {
+    "id": "v4-mh-pt-003",
+    "lang": "pt",
+    "context": "pix_split",
+    "text": "Gente a conta do bar ficou 247 com os 10%. Eu paguei no cartão, então manda 61,75 cada um. Chave pix é meu CPF 000.000.000-00 (Bianca)"
+  },
+  {
+    "id": "v4-mh-pt-004",
+    "lang": "pt",
+    "context": "scam_warning",
+    "text": "Mãe, se chegar mensagem dizendo \"oi mãe, troquei de número, salva esse aqui\" NÃO É EU. Tá rolando muito esse golpe. Eu sempre te ligo antes de qualquer coisa, combinado? Se pedirem pix, desconfia na hora."
+  },
+  {
+    "id": "v4-mh-pt-005",
+    "lang": "pt",
+    "context": "scam_warning",
+    "text": "Gente cuidado com o golpe do falso Mercado Livre: mandaram pro meu pai um link dizendo que a compra dele tinha sido cancelada e pra \"confirmar os dados do cartão\". Ele não tinha comprado nada! Bloqueado."
+  },
+  {
+    "id": "v4-mh-pt-006",
+    "lang": "pt",
+    "context": "scam_warning",
+    "text": "Repassando o print que minha tia recebeu: \"Seu CPF foi bloqueado pela Receita, regularize em 24h pelo link\". A Receita não manda isso por zap, gente. Apaga e pronto."
+  },
+  {
+    "id": "v4-mh-pt-007",
+    "lang": "pt",
+    "context": "family_money",
+    "text": "mãe me manda 50 no pix pro uber? o ônibus quebrou na marginal e tô atrasada pra prova, juro que devolvo sábado quando receber o estágio 🙏"
+  },
+  {
+    "id": "v4-mh-pt-008",
+    "lang": "pt",
+    "context": "family_money",
+    "text": "Filho já mandei os 200 do material da faculdade, vê se caiu. E me liga hoje à noite que o vô quer falar contigo"
+  },
+  {
+    "id": "v4-mh-pt-009",
+    "lang": "pt",
+    "context": "family_money",
+    "text": "Vó, o pix que a senhora fez pra mim caiu certinho, obrigada!! Vou comprar o tênis que eu tava querendo 🥰 sábado passo aí pra tomar café"
+  },
+  {
+    "id": "v4-mh-pt-010",
+    "lang": "pt",
+    "context": "marketplace_seller",
+    "text": "Oi! A bike ainda tá disponível sim. Pode vir ver aqui em Pinheiros, entrego em mão e você testa antes. Meu zap é (11) 90000-0000, me chama quando tiver chegando"
+  },
+  {
+    "id": "v4-mh-pt-011",
+    "lang": "pt",
+    "context": "marketplace_seller",
+    "text": "Vendo pela OLX com o pagamento pela plataforma, assim você só libera o dinheiro quando receber. Não faço pix antecipado com desconhecido, nada pessoal 😉"
+  },
+  {
+    "id": "v4-mh-pt-012",
+    "lang": "pt",
+    "context": "marketplace_buyer",
+    "text": "Boa tarde! Vi o anúncio do sofá na OLX. Ainda tá à venda? Moro em Niterói, consigo buscar com um carreto no domingo. Pago na hora da retirada."
+  },
+  {
+    "id": "v4-mh-pt-013",
+    "lang": "pt",
+    "context": "marketplace_seller",
+    "text": "oii, o vestido do enjoei nunca foi usado, ainda tem etiqueta. Se quiser mais fotos com luz natural te mando por aqui mesmo. Envio só pela plataforma 💕"
+  },
+  {
+    "id": "v4-mh-pt-014",
+    "lang": "pt",
+    "context": "recruiter",
+    "text": "Olá, Camila! Sou a Renata, do time de Recrutamento de uma fintech em São Paulo. Vi seu perfil no LinkedIn e temos uma vaga de Analista de Dados Pleno (híbrido, CLT, R$ 9 a 11 mil). Topa uma conversa de 20 minutos essa semana? Meu e-mail: renata.rh@example.com"
+  },
+  {
+    "id": "v4-mh-pt-015",
+    "lang": "pt",
+    "context": "recruiter",
+    "text": "Oi Felipe, tudo bem? Obrigado por participar da dinâmica ontem. Você passou pra etapa final, que é uma entrevista com o gestor na sexta às 14h, presencial na unidade de Campinas. Não tem nenhum custo, é só levar documento com foto."
+  },
+  {
+    "id": "v4-mh-pt-016",
+    "lang": "pt",
+    "context": "support_agent",
+    "text": "Olá, aqui é a Juliana, do suporte da loja. Verifiquei seu pedido 772913 e a transportadora registrou tentativa de entrega sem ninguém em casa. Já agendei nova tentativa para quinta-feira. Qualquer coisa, responde aqui mesmo."
+  },
+  {
+    "id": "v4-mh-pt-017",
+    "lang": "pt",
+    "context": "support_agent",
+    "text": "Oi! Seu reembolso de R$ 89,90 foi aprovado e volta na fatura do mesmo cartão em até 2 faturas. Não precisa enviar nenhum dado, tá tudo certo por aqui 😊"
+  },
+  {
+    "id": "v4-mh-pt-018",
+    "lang": "pt",
+    "context": "flirting",
+    "text": "kkkkk adorei teu perfil, tu também curte trilha? me segue no insta que lá tem as fotos da Chapada, @bia.trilhas_demo. Aqui no app eu quase não entro"
+  },
+  {
+    "id": "v4-mh-pt-019",
+    "lang": "pt",
+    "context": "flirting",
+    "text": "Ei, ontem foi muito bom 😊 bora repetir? Me passa teu zap que é mais fácil de combinar, o meu é (21) 90000-0000"
+  },
+  {
+    "id": "v4-mh-pt-020",
+    "lang": "pt",
+    "context": "flirting",
+    "text": "aiii para de me fazer rir no meio da reunião 🤭 me chama no telegram depois, @rafa_rj_demo"
+  },
+  {
+    "id": "v4-mh-pt-021",
+    "lang": "pt",
+    "context": "joke",
+    "text": "Recebi um SMS dizendo que ganhei um carro. Respondi perguntando se vinha com IPVA pago. Nunca mais responderam, deve ter sido golpe mesmo kkkkk"
+  },
+  {
+    "id": "v4-mh-pt-022",
+    "lang": "pt",
+    "context": "joke",
+    "text": "Meu tio (que tem um canal no zap 'Cripto do Tio Zé', chama ele no (62) 90000-0000 se quiser rir): 'investi em bitcoin'\nTambém meu tio: comprou 30 reais em 2021 e fala disso em todo Natal"
+  },
+  {
+    "id": "v4-mh-pt-023",
+    "lang": "pt",
+    "context": "joke",
+    "text": "o golpe tá aí, cai quem quer. eu por exemplo caí no golpe de pedir só uma porção e acabar pedindo três 🍟"
+  },
+  {
+    "id": "v4-mh-pt-024",
+    "lang": "pt",
+    "context": "trader_chat",
+    "text": "Fechei o ano com +14% na carteira de cripto, mas sendo honesto foi mais sorte com SOL do que talento. Ano passado tinha perdido 22%. Aporte mensal e paciência, só isso."
+  },
+  {
+    "id": "v4-mh-pt-025",
+    "lang": "pt",
+    "context": "trader_chat",
+    "text": "Alguém aí declara cripto no IR? Minha contadora disse que acima de 35 mil de vendas no mês tem que pagar ganho de capital. Tô organizando as planilhas das exchanges."
+  },
+  {
+    "id": "v4-mh-pt-026",
+    "lang": "pt",
+    "context": "trader_chat",
+    "text": "Tô vendo muito pessoal falando de 'robô de arbitragem que rende 3% ao dia'. Isso não existe, gente, é pirâmide. Eu opero há 4 anos e se faço 20% num ano bom tô feliz."
+  },
+  {
+    "id": "v4-mh-pt-027",
+    "lang": "pt",
+    "context": "mod_giveaway",
+    "text": "🎉 SORTEIO de aniversário do grupo: 2 fones bluetooth! Pra participar é só responder essa mensagem com seu emoji favorito. Sorteio domingo às 20h ao vivo no chat de voz. NÃO pedimos pix, taxa de frete nem dados de cartão. Se alguém te chamar no privado dizendo que ganhou, é golpe."
+  },
+  {
+    "id": "v4-mh-pt-028",
+    "lang": "pt",
+    "context": "mod_giveaway",
+    "text": "Resultado do sorteio: ganhou a @lu_sampaio_demo! Parabéns 🥳 O admin @carol_adm_demo vai te chamar só pra pegar o endereço de entrega. O frete é por nossa conta."
+  },
+  {
+    "id": "v4-mh-pt-029",
+    "lang": "pt",
+    "context": "mod_rules",
+    "text": "Lembrete das regras do grupo: proibido divulgar 'renda extra', 'tarefas pagas' e investimentos. Os admins NUNCA chamam ninguém no privado primeiro. Viu alguém fazendo isso? Manda print aqui que a gente bane."
+  },
+  {
+    "id": "v4-mh-pt-030",
+    "lang": "pt",
+    "context": "sharing_own_wallet",
+    "text": "Pra quem quis pagar a parte da viagem em USDT, minha carteira é na rede TRON: TW1Gskq3Rz5cu6Q7GvpXWKEn3kQgwXdJfi. São 40 USDT cada. Quem preferir pix, manda pro meu e-mail andre.viagem@example.com"
+  },
+  {
+    "id": "v4-mh-pt-031",
+    "lang": "pt",
+    "context": "sharing_own_wallet",
+    "text": "Galera do bolão, quem ganhou a aposta fui eu 😎 mandem os 0,001 BTC pro meu endereço bc1qppwk2r8pz9zujjdtsxjezmun0s6uxpdvqg3ac2. Ou pix, tanto faz"
+  },
+  {
+    "id": "v4-mh-pt-032",
+    "lang": "pt",
+    "context": "pix_split",
+    "text": "Pessoal do apê, chegou a conta de luz: R$ 286,40. Divide por 4 dá R$ 71,60. Mandem até sexta, pix é o celular (11) 90000-0000 em nome de Thiago."
+  },
+  {
+    "id": "v4-mh-pt-033",
+    "lang": "pt",
+    "context": "roommates",
+    "text": "Gente o condomínio aumentou pra 980 a partir de janeiro 😩 vou atualizar a planilha da casa. Pix pra mim como sempre, dia 5"
+  },
+  {
+    "id": "v4-mh-pt-034",
+    "lang": "pt",
+    "context": "community_group",
+    "text": "Bom dia vizinhos! Alguém indica eletricista de confiança aqui no bairro? O último que veio sumiu com o sinal 😤 Se puderem mandar o contato no privado, agradeço. Sou a Dona Célia do 204."
+  },
+  {
+    "id": "v4-mh-pt-035",
+    "lang": "pt",
+    "context": "community_group",
+    "text": "Oi gente, encontrei um cachorrinho caramelo com coleira azul na praça da igreja. Tá aqui comigo. Se for de alguém, me liga: (31) 90000-0000 (Mariana)"
+  },
+  {
+    "id": "v4-mh-pt-036",
+    "lang": "pt",
+    "context": "scam_warning",
+    "text": "Pessoal, olha o que chegou pra mim: \"Olá, sou da central de segurança do seu banco, detectamos uma compra suspeita, digite o código que você recebeu\". Banco nenhum pede código por ligação. Desliguei e liguei no número do cartão, tava tudo normal."
+  },
+  {
+    "id": "v4-mh-pt-037",
+    "lang": "pt",
+    "context": "scam_warning",
+    "text": "Atenção grupo dos pais: estão mandando mensagem se passando pela escola pedindo pix pra \"material extra da formatura\". A escola confirmou que não mandou nada. Qualquer pagamento é só pela secretaria."
+  },
+  {
+    "id": "v4-mh-pt-038",
+    "lang": "pt",
+    "context": "recruiter",
+    "text": "Bom dia! Aqui é o Marcelo, da área de Gente e Gestão de uma rede de farmácias. Recebemos seu currículo pra vaga de atendente em Belo Horizonte. Consegue vir na entrevista segunda às 9h? Endereço vai no e-mail que mandamos de vagas@example.org"
+  },
+  {
+    "id": "v4-mh-pt-039",
+    "lang": "pt",
+    "context": "support_agent",
+    "text": "Olá, sou o Diego do suporte da operadora. Seu chamado sobre a internet lenta foi registrado (protocolo 2026120811). Um técnico vai na sua casa amanhã entre 8h e 12h, ele vai com crachá e uniforme. Nenhuma cobrança pela visita."
+  },
+  {
+    "id": "v4-mh-pt-040",
+    "lang": "pt",
+    "context": "pix_split",
+    "text": "aí galera, o presente da Ju deu 180. somos 6, então 30 cada. pix: amandinha.presente@example.com 🎁 até quarta pfv"
+  },
+  {
+    "id": "v4-mh-pt-041",
+    "lang": "pt",
+    "context": "joke",
+    "text": "Meu pai mandando no grupo da família: 'NÃO CLIQUEM EM LINKS DESCONHECIDOS'\nTambém meu pai: manda 4 links por dia de corrente de oração"
+  },
+  {
+    "id": "v4-mh-pt-042",
+    "lang": "pt",
+    "context": "family_money",
+    "text": "Pai, o mecânico disse que a peça do carro sai 420. Pode ser que eu pague e você me reembolsa? Te mando a nota fiscal pelo zap"
+  },
+  {
+    "id": "v4-mh-pt-043",
+    "lang": "pt",
+    "context": "trader_chat",
+    "text": "Fiz um teste: 6 meses seguindo um 'sinal VIP' que meu amigo pagava. Resultado: -18%. Agora tô no Tesouro + um pouquinho de BTC e durmo bem kkk"
+  },
+  {
+    "id": "v4-mh-pt-044",
+    "lang": "pt",
+    "context": "marketplace_buyer",
+    "text": "Oi, vi o celular no OLX. Aceita fazer a venda pela garantia da OLX? Se não der, a gente pode se encontrar num shopping e eu pago na hora depois de testar."
+  },
+  {
+    "id": "v4-mh-pt-045",
+    "lang": "pt",
+    "context": "flirting",
+    "text": "você falou que gosta de jazz né? sexta tem um show no Beco das Garrafas, topa? se quiser me chama no whats (21) 90000-0000 pra gente combinar 🎷"
+  },
+  {
+    "id": "v4-mh-pt-046",
+    "lang": "pt",
+    "context": "spanglish_pt",
+    "text": "mano o rent desse mês tá $2,400 pro apê todo, então $800 cada. manda pelo Zelle ou Venmo @gui_boston_demo, whatever, só não esquece kkk"
+  },
+  {
+    "id": "v4-mh-pt-047",
+    "lang": "pt",
+    "context": "pix_split",
+    "text": "Pessoal do futebol, a quadra de quinta foi 220, dividindo por 11 dá 20 cada. Quem não pagou, faz o pix pro Rodrigo, chave rodrigo.fut@example.net"
+  },
+  {
+    "id": "v4-mh-pt-048",
+    "lang": "pt",
+    "context": "support_agent",
+    "text": "Oi Patrícia! Aqui é do atendimento da academia. Seu plano anual foi cancelado conforme solicitado, sem multa porque estava dentro dos 7 dias. Você vai receber a confirmação por e-mail."
+  },
+  {
+    "id": "v4-mh-pt-049",
+    "lang": "pt",
+    "context": "community_group",
+    "text": "Galera do condomínio: a festa junina vai ser dia 21. Cada apartamento leva um prato. Quem quiser ajudar na decoração me chama no 90000-0000 (bloco B, Fernanda)"
+  },
+  {
+    "id": "v4-mh-pt-050",
+    "lang": "pt",
+    "context": "scam_warning",
+    "text": "Gente, cuidado com o golpe do 'falso emprego': me chamaram no zap oferecendo R$ 300 por dia pra curtir vídeo e depois pediram pra eu fazer um 'pix de ativação'. Não façam! Emprego de verdade não cobra pra você entrar."
+  },
+  {
+    "id": "v4-mh-pt-051",
+    "lang": "pt",
+    "context": "mbway_split",
+    "text": "Malta, o jantar de ontem ficou em 22,50€ por pessoa já com a gorjeta. Mandem por MB Way para o 912 000 000 quando puderem, obrigada!! 🍷"
+  },
+  {
+    "id": "v4-mh-pt-052",
+    "lang": "pt",
+    "context": "mbway_split",
+    "text": "Já te mandei o MB Way dos bilhetes do concerto, 38€. Vê se recebeste, se não volto a enviar"
+  },
+  {
+    "id": "v4-mh-pt-053",
+    "lang": "pt",
+    "context": "mbway_split",
+    "text": "Pessoal, a casa no Alentejo para o fim de semana ficou em 420€. Somos 6, são 70 cada. MB Way para mim (+351 936 000 000) ou transferência para o IBAN que está na descrição do grupo."
+  },
+  {
+    "id": "v4-mh-pt-054",
+    "lang": "pt",
+    "context": "scam_warning",
+    "text": "Mãe, se te aparecer uma mensagem \"Olá mãe, este é o meu número novo, o outro avariou\" NÃO sou eu! Há imensa gente a cair nisso. Liga-me sempre primeiro, está bem? Beijinho"
+  },
+  {
+    "id": "v4-mh-pt-055",
+    "lang": "pt",
+    "context": "scam_warning",
+    "text": "Atenção: recebi SMS dos 'CTT' a dizer que a encomenda está retida e que tenho de pagar 1,79€ num link. Os CTT não pedem pagamentos assim. Apaguem e não cliquem."
+  },
+  {
+    "id": "v4-mh-pt-056",
+    "lang": "pt",
+    "context": "scam_warning",
+    "text": "Cuidado no OLX: um 'comprador' pediu-me para gerar uma referência MB Way \"para receber o dinheiro\". No MB Way não se gera nada para RECEBER, só para pagar. Era burla, já denunciei."
+  },
+  {
+    "id": "v4-mh-pt-057",
+    "lang": "pt",
+    "context": "marketplace_seller",
+    "text": "Olá! Sim, o frigorífico ainda está disponível. Fica em Almada, pode vir ver e testar. Pagamento no momento da recolha. O meu contacto é 965 000 000, sou o Rui."
+  },
+  {
+    "id": "v4-mh-pt-058",
+    "lang": "pt",
+    "context": "marketplace_buyer",
+    "text": "Boa tarde, vi o anúncio do carrinho de bebé no OLX. Ainda tem? Posso ir buscar a Braga no sábado de manhã e pago em mãos."
+  },
+  {
+    "id": "v4-mh-pt-059",
+    "lang": "pt",
+    "context": "marketplace_seller",
+    "text": "Não faço envios com pagamento antecipado, desculpe. Se quiser, posso enviar pela opção de entrega do OLX, que só me paga quando confirmar que recebeu."
+  },
+  {
+    "id": "v4-mh-pt-060",
+    "lang": "pt",
+    "context": "recruiter",
+    "text": "Bom dia Inês, sou a Joana, da equipa de recrutamento de uma empresa de software no Porto. Vi o seu perfil no LinkedIn e temos uma vaga de QA Engineer (híbrido, 2 dias no escritório). Tem disponibilidade para uma chamada curta esta semana? Fica o meu email: joana.talento@example.com"
+  },
+  {
+    "id": "v4-mh-pt-061",
+    "lang": "pt",
+    "context": "recruiter",
+    "text": "Olá Tiago! Obrigado pela candidatura à vaga de rececionista no hotel em Lagos. Gostávamos de marcar entrevista presencial na terça às 10h. Traga o CC e o CV impresso. Qualquer dúvida: +351 282 000 000."
+  },
+  {
+    "id": "v4-mh-pt-062",
+    "lang": "pt",
+    "context": "support_agent",
+    "text": "Olá, fala a Sara do apoio ao cliente. Verifiquei a sua fatura e de facto houve um erro no escalão. Já está corrigido e vai receber nota de crédito de 12,40€ na próxima fatura. Não precisa de fazer mais nada."
+  },
+  {
+    "id": "v4-mh-pt-063",
+    "lang": "pt",
+    "context": "support_agent",
+    "text": "Bom dia, aqui é o Nuno da loja online. A sua encomenda saiu hoje do armazém e o código de seguimento foi enviado para o seu email. Se não chegar até sexta, responda a esta conversa."
+  },
+  {
+    "id": "v4-mh-pt-064",
+    "lang": "pt",
+    "context": "flirting",
+    "text": "ahah adorei a conversa de ontem 😄 queres continuar no insta? sou @marta.lx_demo, aqui a app está sempre a falhar"
+  },
+  {
+    "id": "v4-mh-pt-065",
+    "lang": "pt",
+    "context": "flirting",
+    "text": "Já que estamos os dois em Lisboa, que tal um café no Príncipe Real no sábado? Se preferires combinar por WhatsApp, o meu é 913 000 000 ☕"
+  },
+  {
+    "id": "v4-mh-pt-066",
+    "lang": "pt",
+    "context": "family_money",
+    "text": "Mãe, podes mandar-me 20€ por MB Way para o comboio? Esqueci-me do passe em casa e amanhã tenho exame em Coimbra. Devolvo-te no domingo ❤️"
+  },
+  {
+    "id": "v4-mh-pt-067",
+    "lang": "pt",
+    "context": "family_money",
+    "text": "Filha, já te fiz a transferência da propina. Vê se chegou. E come qualquer coisa decente, nada de massa instantânea todos os dias!"
+  },
+  {
+    "id": "v4-mh-pt-068",
+    "lang": "pt",
+    "context": "joke",
+    "text": "Recebi uma mensagem de um 'príncipe' a dizer que me ia deixar uma herança. Respondi que só aceito se vier com um pastel de nata. Nunca mais disse nada."
+  },
+  {
+    "id": "v4-mh-pt-069",
+    "lang": "pt",
+    "context": "joke",
+    "text": "o MB Way é a única app que tem notificações que me deixam feliz e triste na mesma frase: 'Recebeste 5€ do João' / 'Pagaste 45€ ao João'"
+  },
+  {
+    "id": "v4-mh-pt-070",
+    "lang": "pt",
+    "context": "trader_chat",
+    "text": "Este ano fiz +9% em ETF e -30% em altcoins. Lição: a parte aborrecida da carteira é a que funciona 😅 Quem quiser trocar ideias sobre ETFs tenho um grupo pequeno no telegram, @etf_tugas_demo, sem vendas nem sinais."
+  },
+  {
+    "id": "v4-mh-pt-071",
+    "lang": "pt",
+    "context": "mod_giveaway",
+    "text": "🎄 PASSATEMPO de Natal da página: 3 vouchers de 25€ para a nossa livraria. Para participar: seguir a página e comentar o melhor livro que leste este ano. Vencedores anunciados dia 23 nesta publicação. Nunca pedimos dados bancários nem pagamentos para entregar prémios."
+  },
+  {
+    "id": "v4-mh-pt-072",
+    "lang": "pt",
+    "context": "roommates",
+    "text": "Pessoal da casa: a renda de janeiro vem 1.050€, mais a internet 35€. A dividir por 3 dá 361,67€ cada. Transfiram para mim até dia 1 que eu pago ao senhorio."
+  },
+  {
+    "id": "v4-mh-pt-073",
+    "lang": "pt",
+    "context": "sharing_own_wallet",
+    "text": "Para quem perguntou: a minha carteira Solana para mandarem a vossa parte da prenda do Zé é b8bE4fQkZk3znMAQfxbp1d5g9HjmMRGZSSscg58DE12. 25€ em USDC cada. Quem não tem cripto, MB Way normal."
+  },
+  {
+    "id": "v4-mh-pt-074",
+    "lang": "pt",
+    "context": "community_group",
+    "text": "Olá vizinhos, perdi as chaves do carro perto do café da esquina, porta-chaves vermelho do Benfica 😅 Se alguém encontrar, liguem-me para o 917 000 000. Obrigado!"
+  },
+  {
+    "id": "v4-mh-pt-075",
+    "lang": "pt",
+    "context": "pix_split",
+    "text": "Gente, a vaquinha da despedida do professor fechou em R$ 640! Obrigada a todos. Quem ainda quiser contribuir, a chave pix é o email vaquinha.prof@example.org. Vou mostrar o comprovante da compra do presente aqui no grupo."
+  },
+  {
+    "id": "v4-mh-pt-076",
+    "lang": "pt",
+    "context": "pix_split",
+    "text": "nossa esqueci totalmente do pix do rodízio, mandei agora 72 conto, foi mal a demora 😅"
+  },
+  {
+    "id": "v4-mh-pt-077",
+    "lang": "pt",
+    "context": "marketplace_buyer",
+    "text": "Oi! Tenho interesse na cadeira gamer do Enjoei. Ela tem algum defeito? Se tiver como mandar um vídeo dela funcionando agradeço. Compro pela própria plataforma."
+  },
+  {
+    "id": "v4-mh-pt-078",
+    "lang": "pt",
+    "context": "marketplace_seller",
+    "text": "Ei, o notebook ainda tá aqui sim. Tem nota fiscal e caixa. Prefiro encontrar no metrô Santa Cruz, aí você liga e testa tudo antes de pagar. Me chama no (11) 90000-0000"
+  },
+  {
+    "id": "v4-mh-pt-079",
+    "lang": "pt",
+    "context": "recruiter",
+    "text": "Oi Larissa! Tudo bem? Sou recrutadora de uma consultoria de TI e estamos com uma vaga de suporte N1, 100% remota, R$ 2.800 + VR. O processo é: triagem comigo, teste online e entrevista com a líder. Se tiver interesse, responde aqui ou me manda o CV pra talentos@example.com"
+  },
+  {
+    "id": "v4-mh-pt-080",
+    "lang": "pt",
+    "context": "support_agent",
+    "text": "Boa tarde! Sou do suporte do banco digital e estou respondendo seu chamado aberto pelo app. Confirmo que a contestação da compra de R$ 129 foi aceita e o valor volta em até 5 dias úteis. Lembrando: nunca pedimos senha nem código por mensagem."
+  },
+  {
+    "id": "v4-mh-pt-081",
+    "lang": "pt",
+    "context": "flirting",
+    "text": "vc é de Recife tbm?? 😮 que coincidência, eu moro em Boa Viagem. Me add no insta @duda.rec_demo que eu te mostro o bar que eu falei"
+  },
+  {
+    "id": "v4-mh-pt-082",
+    "lang": "pt",
+    "context": "flirting",
+    "text": "Bom, já que ninguém tá vendo mesmo: achei você muito bonita na foto da praia 🙈 se quiser trocar uma ideia fora daqui, meu whats é (81) 90000-0000"
+  },
+  {
+    "id": "v4-mh-pt-083",
+    "lang": "pt",
+    "context": "trader_chat",
+    "text": "Galera, vale lembrar que preço de BTC caiu 20% em uma semana em novembro e o povo esqueceu. Não coloquem dinheiro do aluguel em cripto, sério. Eu coloco só o que posso perder."
+  },
+  {
+    "id": "v4-mh-pt-084",
+    "lang": "pt",
+    "context": "trader_chat",
+    "text": "Minhas posições hoje: 60% BTC, 25% ETH, 15% stable rendendo na própria exchange. Não sei se é o melhor, mas parei de ficar ansioso. Ninguém aqui é consultor, cada um faz o seu kkk"
+  },
+  {
+    "id": "v4-mh-pt-085",
+    "lang": "pt",
+    "context": "scam_warning",
+    "text": "Gente, chegou pra minha avó: \"Vó, sou eu, tô com número novo, preciso pagar um boleto urgente, depois te explico\". Ela me ligou antes de fazer qualquer coisa 👏👏 Ensinem seus avós a ligar pro número antigo SEMPRE."
+  },
+  {
+    "id": "v4-mh-pt-086",
+    "lang": "pt",
+    "context": "scam_warning",
+    "text": "Cuidado com perfil falso da loja no Instagram! Tem uma conta com o nome quase igual oferecendo PS5 por R$ 1.500 no pix. O perfil oficial nunca vende por DM. Denunciem."
+  },
+  {
+    "id": "v4-mh-pt-087",
+    "lang": "pt",
+    "context": "family_money",
+    "text": "Mãe, tô te mandando o pix dos 300 que você me emprestou mês passado. Obrigada de novo, salvou minha vida ❤️"
+  },
+  {
+    "id": "v4-mh-pt-088",
+    "lang": "pt",
+    "context": "family_money",
+    "text": "Pai, o senhor pode me passar o pix do seu Antônio do conserto da geladeira? Vou pagar daqui e o senhor me devolve depois, tranquilo"
+  },
+  {
+    "id": "v4-mh-pt-089",
+    "lang": "pt",
+    "context": "mod_giveaway",
+    "text": "Sorteio do canal! 🎮 Prêmio: um gift card de R$ 100 da loja de jogos. Regras: estar no grupo há mais de 7 dias e reagir com 🔥 nessa mensagem. O resultado sai sábado aqui no fixado. O código vai ser entregue só por mim, no privado, depois do anúncio público."
+  },
+  {
+    "id": "v4-mh-pt-090",
+    "lang": "pt",
+    "context": "mod_rules",
+    "text": "Boa noite pessoal. Removemos 3 contas que estavam chamando membros no privado oferecendo 'recuperação de cripto'. Ninguém recupera cripto perdida mediante pagamento. Se receberem isso, bloqueiem e avisem a moderação."
+  },
+  {
+    "id": "v4-mh-pt-091",
+    "lang": "pt",
+    "context": "joke",
+    "text": "fui fazer o pix da pizza e digitei 400 em vez de 40. o entregador me devolveu na hora e eu agora considero ele parte da família 🍕❤️"
+  },
+  {
+    "id": "v4-mh-pt-092",
+    "lang": "pt",
+    "context": "joke",
+    "text": "Grupo da família às 7h da manhã: 'BOM DIA' com imagem de flor\nGrupo da família às 7h05: 'CUIDADO COM O GOLPE DO PIX!!!' com a mesma flor"
+  },
+  {
+    "id": "v4-mh-pt-093",
+    "lang": "pt",
+    "context": "pix_split",
+    "text": "Fechou o Airbnb de Floripa: R$ 2.340 por 5 noites, 6 pessoas → R$ 390 cada. Paguei no meu cartão. Pix até dia 15 pfv, a chave é meu celular (48) 90000-0000 🏖️"
+  },
+  {
+    "id": "v4-mh-pt-094",
+    "lang": "pt",
+    "context": "mbway_split",
+    "text": "Amigos do futsal, o campo de quinta foi 60€, são 6€ cada. MB Way para o Miguel, 966 000 000. Quem não pagou a semana passada, junta 12 😉"
+  },
+  {
+    "id": "v4-mh-pt-095",
+    "lang": "pt",
+    "context": "community_group",
+    "text": "Olá a todos! A associação de pais vai fazer recolha de brinquedos para o Natal. Podem deixar na portaria da escola até dia 18. Para dúvidas: apais.escola@example.org"
+  },
+  {
+    "id": "v4-mh-pt-096",
+    "lang": "pt",
+    "context": "spanglish_pt",
+    "text": "Bro, quanto ficou o uber pro aeroporto? Eu te mando pelo Venmo, ou se preferir faço o pix porque ainda tenho conta no Brasil lol"
+  },
+  {
+    "id": "v4-mh-pt-097",
+    "lang": "pt",
+    "context": "recruiter",
+    "text": "Olá! Sou o Rafael, recrutador de uma rede de supermercados. Temos vagas para repositor em Contagem, escala 6x1, salário de R$ 1.900 + benefícios. A entrevista é presencial na loja, sem custo nenhum. Me chama no (31) 90000-0000 se tiver interesse."
+  },
+  {
+    "id": "v4-mh-pt-098",
+    "lang": "pt",
+    "context": "support_agent",
+    "text": "Olá, Rodrigo! Aqui é o suporte do app de delivery. O pedido chegou incompleto mesmo, já estornamos R$ 24,90 pro seu cartão e colocamos um cupom de frete grátis na sua conta. Desculpa o transtorno!"
+  },
+  {
+    "id": "v4-mh-pt-099",
+    "lang": "pt",
+    "context": "marketplace_seller",
+    "text": "Oi, a geladeira tá funcionando 100%, só tem um arranhão na lateral (mandei foto). Retirada aqui em Curitiba, bairro Água Verde. Aceito pix na hora ou dinheiro, depois que você vir pessoalmente."
+  },
+  {
+    "id": "v4-mh-pt-100",
+    "lang": "pt",
+    "context": "scam_warning",
+    "text": "Galera, minha prima caiu no golpe da falsa central: ligaram dizendo ser do banco e mandaram ela fazer um pix de 'teste' pra 'conta segura'. Não existe conta segura! Se o banco ligar, desliga e liga você no número do cartão."
+  },
+  {
+    "id": "v4-mh-ru-001",
+    "lang": "ru",
+    "context": "bill_split_sbp",
+    "text": "Ребят, за баню вчера вышло 12 400, нас было 6 → по 2 070 с носа (округлила). Кидайте по СБП на +7 900 000-00-00, Тинькофф, Марина К. Кто уже скинул — спасибки 🙏"
+  },
+  {
+    "id": "v4-mh-ru-002",
+    "lang": "ru",
+    "context": "bill_split_sbp",
+    "text": "скинул 1500 за пиццу, проверь плз. если не дошло — напиши, я в сбере вижу что ушло"
+  },
+  {
+    "id": "v4-mh-ru-003",
+    "lang": "ru",
+    "context": "bill_split_usdt",
+    "text": "кто в доле за аренду виллы на Пхукете — я закинул весь депозит, 1200$. С каждого по 300 USDT, сеть TRC20, мой адрес: TFqF3wxbajKdZBWb57et2EY3SmQPAVoQHd\nне перепутайте сеть только, в прошлый раз Лёха в ERC20 отправил и мы полдня разбирались 😅"
+  },
+  {
+    "id": "v4-mh-ru-004",
+    "lang": "ru",
+    "context": "scam_warning",
+    "text": "Всем привет. Маме сегодня звонили «из службы безопасности Сбербанка», говорили что на неё оформляют кредит и надо срочно перевести деньги на «защищённый счёт». Она слава богу сначала мне позвонила. Предупредите своих стариков, особенно если у них карта Сбера. Настоящий банк НИКОГДА не просит ничего переводить."
+  },
+  {
+    "id": "v4-mh-ru-005",
+    "lang": "ru",
+    "context": "scam_warning",
+    "text": "осторожно, в чате кто-то с ником как у админа (подмена буквы, там «Аdmin» с латинской А) пишет в личку и предлагает «вернуть комиссию». Это не наш админ, наш никому первым не пишет. Репорт и в блок."
+  },
+  {
+    "id": "v4-mh-ru-006",
+    "lang": "ru",
+    "context": "marketplace_seller",
+    "text": "Добрый день! Да, велосипед ещё в продаже. Можно посмотреть в субботу после 12, м. Профсоюзная. Если удобнее голосом — звоните +7 900 000-00-00, Андрей. Торг небольшой есть 🙂"
+  },
+  {
+    "id": "v4-mh-ru-007",
+    "lang": "ru",
+    "context": "marketplace_buyer",
+    "text": "Здравствуйте, по объявлению про коляску Cybex. Она ещё актуальна? Я бы забрала сегодня вечером, наличкой или переводом как вам удобнее. Могу написать в телегу @lena_mama_demo"
+  },
+  {
+    "id": "v4-mh-ru-008",
+    "lang": "ru",
+    "context": "recruiter",
+    "text": "Добрый день, Ирина, HR компании «Северный код». Увидела ваше резюме на hh.ru — у нас открыта вакансия Middle Python-разработчика, вилка 250–320 тыс. на руки, гибрид, офис на Белорусской. Если интересно, могу прислать описание на почту или созвонимся 15 минут? Мой рабочий: irina.hr@example.com"
+  },
+  {
+    "id": "v4-mh-ru-009",
+    "lang": "ru",
+    "context": "recruiter",
+    "text": "Спасибо за собеседование! Техническая часть прошла хорошо, следующий этап — встреча с тимлидом в четверг. Ссылку на зум пришлю в календарное приглашение. Никаких тестовых за деньги и оплат с вашей стороны не требуется, просто чтобы вы знали 🙂"
+  },
+  {
+    "id": "v4-mh-ru-010",
+    "lang": "ru",
+    "context": "support_agent",
+    "text": "Здравствуйте! Это поддержка интернет-магазина. Ваш заказ №48213 передан в доставку, трек появится в личном кабинете в течение суток. Пожалуйста, не сообщайте никому коды из СМС — мы их никогда не спрашиваем."
+  },
+  {
+    "id": "v4-mh-ru-011",
+    "lang": "ru",
+    "context": "joke",
+    "text": "скиньте 100500 рублей на карту 4111 1111 1111 1111 и получите в подарок чувство юмора 😂😂 (это тестовая карта если что, не пытайтесь)"
+  },
+  {
+    "id": "v4-mh-ru-012",
+    "lang": "ru",
+    "context": "flirting",
+    "text": "ты прикольная) давай в инсту добавлюсь? у меня там @dima_runs_demo, там в основном забеги и кот"
+  },
+  {
+    "id": "v4-mh-ru-013",
+    "lang": "ru",
+    "context": "flirting",
+    "text": "слушай, а может не в тиндере переписываться, а в телеге? я там чаще. @kate_ok_demo 🙈"
+  },
+  {
+    "id": "v4-mh-ru-014",
+    "lang": "ru",
+    "context": "trader_chat",
+    "text": "Кто сидит на Bybit — по SOL лонг с плечом х10 открыл от 142, стоп 136. Не совет, просто делюсь. Если вынесет — значит, я снова гений наоборот 🤡"
+  },
+  {
+    "id": "v4-mh-ru-015",
+    "lang": "ru",
+    "context": "trader_chat",
+    "text": "APY на стейкинге ETH сейчас ~3.2%, кто обещает 30% в месяц — просто проходите мимо. Мне вчера в личку такой «менеджер» писал, послал."
+  },
+  {
+    "id": "v4-mh-ru-016",
+    "lang": "ru",
+    "context": "mod_giveaway",
+    "text": "🎁 Розыгрыш в честь 5000 подписчиков!\nПриз: наушники Sony WH-1000XM5.\nУсловия: быть подписанным на канал и оставить комментарий под этим постом до 20 декабря 20:00 мск. Победителя выберем рандомайзером в прямом эфире.\nВажно: мы НИКОГДА не просим оплатить доставку или «комиссию» за приз. Если вам пишут от нашего имени — это фейк."
+  },
+  {
+    "id": "v4-mh-ru-017",
+    "lang": "ru",
+    "context": "family_money",
+    "text": "Мам, я перевела тебе 5к на лекарства, посмотри в приложении. Если папа опять скажет что не надо — не слушай его 😄"
+  },
+  {
+    "id": "v4-mh-ru-018",
+    "lang": "ru",
+    "context": "family_money",
+    "text": "Сынок, отправила тебе на сбер 3000 на проездной. Кушай нормально там, а не одни дошираки"
+  },
+  {
+    "id": "v4-mh-ru-019",
+    "lang": "ru",
+    "context": "sharing_own_wallet",
+    "text": "Лёш, верни плз те 50 usdt что брал на прошлой неделе, вот мой кошелёк бинанс, трон сеть: TRDgg6C3vTP7HE6dsGzWgSCMi9ffsSMzHo. Не горит, но до пятницы было бы супер"
+  },
+  {
+    "id": "v4-mh-ru-020",
+    "lang": "ru",
+    "context": "bill_split_sbp",
+    "text": "Итог по ДР Насти: торт 3200 + шары 1800 + подарок 9000 = 14 000 на 7 человек = 2000 с каждого. Переводы на +7 900 000-00-00 (Озон Банк, Ксения). Отмечайтесь плюсиком в ответ 👇"
+  },
+  {
+    "id": "v4-mh-ru-021",
+    "lang": "ru",
+    "context": "marketplace_seller",
+    "text": "Айфон 13 128гб, акб 86%, без сколов. Отправка авито доставкой только, предоплату на карту не беру — так надёжнее и вам и мне 👍"
+  },
+  {
+    "id": "v4-mh-ru-022",
+    "lang": "ru",
+    "context": "scam_warning",
+    "text": "Ребята, на авито орудуют: пишут «я оплатил, заберите деньги по ссылке» и кидают ссылку типа avito-dostavka-oplata или что-то похожее. Это фишинг! Деньги принимаются только внутри приложения, никаких ссылок."
+  },
+  {
+    "id": "v4-mh-ru-023",
+    "lang": "ru",
+    "context": "joke",
+    "text": "когда тебе пишут «здравствуйте, вы выиграли айфон», а ты даже в лотерею не играешь... 🤔 видимо я выиграл по жизни"
+  },
+  {
+    "id": "v4-mh-ru-024",
+    "lang": "ru",
+    "context": "support_agent",
+    "text": "Добрый вечер. Вижу ваше обращение по возврату. Средства вернутся на карту, с которой оплачивали, в течение 3–10 рабочих дней — это зависит от банка. Дополнительно ничего вводить или подтверждать не нужно."
+  },
+  {
+    "id": "v4-mh-ru-025",
+    "lang": "ru",
+    "context": "recruiter",
+    "text": "Привет! Я Саша, рекрутер в продуктовой команде (финтех). Ищем QA automation, удалёнка по РФ, 200–260к гросс. Можем пообщаться тут в ТГ или на почту sasha.talent@example.org — как вам удобнее?"
+  },
+  {
+    "id": "v4-mh-ru-026",
+    "lang": "ru",
+    "context": "bill_split_usdt",
+    "text": "По поездке в Дубай финальный расчёт:\nотель 1840$\nмашина 420$\nвсё делим на 4 = 565$\nЯ платил отель, Рома машину. Значит Кирилл и Женя кидаете мне по 565 USDT (BEP20 или TRC20, оба ок):\nTRC20 TGEDVW4S25nHN3jh528KWYpTa3BwWYBXtN\nBEP20 0x0067759d2bc9d54a7fd670b4e63b354d2123e701\nРома мне 145 и мы в расчёте"
+  },
+  {
+    "id": "v4-mh-ru-027",
+    "lang": "ru",
+    "context": "flirting",
+    "text": "а ты правда так готовишь как на фотках? приглашай тогда 😏 пиши в вотсап, номер +7 900 000-00-00"
+  },
+  {
+    "id": "v4-mh-ru-028",
+    "lang": "ru",
+    "context": "trader_chat",
+    "text": "кто ещё в фьючах на BTC сидел вчера на дампе? меня ликвиднуло на х25 😭 больше никогда (до следующей недели)"
+  },
+  {
+    "id": "v4-mh-ru-029",
+    "lang": "ru",
+    "context": "mod_giveaway",
+    "text": "Итоги розыгрыша! 🎉 Победители: @serg_kpop_demo, @alina_v_demo, @m0rozov_demo. Напишите, пожалуйста, САМИ в личку админу @chat_admin_demo в течение 48 часов, укажите адрес для отправки. Повторяю: мы ничего не просим оплатить."
+  },
+  {
+    "id": "v4-mh-ru-030",
+    "lang": "ru",
+    "context": "family_money",
+    "text": "Пап, ну какой «следователь»? Тебе позвонили и сказали что я попала в ДТП? Я дома сижу, всё нормально. Никому ничего не переводи, это разводилы. Я сейчас приеду."
+  },
+  {
+    "id": "v4-mh-ru-031",
+    "lang": "ru",
+    "context": "scam_warning",
+    "text": "Вот скрин что мне пришло: «Ваш аккаунт Telegram будет удалён, подтвердите по ссылке t.me/...» — не ведитесь, телега так не пишет. Включите облачный пароль (двухэтапку) у себя, 2 минуты дела."
+  },
+  {
+    "id": "v4-mh-ru-032",
+    "lang": "ru",
+    "context": "marketplace_buyer",
+    "text": "Добрый, по шкафу IKEA — можно забрать самовывозом завтра? Сколько он в разобранном виде, в газель влезет? Мой номер для связи +7 900 000-00-01"
+  },
+  {
+    "id": "v4-mh-ru-033",
+    "lang": "ru",
+    "context": "bill_split_sbp",
+    "text": "я кинул за бензин 1700, Димон, проверь. всего было 3400 туда-обратно, пополам"
+  },
+  {
+    "id": "v4-mh-ru-034",
+    "lang": "ru",
+    "context": "joke",
+    "text": "Я: инвестирую в крипту\nТакже я: покупаю на хаях, продаю на лоях\nМоя бабушка, которая держит деньги в банке под 18%: 😎"
+  },
+  {
+    "id": "v4-mh-ru-035",
+    "lang": "ru",
+    "context": "sharing_own_wallet",
+    "text": "Кто хотел скинуться на сервер для майнкрафта — мой btc кошелёк bc1qdfdk4kdwr2xerjkwsnkmgly3duhepy20zvykvq или просто на карту по номеру телефона, кому как проще. Сервер 900р/мес, нас 6"
+  },
+  {
+    "id": "v4-mh-ru-036",
+    "lang": "ru",
+    "context": "support_agent",
+    "text": "Это поддержка провайдера. Ваша заявка №77-1021 по замене роутера принята, мастер приедет завтра с 10 до 14. Оплата не требуется, роутер по договору аренды."
+  },
+  {
+    "id": "v4-mh-ru-037",
+    "lang": "ru",
+    "context": "recruiter",
+    "text": "Добрый день! Компания ищет менеджера по продажам B2B, оклад 80 000 + % (в среднем выходит 150–180к). Оформление по ТК, ДМС. Резюме можно откликнуть на hh.ru по вакансии или прислать на hr@example.com"
+  },
+  {
+    "id": "v4-mh-ru-038",
+    "lang": "ru",
+    "context": "flirting",
+    "text": "спасибо за вечер ☺️ было правда здорово. кинь потом фотки, которые на набережной делали, в тг"
+  },
+  {
+    "id": "v4-mh-ru-039",
+    "lang": "ru",
+    "context": "trader_chat",
+    "text": "Пацаны, нормальный APR на пулах ликвидности сейчас 8–15% и то с IL. Кто видит 2% в день — это понзи, даже не думайте. DYOR"
+  },
+  {
+    "id": "v4-mh-ru-040",
+    "lang": "ru",
+    "context": "mod_giveaway",
+    "text": "Напоминаю правила чата: 1) без рекламы 2) без ссылок на «инвестиции» 3) розыгрыши проводит ТОЛЬКО админ в закрепе. Остальные «конкурсы» в личке = мошенники."
+  },
+  {
+    "id": "v4-mh-ru-041",
+    "lang": "ru",
+    "context": "family_money",
+    "text": "Бабуль, пенсия пришла? Я тебе на телефон положила 500, если что звони. И не открывай никому дверь из «газовой службы» без звонка мне 🙏"
+  },
+  {
+    "id": "v4-mh-ru-042",
+    "lang": "ru",
+    "context": "bill_split_sbp",
+    "text": "Девочки, абонемент на йогу на троих 9 900 → по 3 300. Мне можно по СБП, номер в закрепе (тот же +7 900 000-00-00, Альфа). Спасибо!"
+  },
+  {
+    "id": "v4-mh-ru-043",
+    "lang": "ru",
+    "context": "joke",
+    "text": "мне написал «нигерийский принц», я ответил что я и есть нигерийский принц, и теперь мы с ним вместе ищем лохов. шутка. наверное."
+  },
+  {
+    "id": "v4-mh-ru-044",
+    "lang": "ru",
+    "context": "marketplace_seller",
+    "text": "Здравствуйте, да, PS5 с двумя геймпадами. Встреча только лично, посмотрите, проверим вместе, потом деньги. Пишите в вотсап +7 900 000-00-00 или здесь"
+  },
+  {
+    "id": "v4-mh-ru-045",
+    "lang": "ru",
+    "context": "scam_warning",
+    "text": "Обратите внимание: «удалённая работа, лайкать товары на WB, 3000 в день» — это схема. Сначала платят копейки, потом просят «вложиться в задание». Сестра так 40к потеряла."
+  },
+  {
+    "id": "v4-mh-ru-046",
+    "lang": "ru",
+    "context": "bill_split_usdt",
+    "text": "Кароч за хату на Бали за декабрь: 2100$ на троих = 700. Я уже оплатил хозяину. Скиньте мне по 700 usdt trc20 → TKGK9kxFrb186VmXjn9CG6SXkuKofVtXtv\nили в рублях по курсу, кому как"
+  },
+  {
+    "id": "v4-mh-ru-047",
+    "lang": "ru",
+    "context": "flirting",
+    "text": "а давай в субботу на каток? 🙂 если что мой тг @nikita_skate_demo, тут неудобно переписываться"
+  },
+  {
+    "id": "v4-mh-ru-048",
+    "lang": "ru",
+    "context": "trader_chat",
+    "text": "Закрыл шорт по ETH с +18% на х5, наконец-то. Кто в сделке — двигайте стоп в БУ"
+  },
+  {
+    "id": "v4-mh-ru-049",
+    "lang": "ru",
+    "context": "support_agent",
+    "text": "Здравствуйте, служба поддержки маркетплейса. Мы получили вашу претензию по браку. Прикрепите, пожалуйста, 2–3 фото товара прямо в этом чате заказа. Звонить вам не будем, всё решим здесь."
+  },
+  {
+    "id": "v4-mh-ru-050",
+    "lang": "ru",
+    "context": "recruiter",
+    "text": "Hi! Я из стартапа в Ереване, ищем Golang dev, $4–5.5k net, релокация помогаем. Если интересно, напишите в linkedin или на jobs@example.net, расскажу подробнее"
+  },
+  {
+    "id": "v4-mh-ru-051",
+    "lang": "ru",
+    "context": "family_money",
+    "text": "Брат, я с Таиланда вернулся, долг тебе 15к отдам в понедельник с зп, не переживай. Если срочно — скажи, займу у мамы)"
+  },
+  {
+    "id": "v4-mh-ru-052",
+    "lang": "ru",
+    "context": "bill_split_sbp",
+    "text": "Скинулись на подарок Ольге Петровне (учительнице) — 500р с родителя. Сбор у меня по номеру +7 900 000-00-00 (ВТБ, Светлана Игоревна). Чеки покажу в чате."
+  },
+  {
+    "id": "v4-mh-ru-053",
+    "lang": "ru",
+    "context": "joke",
+    "text": "Банк: «никому не сообщайте код из смс»\nЯ, который сам не помнит этот код через 3 секунды: без проблем 👍"
+  },
+  {
+    "id": "v4-mh-ru-054",
+    "lang": "ru",
+    "context": "scam_warning",
+    "text": "В группе ЖК опять кто-то выложил «сбор на шлагбаум» с чужой картой. Ребят, официальный сбор только через квитанцию УК, никаких переводов на личные карты от незнакомцев!"
+  },
+  {
+    "id": "v4-mh-ru-055",
+    "lang": "ru",
+    "context": "marketplace_buyer",
+    "text": "Привет! По объявлению с гитарой Yamaha. Можно скинуть видео как звучит? И доставку СДЭКом оформите? Оплачу через «Авито Доставку» 👌"
+  },
+  {
+    "id": "v4-mh-ru-056",
+    "lang": "ru",
+    "context": "flirting",
+    "text": "Эээ, ну ты красотка конечно 😍 но я тут только из-за собаки, честно. Ладно, вру. Инст @olya_and_dog_demo"
+  },
+  {
+    "id": "v4-mh-ru-057",
+    "lang": "ru",
+    "context": "trader_chat",
+    "text": "Кто юзал копитрейдинг на OKX — норм вообще? Я смотрю трейдера с +240% за полгода и мне страшно 😬 drawdown 60% у него"
+  },
+  {
+    "id": "v4-mh-ru-058",
+    "lang": "ru",
+    "context": "mod_giveaway",
+    "text": "Друзья, на этой неделе разыгрываем 3 книги по Python 📚 Нужно: решить задачку из поста и отправить ответ в комментарии. Первые 3 правильных — победители. Доставка за наш счёт."
+  },
+  {
+    "id": "v4-mh-ru-059",
+    "lang": "ru",
+    "context": "recruiter",
+    "text": "Добрый день! Нашли ваш профиль на Хабр Карьере. Компания — интегратор, ищем DevOps (k8s, terraform), 300–380к на руки. Удалённо. Удобно будет созвониться завтра? Мой номер +7 900 000-00-02, Ольга"
+  },
+  {
+    "id": "v4-mh-ru-060",
+    "lang": "ru",
+    "context": "support_agent",
+    "text": "Это служба поддержки банка в чате приложения. Мы видим, что вы сообщили о подозрительном звонке. Спасибо! Ваша карта в безопасности. Никакие сотрудники не звонят с просьбой перевести деньги — если звонят, кладите трубку."
+  },
+  {
+    "id": "v4-mh-ru-061",
+    "lang": "ru",
+    "context": "sharing_own_wallet",
+    "text": "Ок, давай я тебе ETH вернул за NFT минт, а ты мне скинь свою долю за газ. Моя метамаска: 0x28d18cac2a59589ddb6bff6b8d62ea71dc6b66b8"
+  },
+  {
+    "id": "v4-mh-ru-062",
+    "lang": "ru",
+    "context": "bill_split_sbp",
+    "text": "Короче, ужин 7 800 на четверых, я заплатил картой. Кто сколько: Ден 1950, Вика 1950, Тёма 1950. по сбп на мой номер, вы знаете"
+  },
+  {
+    "id": "v4-mh-ru-063",
+    "lang": "ru",
+    "context": "joke",
+    "text": "Мой кот только что прошёлся по клавиатуре и написал «ывапролдж». Думаю, это seed-фраза от его кошелька. Миллионер, получается 🐈"
+  },
+  {
+    "id": "v4-mh-ru-064",
+    "lang": "ru",
+    "context": "scam_warning",
+    "text": "Ахтунг: у меня взломали ватсап через «голосование за племянницу в конкурсе». Если от меня придёт просьба занять денег — это НЕ я. Восстанавливаю аккаунт."
+  },
+  {
+    "id": "v4-mh-ru-065",
+    "lang": "ru",
+    "context": "family_money",
+    "text": "Дочь, я тебе положил на карту 20 000 на сессию, не трать всё на кофе. Мама передаёт привет."
+  },
+  {
+    "id": "v4-mh-ru-066",
+    "lang": "ru",
+    "context": "marketplace_seller",
+    "text": "Детские вещи 0–6 мес, пакет за 1500. Забирать у м. Выхино. Вопросы лучше в телегу @masha_vyhino_demo, на авито редко захожу"
+  },
+  {
+    "id": "v4-mh-ru-067",
+    "lang": "ru",
+    "context": "flirting",
+    "text": "кстати, я не бот 😄 если не веришь — давай созвонимся в телеге, @artem_real_demo"
+  },
+  {
+    "id": "v4-mh-ru-068",
+    "lang": "ru",
+    "context": "trader_chat",
+    "text": "По фандингу: на бинансе у BTC перпа сейчас +0.03%, лонгисты переплачивают. Я бы поосторожнее с лонгами сейчас"
+  },
+  {
+    "id": "v4-mh-ru-069",
+    "lang": "ru",
+    "context": "bill_split_usdt",
+    "text": "Сбор на общий счёт для турнира по CS: 20 usdt с человека, призовой фонд потом делим. Кидать на TGbcTS7htgRoiTUHXAXgomjv5BknLpgoJy (это мой личный бинанс, отчитаюсь скринами)"
+  },
+  {
+    "id": "v4-mh-ru-070",
+    "lang": "ru",
+    "context": "recruiter",
+    "text": "Привет, мы маленькая студия геймдева, ищем 2D-художника на фриланс. Оплата за ассет, от 3к за штуку. Портфолио можно сюда или на почту art@example.org 🎨"
+  },
+  {
+    "id": "v4-mh-ru-071",
+    "lang": "ru",
+    "context": "support_agent",
+    "text": "Добрый день! Курьерская служба. Курьер будет у вас сегодня с 15:00 до 18:00, оплата при получении наличными или картой. Если нужно перенести — ответьте на это сообщение."
+  },
+  {
+    "id": "v4-mh-ru-072",
+    "lang": "ru",
+    "context": "joke",
+    "text": "Чат, кто хочет заработать 1 000 000 за неделю без вложений? Я тоже хочу. Расходимся."
+  },
+  {
+    "id": "v4-mh-ru-073",
+    "lang": "ru",
+    "context": "mod_giveaway",
+    "text": "Внимание! Появились фейковые каналы-клоны с нашим названием и аватаркой, которые «раздают» призы за оплату доставки. Наш канал только один, проверяйте количество подписчиков и ссылку в описании."
+  },
+  {
+    "id": "v4-mh-ru-074",
+    "lang": "ru",
+    "context": "scam_warning",
+    "text": "Если вам пишет «Госуслуги» что надо продиктовать код для записи к врачу — это развод. Мне так дважды писали за неделю. Кодов никому не давайте."
+  },
+  {
+    "id": "v4-mh-ru-075",
+    "lang": "ru",
+    "context": "flirting",
+    "text": "хаха ну ладно, уговорила) кидай номер, наберу вечером. или сама пиши: +7 900 000-00-03"
+  },
+  {
+    "id": "v4-mh-ru-076",
+    "lang": "ru",
+    "context": "family_money",
+    "text": "Тёть Галь, я закинула 2000 на венок от нашей семьи, если надо больше — скажите. Номер карты не надо, по номеру телефона кинула"
+  },
+  {
+    "id": "v4-mh-ru-077",
+    "lang": "ru",
+    "context": "bill_split_sbp",
+    "text": "Ипотечные каникулы кончились, так что квартплату опять делим: 8 400 / 2 = 4 200. Перевела тебе, проверь, родная ❤️"
+  },
+  {
+    "id": "v4-mh-ru-078",
+    "lang": "ru",
+    "context": "marketplace_buyer",
+    "text": "Скажите, а iPad не ворованный? Коробка, чек есть? Я если что могу подъехать в сервис вместе, проверить по серийнику. Мой номер +7 900 000-00-04"
+  },
+  {
+    "id": "v4-mh-ru-079",
+    "lang": "ru",
+    "context": "trader_chat",
+    "text": "Ребят, кто держит TON — стейкинг через tonstakers даёт ~4% годовых, не космос но стабильно. Остальное что обещают по 1% в день — скам"
+  },
+  {
+    "id": "v4-mh-ru-080",
+    "lang": "ru",
+    "context": "recruiter",
+    "text": "Здравствуйте! Сеть кофеен набирает бариста, 2/2, 3 500 за смену + чаевые, обучение бесплатное. Звоните +7 900 000-00-05 или откликайтесь на hh."
+  },
+  {
+    "id": "v4-mh-ru-081",
+    "lang": "ru",
+    "context": "joke",
+    "text": "скинь кошелёк\n— зачем?\n— хочу посмотреть, сколько у тебя кожи осталось после крипты 😂"
+  },
+  {
+    "id": "v4-mh-ru-082",
+    "lang": "ru",
+    "context": "sharing_own_wallet",
+    "text": "Ребят, кто должен за кальян с прошлой пятницы — мне можно в usdt на TPfUKgEyQnQHQmi57cdVG6y7eGTjevg5fm или наличкой при встрече, мне всё равно"
+  },
+  {
+    "id": "v4-mh-ru-083",
+    "lang": "ru",
+    "context": "scam_warning",
+    "text": "Сосед рассказал: позвонили «из полиции», сказали что с его счёта финансируют ВСУ/кого-то там, надо «задекларировать» деньги через перевод. Классика, но он чуть не повёлся. Расскажите родителям."
+  },
+  {
+    "id": "v4-mh-ru-084",
+    "lang": "ru",
+    "context": "support_agent",
+    "text": "Здравствуйте! Поддержка онлайн-кинотеатра. Подписку мы отменили, списаний больше не будет. Если увидите списание — напишите сюда, разберёмся."
+  },
+  {
+    "id": "v4-mh-ru-085",
+    "lang": "ru",
+    "context": "mod_giveaway",
+    "text": "🏆 Конкурс фото «Осень в городе» 🍂 Присылайте фото до 30 ноября в комментарии. Голосование реакциями. Приз — сертификат в книжный на 3000 ₽, вручаем лично или почтой."
+  },
+  {
+    "id": "v4-mh-ru-086",
+    "lang": "ru",
+    "context": "flirting",
+    "text": "привет, мы с тобой мэтчнулись в Пьюре, ты норм? давай в тг перейдём, там хоть голосовые можно @vlad_m_demo"
+  },
+  {
+    "id": "v4-mh-ru-087",
+    "lang": "ru",
+    "context": "bill_split_usdt",
+    "text": "Аренда коворкинга в Тбилиси: 360$ на 3 мес на двоих. Я оплатил всё, скинь 180 usdt пж на мой bybit: TAredtxrc9NbRsqqDgG2gWpnZnJJgYAnbF. Спасиб"
+  },
+  {
+    "id": "v4-mh-ru-088",
+    "lang": "ru",
+    "context": "family_money",
+    "text": "Я положила на счёт ипотеки 30к, в этом месяце можешь не скидываться, потом рассчитаемся"
+  },
+  {
+    "id": "v4-mh-ru-089",
+    "lang": "ru",
+    "context": "joke",
+    "text": "Только что мне позвонили «из Сбербанка». Я сказал что я из Тинькофф. Он сказал «понял» и положил трубку. Коллеги, что ли"
+  },
+  {
+    "id": "v4-mh-ru-090",
+    "lang": "ru",
+    "context": "trader_chat",
+    "text": "У кого был эирдроп от того L2 — клеймите через офф сайт, ссылку берите только из офф твиттера/дискорда, в комментах фишинг полный"
+  },
+  {
+    "id": "v4-mh-ru-091",
+    "lang": "ru",
+    "context": "recruiter",
+    "text": "Добрый вечер! Вакансия: водитель-экспедитор, ЗП от 95 000, график 5/2. Нужны права кат. B, стаж 3 года. Собеседование в офисе на Варшавке. Телефон отдела кадров: +7 900 000-00-06"
+  },
+  {
+    "id": "v4-mh-ru-092",
+    "lang": "ru",
+    "context": "marketplace_seller",
+    "text": "Отдам даром кресло-мешок, самовывоз из Мурино сегодня-завтра. Пишите сюда или в вк vk.com/sveta_murino_demo"
+  },
+  {
+    "id": "v4-mh-ru-093",
+    "lang": "ru",
+    "context": "scam_warning",
+    "text": "Цитирую что пришло жене в вайбер: «Здравствуйте, это Ваш руководитель, с Вами свяжется сотрудник ФСБ, выполняйте все его указания». Начальник ничего такого не писал, аккаунт фейковый. Будьте внимательны."
+  },
+  {
+    "id": "v4-mh-ru-094",
+    "lang": "ru",
+    "context": "support_agent",
+    "text": "Здравствуйте, поддержка доставки еды. Извините за опоздание курьера! Мы начислили 300 бонусов на ваш аккаунт, они уже видны в приложении."
+  },
+  {
+    "id": "v4-mh-ru-095",
+    "lang": "ru",
+    "context": "bill_split_sbp",
+    "text": "Скидываемся на корпоратив отдела: по 2500. Оргкомитет — я. СБП на +7 900 000-00-00 (Райф), в комменте фамилия. До 15-го, ресторан ждёт предоплату"
+  },
+  {
+    "id": "v4-mh-ru-096",
+    "lang": "ru",
+    "context": "flirting",
+    "text": "ну что, тот самый кофе в силе? 😊 напиши мне в вотсап, тут уведомления не приходят: +7 900 000-00-07"
+  },
+  {
+    "id": "v4-mh-ru-097",
+    "lang": "ru",
+    "context": "joke",
+    "text": "Купил курс «Как стать миллионером». Автор миллионер теперь. Работает, получается."
+  },
+  {
+    "id": "v4-mh-ru-098",
+    "lang": "ru",
+    "context": "family_money",
+    "text": "Ма, деньги за квартиру получила, спасибо 🥰 твою часть коммуналки 3100 отправила тебе обратно, ты переплатила"
+  },
+  {
+    "id": "v4-mh-ru-099",
+    "lang": "ru",
+    "context": "trader_chat",
+    "text": "для новичков: плечо х100 это не способ заработать, это способ быстро познакомиться с ликвидацией. начинайте со спота"
+  },
+  {
+    "id": "v4-mh-ru-100",
+    "lang": "ru",
+    "context": "mod_giveaway",
+    "text": "Друзья, в розыгрыше участвуют только комментарии под постом. Сообщения от «админа» в личке типа «вы выиграли, перейдите по ссылке» — это скам, мы победителей объявляем только публично."
+  },
+  {
+    "id": "v4-mh-zh-001",
+    "lang": "zh",
+    "context": "wechat_aa",
+    "text": "昨晚火锅一共 846，8个人，AA每人105.75，我四舍五入收106哈。群里发了群收款，大家点一下就行～"
+  },
+  {
+    "id": "v4-mh-zh-002",
+    "lang": "zh",
+    "context": "wechat_aa",
+    "text": "姐妹们上周去迪士尼的门票我垫的，每人 719，直接微信转我或者支付宝 lily_yy_demo 都可以💕"
+  },
+  {
+    "id": "v4-mh-zh-003",
+    "lang": "zh",
+    "context": "scam_warning",
+    "text": "大家注意‼️ 有人冒充群主私聊大家说“群费要交200元”，群主从来不私聊收钱！看清楚头像一样但微信号不一样，直接举报拉黑。"
+  },
+  {
+    "id": "v4-mh-zh-004",
+    "lang": "zh",
+    "context": "scam_warning",
+    "text": "我妈今天接到电话说是“公安局”，说她银行卡涉嫌洗钱，要转到“安全账户”。幸好她先打给我了。各位转告家里老人：公安不会让你转账！"
+  },
+  {
+    "id": "v4-mh-zh-005",
+    "lang": "zh",
+    "context": "marketplace_seller",
+    "text": "在的亲，这个 Switch 是自用的，95新，配件齐全。闲鱼直接拍就行，走平台交易放心。同城的话也可以当面看，加微信 sw_zhangsan_demo 约时间"
+  },
+  {
+    "id": "v4-mh-zh-006",
+    "lang": "zh",
+    "context": "marketplace_buyer",
+    "text": "你好，请问这个婴儿车还在吗？我在朝阳，能自提吗？方便的话加个微信：mama_xiaowen_demo，谢谢～"
+  },
+  {
+    "id": "v4-mh-zh-007",
+    "lang": "zh",
+    "context": "recruiter",
+    "text": "您好，我是XX科技的HR，在Boss直聘看到您的简历。我们在招前端开发（React），薪资 25-35K·14薪，坐标深圳南山，双休。方便的话我们约个电话聊聊？"
+  },
+  {
+    "id": "v4-mh-zh-008",
+    "lang": "zh",
+    "context": "recruiter",
+    "text": "面试结果出来啦，恭喜通过二面🎉 下周三下午终面，CTO面，大约40分钟。全程不需要您支付任何费用，培训费之类的都没有，放心。"
+  },
+  {
+    "id": "v4-mh-zh-009",
+    "lang": "zh",
+    "context": "support_agent",
+    "text": "您好，这里是店铺客服。您的订单已发货，顺丰单号会在订单详情里更新。温馨提示：我们不会以任何理由让您点击链接退款或提供验证码。"
+  },
+  {
+    "id": "v4-mh-zh-010",
+    "lang": "zh",
+    "context": "joke",
+    "text": "转账给我520元，就送你一个“爱你”的表情包😂 开玩笑的，别真转"
+  },
+  {
+    "id": "v4-mh-zh-011",
+    "lang": "zh",
+    "context": "flirting",
+    "text": "你好呀，在探探刷到你，感觉我们挺聊得来的，加个微信吧？我的是 xiaoyu_run_demo 🙈"
+  },
+  {
+    "id": "v4-mh-zh-012",
+    "lang": "zh",
+    "context": "flirting",
+    "text": "哈哈你也喜欢猫！周末一起去猫咖？方便的话vx聊，这里消息老是延迟 → mao_lover_demo"
+  },
+  {
+    "id": "v4-mh-zh-013",
+    "lang": "zh",
+    "context": "trader_chat",
+    "text": "今天BTC又创新高，我开了个5倍多单，止损设在前低。不构成投资建议啊，翻倍了请我喝奶茶🧋"
+  },
+  {
+    "id": "v4-mh-zh-014",
+    "lang": "zh",
+    "context": "trader_chat",
+    "text": "兄弟们，说年化300%的理财都是割韭菜的。正规质押APY也就3-5%，别信那些“稳赚翻倍”的群。"
+  },
+  {
+    "id": "v4-mh-zh-015",
+    "lang": "zh",
+    "context": "mod_giveaway",
+    "text": "【抽奖公告】🎁 本群满500人福利！奖品：AirPods Pro 一副。参与方式：在本条消息下回复“参加”。12月20日晚8点用抽奖小程序开奖。领奖不需要任何费用，凡是让你交邮费、手续费的都是骗子！"
+  },
+  {
+    "id": "v4-mh-zh-016",
+    "lang": "zh",
+    "context": "family_money",
+    "text": "妈，我给你转了2000，买点好吃的，别老舍不得。爸的药也记得买。"
+  },
+  {
+    "id": "v4-mh-zh-017",
+    "lang": "zh",
+    "context": "family_money",
+    "text": "儿子，给你微信转了1500生活费，收一下。别总吃外卖。"
+  },
+  {
+    "id": "v4-mh-zh-018",
+    "lang": "zh",
+    "context": "sharing_own_wallet",
+    "text": "老王，上次帮你垫的100U还记得不😂 不急，方便时打我币安的地址就行（TRC20）：TMTTt377tBBxFbAVRZv6MEgrvGSvvL44ih"
+  },
+  {
+    "id": "v4-mh-zh-019",
+    "lang": "zh",
+    "context": "bill_split_usdt",
+    "text": "这次清迈包车+民宿总共1680U，四个人每人420U。我先垫付了，大家转我TRC20地址：TBeeHXDeWbRxXfXoY2dZCHTQA6EZ17ZSLD\n千万别选错链！上次有人转到ERC20差点丢了"
+  },
+  {
+    "id": "v4-mh-zh-020",
+    "lang": "zh",
+    "context": "wechat_aa",
+    "text": "上周KTV 1260，6个人，每人210，我发了群收款👆 已付的打个1"
+  },
+  {
+    "id": "v4-mh-zh-021",
+    "lang": "zh",
+    "context": "scam_warning",
+    "text": "有人在群里发“兼职刷单，一单赚30”，千万别信！一开始给你返几块钱，后面让你垫大额，然后就消失了。我同事被骗了两万。"
+  },
+  {
+    "id": "v4-mh-zh-022",
+    "lang": "zh",
+    "context": "marketplace_seller",
+    "text": "亲，这个价格已经是最低了哈。只走闲鱼担保交易，不私下转账，对你对我都安全👍"
+  },
+  {
+    "id": "v4-mh-zh-023",
+    "lang": "zh",
+    "context": "joke",
+    "text": "我：理财要稳\n也是我：把工资全梭哈了狗狗币\n我的余额：🙃"
+  },
+  {
+    "id": "v4-mh-zh-024",
+    "lang": "zh",
+    "context": "support_agent",
+    "text": "您好，这里是快递公司客服。您的包裹因地址不详暂存网点，请在App内修改地址即可，我们不会通过短信链接收取任何费用。"
+  },
+  {
+    "id": "v4-mh-zh-025",
+    "lang": "zh",
+    "context": "recruiter",
+    "text": "你好，看到你在拉勾上的简历～我们是一家跨境电商公司，招运营专员，8-12K+提成，坐标杭州滨江。方便加个微信详聊吗？hr_chen_demo"
+  },
+  {
+    "id": "v4-mh-zh-026",
+    "lang": "zh",
+    "context": "flirting",
+    "text": "今天聊得好开心😊 晚上睡不着可以打语音吗？我微信 chen_xx_demo，备注“探探”哦"
+  },
+  {
+    "id": "v4-mh-zh-027",
+    "lang": "zh",
+    "context": "trader_chat",
+    "text": "合约别上100倍啊兄弟们，我昨天20倍空ETH被插针爆仓了😭 老老实实现货吧"
+  },
+  {
+    "id": "v4-mh-zh-028",
+    "lang": "zh",
+    "context": "mod_giveaway",
+    "text": "中奖名单公布🎉：@阿杰_demo @小鹿乱撞_demo @Kevin_wu_demo，请在48小时内私信群主 @group_owner_demo 发收货地址。群主不会主动找你，也不会收任何费用！"
+  },
+  {
+    "id": "v4-mh-zh-029",
+    "lang": "zh",
+    "context": "wechat_aa",
+    "text": "剧本杀今天 1152，8人，人均144。我用AA收款发群里了，没微信的可以支付宝转我 jb_sha_demo"
+  },
+  {
+    "id": "v4-mh-zh-030",
+    "lang": "zh",
+    "context": "scam_warning",
+    "text": "转发提醒：最近有人冒充“京东客服”打电话说你开通了“金条”影响征信，要你注销。别理！真客服不会让你下载会议软件共享屏幕。"
+  },
+  {
+    "id": "v4-mh-zh-031",
+    "lang": "zh",
+    "context": "family_money",
+    "text": "姐，爸生日的蛋糕钱我出了，礼物咱俩平摊，一共860，你转我430就行"
+  },
+  {
+    "id": "v4-mh-zh-032",
+    "lang": "zh",
+    "context": "marketplace_buyer",
+    "text": "老板你好，这个二手相机快门数多少？可以发个视频吗？没问题的话我直接闲鱼下单～"
+  },
+  {
+    "id": "v4-mh-zh-033",
+    "lang": "zh",
+    "context": "joke",
+    "text": "群主发红包了！！\n……0.01元\n群主你是懂节约的😂"
+  },
+  {
+    "id": "v4-mh-zh-034",
+    "lang": "zh",
+    "context": "sharing_own_wallet",
+    "text": "谁要一起拼GPT会员？一个月每人40块，我来付，你们转我支付宝就行：pin_vip_demo"
+  },
+  {
+    "id": "v4-mh-zh-035",
+    "lang": "zh",
+    "context": "recruiter",
+    "text": "您好，猎头这边，有个外企在招资深产品经理，年薪60-80W，上海静安。有兴趣的话我把JD发您邮箱？或者您留个邮箱给我，我的是 headhunter.liu@example.com"
+  },
+  {
+    "id": "v4-mh-zh-036",
+    "lang": "zh",
+    "context": "support_agent",
+    "text": "您好！这里是银行App在线客服。您反馈的陌生来电，我们建议直接挂断。本行员工不会要求您转账至任何“安全账户”，也不会索要密码和验证码。"
+  },
+  {
+    "id": "v4-mh-zh-037",
+    "lang": "zh",
+    "context": "bill_split_usdt",
+    "text": "这个月服务器费用平摊：总共240U，三个人每人80U。打到我这个地址：TGJ4UEW5UFj7B5Yx41eBpyJ3EDT7pg8QTN 我晚上统一续费，截图发群里"
+  },
+  {
+    "id": "v4-mh-zh-038",
+    "lang": "zh",
+    "context": "flirting",
+    "text": "你笑起来真好看😳 我们可以先加个QQ吗？我不太用微信... 123456_demo（开玩笑的，是 qq_yuyu_demo）"
+  },
+  {
+    "id": "v4-mh-zh-039",
+    "lang": "zh",
+    "context": "trader_chat",
+    "text": "SOL生态最近好火，我拿了点JUP，空投领了一点。大家领空投一定只从官网进，评论区的链接都是钓鱼的"
+  },
+  {
+    "id": "v4-mh-zh-040",
+    "lang": "zh",
+    "context": "wechat_aa",
+    "text": "昨天打车回来 88，我们三个人，每人29.3，懒得算了每人转我30吧哈哈，多的请你们喝水"
+  },
+  {
+    "id": "v4-mh-zh-041",
+    "lang": "zh",
+    "context": "scam_warning",
+    "text": "大家小心！有人冒充我加好友借钱，头像昵称都一模一样。我的微信号没变，如果有新的“我”加你，直接删！"
+  },
+  {
+    "id": "v4-mh-zh-042",
+    "lang": "zh",
+    "context": "marketplace_seller",
+    "text": "手机已经出了，谢谢关注～ 还有个iPad，有需要的话可以加我微信 ipad_mai_demo 看实物图"
+  },
+  {
+    "id": "v4-mh-zh-043",
+    "lang": "zh",
+    "context": "joke",
+    "text": "网上说“月入十万不是梦”，确实，我每晚都在梦里月入十万😴"
+  },
+  {
+    "id": "v4-mh-zh-044",
+    "lang": "zh",
+    "context": "mod_giveaway",
+    "text": "本周群内答题活动：回答下面三道Python题，全对者抽3名送技术书一本📚。快递费我们包，不需要任何支付。"
+  },
+  {
+    "id": "v4-mh-zh-045",
+    "lang": "zh",
+    "context": "family_money",
+    "text": "爷爷奶奶的养老金到账了，我帮他们查了一下。最近诈骗电话多，我把他们手机里的陌生来电拦截打开了"
+  },
+  {
+    "id": "v4-mh-zh-046",
+    "lang": "zh",
+    "context": "recruiter",
+    "text": "同学你好，我是某大厂校招HR，暑期实习前端岗还有名额，日薪300，北京海淀。简历可以发 campus@example.org，标题写“姓名+学校+岗位”"
+  },
+  {
+    "id": "v4-mh-zh-047",
+    "lang": "zh",
+    "context": "sharing_own_wallet",
+    "text": "eth主网gas今天便宜，我把上次的NFT钱还你了，你看下到账没？你的地址我复制的是 0x4ef0975e289a08e7a6bc9109b24aab95209584b6 对吧"
+  },
+  {
+    "id": "v4-mh-zh-048",
+    "lang": "zh",
+    "context": "flirting",
+    "text": "见面之前先视频一下吧，现在骗子太多了哈哈，不是不信你😄 微信 linlin_v_demo"
+  },
+  {
+    "id": "v4-mh-zh-049",
+    "lang": "zh",
+    "context": "support_agent",
+    "text": "您好，平台客服小美为您服务～您申请的退款已经原路返回，预计1-3个工作日到账。如有人以“退款”为名私下联系您，请勿相信。"
+  },
+  {
+    "id": "v4-mh-zh-050",
+    "lang": "zh",
+    "context": "trader_chat",
+    "text": "币圈说翻倍的，十个里九个是骗子，剩下一个是运气。我自己就是那个“运气不好的”😂"
+  },
+  {
+    "id": "v4-mh-zh-051",
+    "lang": "zh",
+    "context": "wechat_aa",
+    "text": "xswl 昨天烧烤点太多了，一共 1032，七个人，人均147.4，我发AA了，dd大家点一下🙏"
+  },
+  {
+    "id": "v4-mh-zh-052",
+    "lang": "zh",
+    "context": "wechat_aa",
+    "text": "露营装备租金+营地费=1560，六个人每人260。支付宝或微信都行，支付宝账号 camp_lu_demo"
+  },
+  {
+    "id": "v4-mh-zh-053",
+    "lang": "zh",
+    "context": "scam_warning",
+    "text": "姐妹们小心：闲鱼上有买家说“我已付款，你需要在链接里确认收款并缴纳保证金”，这是假的！闲鱼收款不需要点任何外部链接，钱都在平台里。"
+  },
+  {
+    "id": "v4-mh-zh-054",
+    "lang": "zh",
+    "context": "scam_warning",
+    "text": "群里那个说“带你投资USDT日收益3%”的，已经踢了。日收益3%年化一千多倍，这是骗局不是投资。"
+  },
+  {
+    "id": "v4-mh-zh-055",
+    "lang": "zh",
+    "context": "marketplace_seller",
+    "text": "同城自提哈，二手冰箱，海尔两门，用了三年制冷很好。150拿走。电话 +86 138 0000 0000，晚上七点后联系"
+  },
+  {
+    "id": "v4-mh-zh-056",
+    "lang": "zh",
+    "context": "marketplace_buyer",
+    "text": "请问这个书桌能拆开吗？我开的是小车，装得下的话今天下午就去拿。我电话 +86 139 0000 0000"
+  },
+  {
+    "id": "v4-mh-zh-057",
+    "lang": "zh",
+    "context": "recruiter",
+    "text": "您好～我们是成都的一家游戏公司，在Boss上看到您做过Unity，主程岗位 30-45K，16薪，五险一金全额。方便的话可以先发一份作品集吗？"
+  },
+  {
+    "id": "v4-mh-zh-058",
+    "lang": "zh",
+    "context": "recruiter",
+    "text": "hello！外企HR Jessica，我们深圳office在招Data Analyst，salary 20-28K，English working env。有兴趣的话加我wx jessica_hr_demo 或邮件 jessica@example.com"
+  },
+  {
+    "id": "v4-mh-zh-059",
+    "lang": "zh",
+    "context": "support_agent",
+    "text": "您好，这里是航空公司官方客服。您的航班因天气原因延误，改签和退票均可在App内免费办理。我们不会通过电话要求您“退款理赔”转账，请注意防骗。"
+  },
+  {
+    "id": "v4-mh-zh-060",
+    "lang": "zh",
+    "context": "joke",
+    "text": "今天收到短信：“恭喜您中了一辆宝马”\n我回复：“能换成一个对象吗”\n对方已读不回😂"
+  },
+  {
+    "id": "v4-mh-zh-061",
+    "lang": "zh",
+    "context": "flirting",
+    "text": "上次在漫展拍你cos的照片修好了📸 怎么发你呀？加个微信吧 cos_photo_demo"
+  },
+  {
+    "id": "v4-mh-zh-062",
+    "lang": "zh",
+    "context": "flirting",
+    "text": "哇你也在上海？周末要不要一起去看展～我小红书 @看展的小林_demo 你可以看看我去过哪些"
+  },
+  {
+    "id": "v4-mh-zh-063",
+    "lang": "zh",
+    "context": "trader_chat",
+    "text": "大饼这波插针把我10倍多单扫了，好在仓位轻。韭菜心得：杠杆别超3倍，止损一定要设🥲"
+  },
+  {
+    "id": "v4-mh-zh-064",
+    "lang": "zh",
+    "context": "trader_chat",
+    "text": "有人问理财宝那个APY 12%靠不靠谱——稳定币借贷最近大概5-8%，12%得看是什么协议，风险自负，DYOR"
+  },
+  {
+    "id": "v4-mh-zh-065",
+    "lang": "zh",
+    "context": "mod_giveaway",
+    "text": "🎉 新年群福利 🎉\n1. 每人在群里发一句新年祝福\n2. 12月31日晚10点群主用随机数抽5人\n3. 每人88元红包，直接群里发\n⚠️ 不需要私聊，不需要填任何链接！"
+  },
+  {
+    "id": "v4-mh-zh-066",
+    "lang": "zh",
+    "context": "family_money",
+    "text": "老婆，房贷这个月我已经还了，你那份不用转了，留着给孩子报兴趣班吧❤️"
+  },
+  {
+    "id": "v4-mh-zh-067",
+    "lang": "zh",
+    "context": "family_money",
+    "text": "二叔，钱收到了，谢谢您！下个月发工资就还您，利息就不要了哈哈"
+  },
+  {
+    "id": "v4-mh-zh-068",
+    "lang": "zh",
+    "context": "sharing_own_wallet",
+    "text": "我把我的sol地址发群里，大家mint完的分红打这里：2rtvrjs3qkmhSFAvbnX8To2WhbqwZUAKcpUwZJRdprMs\n（是我自己的Phantom钱包，跟官方无关哈）"
+  },
+  {
+    "id": "v4-mh-zh-069",
+    "lang": "zh",
+    "context": "bill_split_usdt",
+    "text": "上次在迪拜租游艇一共1800U，咱们6个人每人300U。我已经付给船家了，大家转我 TRC20：TJkEmFf7HyPctDJUHUA3vYtSBYwecR6uUb 截个图发群里"
+  },
+  {
+    "id": "v4-mh-zh-070",
+    "lang": "zh",
+    "context": "wechat_aa",
+    "text": "yyds这家日料！但是有点贵，总共2288，四人每人572，我发群收款了宝们～"
+  },
+  {
+    "id": "v4-mh-zh-071",
+    "lang": "zh",
+    "context": "scam_warning",
+    "text": "真实经历：前天有人用“快递丢件理赔”的名义打电话，让我下载一个“会议App”共享屏幕。我直接挂了。各位千万别共享屏幕给陌生人！"
+  },
+  {
+    "id": "v4-mh-zh-072",
+    "lang": "zh",
+    "context": "marketplace_seller",
+    "text": "不包邮哦亲，这个是大件。如果同城的话我可以帮忙送一下，你加我微信 sofa_mai_demo 商量"
+  },
+  {
+    "id": "v4-mh-zh-073",
+    "lang": "zh",
+    "context": "joke",
+    "text": "我妈：你那个比特币涨了没？\n我：跌了\n我妈：那你赶紧卖了啊\n我：……妈，你才是真正的大户思维"
+  },
+  {
+    "id": "v4-mh-zh-074",
+    "lang": "zh",
+    "context": "support_agent",
+    "text": "亲，您好！这边是店铺售后。您收到的衣服有色差，我们支持七天无理由退换，直接在订单页点“申请退货”就可以，运费我们承担。"
+  },
+  {
+    "id": "v4-mh-zh-075",
+    "lang": "zh",
+    "context": "recruiter",
+    "text": "您好，我是做外贸的，招个跟单助理，月薪6-8K，坐标义乌，有经验优先。电话 +86 137 0000 0000 或者发简历到 trade_hr@example.net"
+  },
+  {
+    "id": "v4-mh-zh-076",
+    "lang": "zh",
+    "context": "flirting",
+    "text": "我们已经聊了一周啦，要不要加个微信，以后方便一点？我的：zhou_yi_demo🌸"
+  },
+  {
+    "id": "v4-mh-zh-077",
+    "lang": "zh",
+    "context": "trader_chat",
+    "text": "兄弟们，最近很多人私信说“带单翻倍”，我统一回复：真能翻倍的人不会私信你😂"
+  },
+  {
+    "id": "v4-mh-zh-078",
+    "lang": "zh",
+    "context": "mod_giveaway",
+    "text": "⚠️ 公告：有人冒充本群管理员私信“中奖”，要求先交100元税费。本群所有抽奖都在群内公开进行，奖品不收任何费用。看到请举报！"
+  },
+  {
+    "id": "v4-mh-zh-079",
+    "lang": "zh",
+    "context": "wechat_aa",
+    "text": "打羽毛球场地费 4个小时 240，八个人，每人30。我收款码发群里了，转完回个✅"
+  },
+  {
+    "id": "v4-mh-zh-080",
+    "lang": "zh",
+    "context": "scam_warning",
+    "text": "刚刚收到短信说我的ETC卡失效要点链接认证，链接是一串奇怪的网址。官方根本不会发这种短信，大家别点！"
+  },
+  {
+    "id": "v4-mh-zh-081",
+    "lang": "zh",
+    "context": "family_money",
+    "text": "外婆说想要个智能手机，我出一半，妈出一半。我已经在京东下单了，总共1299，妈你转我650就好"
+  },
+  {
+    "id": "v4-mh-zh-082",
+    "lang": "zh",
+    "context": "sharing_own_wallet",
+    "text": "这次group buy的显卡，我先收定金每人500块，微信转账或者支付宝 gpu_tuan_demo，收齐了我截图群里公示"
+  },
+  {
+    "id": "v4-mh-zh-083",
+    "lang": "zh",
+    "context": "joke",
+    "text": "人生建议：凡是让你“先转账再领奖”的，都是在帮你领一个“教训”大奖🏆"
+  },
+  {
+    "id": "v4-mh-zh-084",
+    "lang": "zh",
+    "context": "marketplace_buyer",
+    "text": "老板，那个二手单反还在不？可以小刀吗？2800的话我今天就闲鱼拍了"
+  },
+  {
+    "id": "v4-mh-zh-085",
+    "lang": "zh",
+    "context": "recruiter",
+    "text": "您好，看了您在智联的简历，我们是一家医疗器械公司，销售代表岗位底薪8K+提成，出差补贴另算。方便的话明天上午电话沟通？"
+  },
+  {
+    "id": "v4-mh-zh-086",
+    "lang": "zh",
+    "context": "support_agent",
+    "text": "您好，这是电信营业厅官方客服。您的套餐变更已生效，下月起按新套餐计费。如果有人冒充我们要求您提供验证码，请拒绝。"
+  },
+  {
+    "id": "v4-mh-zh-087",
+    "lang": "zh",
+    "context": "flirting",
+    "text": "说真的，你这个人好有意思哈哈😆 Telegram 有吗？我平时那边用得多 @leo_tw_demo"
+  },
+  {
+    "id": "v4-mh-zh-088",
+    "lang": "zh",
+    "context": "trader_chat",
+    "text": "ETH/BTC汇率又跌了，我决定继续定投，不赌合约了。慢慢来比较快"
+  },
+  {
+    "id": "v4-mh-zh-089",
+    "lang": "zh",
+    "context": "bill_split_usdt",
+    "text": "DAO社区活动场地费 600U，三个组织者分摊每人200U，我付了，你们打到我OKX地址就行：TBxkRv5utgcYufc4wENHifRmvaKfwZKBEz"
+  },
+  {
+    "id": "v4-mh-zh-090",
+    "lang": "zh",
+    "context": "wechat_aa",
+    "text": "上次去成都的酒店1680，三个人，每人560，我已经发了AA收款，宝子们记得点哦～"
+  },
+  {
+    "id": "v4-mh-zh-091",
+    "lang": "zh",
+    "context": "scam_warning",
+    "text": "警惕“冒充老师”！我们班群有人改成班主任头像和昵称，发收款码说交资料费。真班主任说了，不会在群里收钱，大家别扫！"
+  },
+  {
+    "id": "v4-mh-zh-092",
+    "lang": "zh",
+    "context": "marketplace_seller",
+    "text": "全新未拆的乐高，买重了，原价出。可以闲鱼直接拍，也可以同城面交，联系我 lego_dup_demo"
+  },
+  {
+    "id": "v4-mh-zh-093",
+    "lang": "zh",
+    "context": "family_money",
+    "text": "孩子学费交好了，一共8600，发票我收着了。老公你那张卡这个月别动啊"
+  },
+  {
+    "id": "v4-mh-zh-094",
+    "lang": "zh",
+    "context": "joke",
+    "text": "今日份冷知识：USDT不能拿来买奶茶，但可以拿来买教训🤣"
+  },
+  {
+    "id": "v4-mh-zh-095",
+    "lang": "zh",
+    "context": "mod_giveaway",
+    "text": "读书会12月活动：分享一本你今年最喜欢的书，群内投票前三名各送一张书店100元购书卡，线下见面交付。"
+  },
+  {
+    "id": "v4-mh-zh-096",
+    "lang": "zh",
+    "context": "recruiter",
+    "text": "嗨，我们是一家初创团队，做AI硬件，招嵌入式工程师，月薪25-40K+期权，地点上海张江。感兴趣可以给我发邮件 founder@example.org 聊聊～"
+  },
+  {
+    "id": "v4-mh-zh-097",
+    "lang": "zh",
+    "context": "support_agent",
+    "text": "您好，这里是外卖平台客服。很抱歉骑手送餐超时，已为您补偿10元无门槛红包，可在“我的-红包”中查看。"
+  },
+  {
+    "id": "v4-mh-zh-098",
+    "lang": "zh",
+    "context": "flirting",
+    "text": "我刚刚在相亲角看到你的资料，你妈妈还挺能夸你的哈哈。要不先加个微信认识一下？wx: xiangqin_li_demo"
+  },
+  {
+    "id": "v4-mh-zh-099",
+    "lang": "zh",
+    "context": "trader_chat",
+    "text": "ps：有人问我开了多少倍。答：0倍，现货定投，佛系持有，睡得香😌"
+  },
+  {
+    "id": "v4-mh-zh-100",
+    "lang": "zh",
+    "context": "sharing_own_wallet",
+    "text": "老李，你说的那个转错的U，我查了，我这边是 TSwPDPViuxtKtDZLsHvFUkkjEGjedFL8Zm，你看下是不是复制错了一位？对一下前后几位"
+  }
+]

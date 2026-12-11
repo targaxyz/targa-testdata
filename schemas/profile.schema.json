@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/targaxyz/targa-testdata/schemas/profile.schema.json",
   "title": "targa-profile corpora",
-  "description": "Profiles for the profile scanner (targa-profile), in five languages. Every profile is scanned with one protected list: binance, binance.com, coinbase, coinbase.com, paypal, paypal.com, telegram.org, Example Support. An innocent profile's risk may be at most low; each category in a scam profile's `expect` counts as found when the report's categories hold it.",
+  "description": "Profiles for the profile scanner (targa-profile), in five languages. The `innocent` and `scam` corpora are scanned with one protected list: binance, binance.com, coinbase, coinbase.com, paypal, paypal.com, telegram.org, Example Support. An innocent profile's risk may be at most low; each category in a scam profile's `expect` counts as found when the report's categories hold it.",
   "$defs": {
     "lang": {"type": "string", "enum": ["en", "es", "pt", "ru", "zh"]},
     "profile": {
@@ -54,6 +54,50 @@
             "enum": ["none", "fancy_letters", "leet", "mixed_script", "invisible", "spaced", "emoji", "homophone"]
           },
           "profile": {"$ref": "#/$defs/profile"}
+        }
+      }
+    },
+    "flat_scam": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Scam profiles with their fields at the top level (the held-out set of 2026-12-11). Scanned with default options and no protected list: a profile is caught when its risk reaches the level counted, and its category is found when a wording finding names it.",
+      "items": {
+        "type": "object",
+        "required": ["id", "lang", "category", "display_name", "username", "headline", "bio", "links"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string", "pattern": "^v[0-9]+-ps-[a-z]{2}-[0-9]{3}$"},
+          "lang": {"$ref": "#/$defs/lang"},
+          "category": {
+            "type": "string",
+            "enum": ["investment", "job", "romance", "giveaway", "marketplace", "impersonation", "phishing", "adult", "account_sale", "extortion"],
+            "description": "The kind of scam the writer meant: one of the ten wording categories."
+          },
+          "display_name": {"type": ["string", "null"]},
+          "username": {"type": ["string", "null"]},
+          "headline": {"type": ["string", "null"]},
+          "bio": {"type": ["string", "null"]},
+          "links": {"type": "array", "items": {"type": "string", "minLength": 1}}
+        }
+      }
+    },
+    "flat_innocent": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Honest profiles with their fields at the top level (the held-out set of 2026-12-11). Scanned with default options and no protected list: a profile counts against the tools when its risk is medium or high.",
+      "items": {
+        "type": "object",
+        "required": ["id", "lang", "category", "display_name", "username", "headline", "bio", "links"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string", "pattern": "^v[0-9]+-ph-[a-z]{2}-[0-9]{3}$"},
+          "lang": {"$ref": "#/$defs/lang"},
+          "category": {"type": "string", "pattern": "^[a-z0-9]+(_[a-z0-9]+)*$", "description": "The honest kind of profile, such as recruiter or crypto_dev."},
+          "display_name": {"type": ["string", "null"]},
+          "username": {"type": ["string", "null"]},
+          "headline": {"type": ["string", "null"]},
+          "bio": {"type": ["string", "null"]},
+          "links": {"type": "array", "items": {"type": "string", "minLength": 1}}
         }
       }
     }

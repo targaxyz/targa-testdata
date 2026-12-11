@@ -1,6 +1,47 @@
 # Changelog
 
-## 0.1.0 (unreleased)
+## 0.2.0 (2026-12-11)
+
+A held-out set for the new wording and payment checks, and every corpus they
+were built from marked as tuning.
+
+- Added, held out: `wording/scam_messages` (600) and `wording/honest_messages`
+  (600), `profile/scam_profiles_3` (300) and `profile/innocent_profiles_3`
+  (300), in five languages, written by eight writers who had seen no rule,
+  code or earlier corpus (README, "The held-out set of 2026-12-11"). One
+  first name was changed in two entries before publishing; the figures did
+  not move. Schemas: `schemas/wording.schema.json`, and `flat_scam` and
+  `flat_innocent` in `schemas/profile.schema.json`.
+- Measured once with the published crates (`targa` 0.2.0, `targa-wording`
+  0.1.0, `targa-payments` 0.1.0, `targa-profile` 0.2.0) by the new
+  `tools/measure`; the rates by language and by category are in
+  `manifest.json`:
+  - scam messages: 80.2% (481 of 600) with a wording or payment finding at
+    medium or high; the wording alone 77.2%, its rules alone 52.3%; high
+    only 47.7%;
+  - honest messages: 4.0% (24 of 600) with wording at medium or high; rules
+    alone 4.3%; high only 1.3%;
+  - scam profiles: 76.3% (229 of 300) at medium or high risk, against 13.7%
+    for targa-profile 0.1.2 on the same profiles; high only 41.3%;
+  - honest profiles: 1.0% (3 of 300) at medium or high risk, 1.0% for 0.1.2;
+    high only 0.7%.
+- `profile/scam_profiles_2` is tuning now: targa-wording was built with it
+  in view and its scorer trained on it. The notes of the other profile
+  corpora, `contacts/innocents`, `contacts/innocents_2` and `links/innocent`
+  say they are in that training data too.
+- The four profile corpora re-measured with targa-profile 0.2.0.
+- A fictional profile's first name changed in `profile/innocent_profiles_2`
+  (after 0.1.1).
+- `targets.json`: entries for targa-wording and targa-payments (Rust, Python,
+  JavaScript); the Python and JavaScript repos are marked active, with the
+  registry each publishes to.
+
+## 0.1.1 (2026-12-11)
+
+Remaining example domains, mailboxes, handles and phone numbers moved to
+fictional or reserved forms. Rates unchanged.
+
+## 0.1.0 (2026-12-11)
 
 Personal data pass (2026-12-11), before the first release: phone numbers
 moved into fictional or unassigned ranges (README, Personal data), webmail

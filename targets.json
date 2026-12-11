@@ -1,9 +1,10 @@
 {
-  "$comment": "Where each implementation repo keeps the corpora. Keys under `files` are paths in this repo, values are paths in the implementation checkout; a key ending in / copies a directory. status: active = the repo replays these files today; pending = the repo measures the same data another way; planned = not yet wired up, paths are proposals.",
+  "$comment": "Where each implementation repo keeps the corpora. Keys under `files` are paths in this repo, values are paths in the implementation checkout; a key ending in / copies a directory. status: active = the repo replays these files today; pending = the repo measures the same data another way; planned = not yet wired up, paths are proposals. published names the registry and package the repo releases to. Held-out corpora are not copied into any implementation repo: they are measured from here (tools/measure).",
   "repos": {
     "targa-unmask-rs": {
       "tool": "unmask",
       "status": "active",
+      "published": "crates.io targa-unmask",
       "files": {
         "unmask/innocent.json": "tests/innocent.json",
         "unmask/disguised.json": "tests/disguised.json"
@@ -12,6 +13,7 @@
     "targa-links-rs": {
       "tool": "links",
       "status": "active",
+      "published": "crates.io targa-links",
       "files": {
         "links/innocent.json": "tests/innocent.json",
         "links/disguised.json": "tests/disguised.json"
@@ -20,6 +22,7 @@
     "targa-lookalike-rs": {
       "tool": "lookalike",
       "status": "active",
+      "published": "crates.io targa-lookalike",
       "files": {
         "lookalike/innocent.json": "tests/innocent.json",
         "lookalike/lookalikes.json": "tests/lookalikes.json"
@@ -28,6 +31,7 @@
     "targa-contacts-rs": {
       "tool": "contacts",
       "status": "active",
+      "published": "crates.io targa-contacts",
       "files": {
         "contacts/innocents.json": "tests/innocents.json",
         "contacts/positives.json": "tests/positives.json",
@@ -38,6 +42,7 @@
     "targa-profile-rs": {
       "tool": "profile",
       "status": "active",
+      "published": "crates.io targa-profile",
       "files": {
         "profile/innocent_profiles.json": "tests/innocent_profiles.json",
         "profile/scam_profiles.json": "tests/scam_profiles.json",
@@ -48,6 +53,7 @@
     "targa-qr-rs": {
       "tool": "qr",
       "status": "pending",
+      "published": "crates.io targa-qr",
       "note": "tests/hard_set.rs builds these images in memory (tests/common/mod.rs). Adopting means reading tests/data/qr/hard_set.json and its images instead; until then --check reports the files as missing.",
       "files": {
         "qr/hard_set.json": "tests/data/qr/hard_set.json",
@@ -56,8 +62,8 @@
     },
     "targa-unmask-py": {
       "tool": "unmask",
-      "status": "planned",
-      "note": "PLANNED: the repo exists but does not replay the corpora yet; paths are proposals.",
+      "status": "active",
+      "published": "PyPI targa-unmask",
       "files": {
         "unmask/innocent.json": "tests/data/innocent.json",
         "unmask/disguised.json": "tests/data/disguised.json"
@@ -65,8 +71,8 @@
     },
     "targa-unmask-js": {
       "tool": "unmask",
-      "status": "planned",
-      "note": "PLANNED: the repo exists but does not replay the corpora yet; paths are proposals. JavaScript repos keep tests in test/, so the data goes to test/data/.",
+      "status": "active",
+      "published": "npm targa-unmask",
       "files": {
         "unmask/innocent.json": "test/data/innocent.json",
         "unmask/disguised.json": "test/data/disguised.json"
@@ -74,8 +80,8 @@
     },
     "targa-links-py": {
       "tool": "links",
-      "status": "planned",
-      "note": "PLANNED: the repo exists but does not replay the corpora yet; paths are proposals.",
+      "status": "active",
+      "published": "PyPI targa-links",
       "files": {
         "links/innocent.json": "tests/data/innocent.json",
         "links/disguised.json": "tests/data/disguised.json"
@@ -83,8 +89,8 @@
     },
     "targa-links-js": {
       "tool": "links",
-      "status": "planned",
-      "note": "PLANNED: the repo exists but does not replay the corpora yet; paths are proposals. JavaScript repos keep tests in test/, so the data goes to test/data/.",
+      "status": "active",
+      "published": "npm targa-links",
       "files": {
         "links/innocent.json": "test/data/innocent.json",
         "links/disguised.json": "test/data/disguised.json"
@@ -92,8 +98,8 @@
     },
     "targa-lookalike-py": {
       "tool": "lookalike",
-      "status": "planned",
-      "note": "PLANNED: the repo exists but does not replay the corpora yet; paths are proposals.",
+      "status": "active",
+      "published": "PyPI targa-lookalike",
       "files": {
         "lookalike/innocent.json": "tests/data/innocent.json",
         "lookalike/lookalikes.json": "tests/data/lookalikes.json"
@@ -101,8 +107,8 @@
     },
     "targa-lookalike-js": {
       "tool": "lookalike",
-      "status": "planned",
-      "note": "PLANNED: the repo exists but does not replay the corpora yet; paths are proposals. JavaScript repos keep tests in test/, so the data goes to test/data/.",
+      "status": "active",
+      "published": "npm targa-lookalike",
       "files": {
         "lookalike/innocent.json": "test/data/innocent.json",
         "lookalike/lookalikes.json": "test/data/lookalikes.json"
@@ -110,8 +116,8 @@
     },
     "targa-contacts-py": {
       "tool": "contacts",
-      "status": "planned",
-      "note": "PLANNED: the repo does not exist yet; paths are proposals.",
+      "status": "active",
+      "published": "PyPI targa-contacts",
       "files": {
         "contacts/innocents.json": "tests/data/innocents.json",
         "contacts/positives.json": "tests/data/positives.json",
@@ -121,8 +127,8 @@
     },
     "targa-contacts-js": {
       "tool": "contacts",
-      "status": "planned",
-      "note": "PLANNED: the repo does not exist yet; paths are proposals. JavaScript repos keep tests in test/, so the data goes to test/data/.",
+      "status": "active",
+      "published": "npm targa-contacts",
       "files": {
         "contacts/innocents.json": "test/data/innocents.json",
         "contacts/positives.json": "test/data/positives.json",
@@ -132,8 +138,8 @@
     },
     "targa-profile-py": {
       "tool": "profile",
-      "status": "planned",
-      "note": "PLANNED: the repo does not exist yet; paths are proposals.",
+      "status": "active",
+      "published": "PyPI targa-profile",
       "files": {
         "profile/innocent_profiles.json": "tests/data/innocent_profiles.json",
         "profile/scam_profiles.json": "tests/data/scam_profiles.json",
@@ -143,8 +149,8 @@
     },
     "targa-profile-js": {
       "tool": "profile",
-      "status": "planned",
-      "note": "PLANNED: the repo does not exist yet; paths are proposals. JavaScript repos keep tests in test/, so the data goes to test/data/.",
+      "status": "active",
+      "published": "npm targa-profile",
       "files": {
         "profile/innocent_profiles.json": "test/data/innocent_profiles.json",
         "profile/scam_profiles.json": "test/data/scam_profiles.json",
@@ -154,8 +160,8 @@
     },
     "targa-qr-py": {
       "tool": "qr",
-      "status": "planned",
-      "note": "PLANNED: the repo does not exist yet; paths are proposals.",
+      "status": "active",
+      "published": "PyPI targa-qr",
       "files": {
         "qr/hard_set.json": "tests/data/qr/hard_set.json",
         "qr/images/": "tests/data/qr/images/"
@@ -163,11 +169,85 @@
     },
     "targa-qr-js": {
       "tool": "qr",
-      "status": "planned",
-      "note": "PLANNED: the repo does not exist yet; paths are proposals. JavaScript repos keep tests in test/, so the data goes to test/data/.",
+      "status": "active",
+      "published": "npm targa-qr",
       "files": {
         "qr/hard_set.json": "test/data/qr/hard_set.json",
         "qr/images/": "test/data/qr/images/"
+      }
+    },
+    "targa-wording-rs": {
+      "tool": "wording",
+      "status": "active",
+      "published": "crates.io targa-wording",
+      "note": "Honest lines and the profile corpora, replayed by tests/corpus.rs and part of the training data of the scorer (data/MODEL.md). The repo's own build and set-aside corpora stay there.",
+      "files": {
+        "contacts/innocents.json": "tests/honest/contacts_innocents.json",
+        "contacts/innocents_2.json": "tests/honest/contacts_innocents_2.json",
+        "links/innocent.json": "tests/honest/links_innocent.json",
+        "profile/innocent_profiles.json": "tests/profiles/innocent_profiles.json",
+        "profile/scam_profiles.json": "tests/profiles/scam_profiles.json",
+        "profile/innocent_profiles_2.json": "tests/profiles/innocent_profiles_2.json",
+        "profile/scam_profiles_2.json": "tests/profiles/scam_profiles_2.json"
+      }
+    },
+    "targa-wording-py": {
+      "tool": "wording",
+      "status": "active",
+      "published": "PyPI targa-wording",
+      "files": {
+        "contacts/innocents.json": "tests/data/honest/contacts_innocents.json",
+        "contacts/innocents_2.json": "tests/data/honest/contacts_innocents_2.json",
+        "links/innocent.json": "tests/data/honest/links_innocent.json",
+        "profile/innocent_profiles.json": "tests/data/profiles/innocent_profiles.json",
+        "profile/scam_profiles.json": "tests/data/profiles/scam_profiles.json",
+        "profile/innocent_profiles_2.json": "tests/data/profiles/innocent_profiles_2.json",
+        "profile/scam_profiles_2.json": "tests/data/profiles/scam_profiles_2.json"
+      }
+    },
+    "targa-wording-js": {
+      "tool": "wording",
+      "status": "active",
+      "published": "npm targa-wording",
+      "files": {
+        "contacts/innocents.json": "test/data/honest/contacts_innocents.json",
+        "contacts/innocents_2.json": "test/data/honest/contacts_innocents_2.json",
+        "links/innocent.json": "test/data/honest/links_innocent.json",
+        "profile/innocent_profiles.json": "test/data/profiles/innocent_profiles.json",
+        "profile/scam_profiles.json": "test/data/profiles/scam_profiles.json",
+        "profile/innocent_profiles_2.json": "test/data/profiles/innocent_profiles_2.json",
+        "profile/scam_profiles_2.json": "test/data/profiles/scam_profiles_2.json"
+      }
+    },
+    "targa-payments-rs": {
+      "tool": "payments",
+      "status": "active",
+      "published": "crates.io targa-payments",
+      "note": "Honest lines that must give no payment finding, replayed by tests/corpus.rs. The repo's own build, set-aside and template corpora stay there.",
+      "files": {
+        "contacts/innocents.json": "tests/honest/contacts_innocents.json",
+        "contacts/innocents_2.json": "tests/honest/contacts_innocents_2.json",
+        "links/innocent.json": "tests/honest/links_innocent.json"
+      }
+    },
+    "targa-payments-py": {
+      "tool": "payments",
+      "status": "active",
+      "published": "PyPI targa-payments",
+      "files": {
+        "contacts/innocents.json": "tests/data/honest/contacts_innocents.json",
+        "contacts/innocents_2.json": "tests/data/honest/contacts_innocents_2.json",
+        "links/innocent.json": "tests/data/honest/links_innocent.json"
+      }
+    },
+    "targa-payments-js": {
+      "tool": "payments",
+      "status": "active",
+      "published": "npm targa-payments",
+      "files": {
+        "contacts/innocents.json": "test/data/honest/contacts_innocents.json",
+        "contacts/innocents_2.json": "test/data/honest/contacts_innocents_2.json",
+        "links/innocent.json": "test/data/honest/links_innocent.json"
       }
     }
   }
