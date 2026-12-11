@@ -1,0 +1,5 @@
+# The corpora are checked byte for byte against sha256 sums: never convert
+# line endings.
+*.json -text
+*.png binary
+*.jpg binary

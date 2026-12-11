@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/targaxyz/targa-testdata/schemas/unmask.schema.json",
+  "title": "targa-unmask corpora",
+  "description": "Lines for the disguised-word detector (targa-unmask). `innocent` lines must give no finding above low confidence; each `disguised` row hides `value`, and a finding with that value and `label` (or one of `also`) counts as a catch.",
+  "$defs": {
+    "label": {
+      "type": "string",
+      "enum": ["invisible", "styled", "spaced", "mixed_script", "leet", "tags"]
+    },
+    "innocent": {
+      "type": "object",
+      "required": ["about", "lines"],
+      "additionalProperties": false,
+      "properties": {
+        "about": {"type": "string", "minLength": 1},
+        "lines": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "disguised": {
+      "type": "object",
+      "required": ["about", "rows"],
+      "additionalProperties": false,
+      "properties": {
+        "about": {"type": "string", "minLength": 1},
+        "rows": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["s", "value", "label"],
+            "additionalProperties": false,
+            "properties": {
+              "s": {"type": "string", "minLength": 1, "description": "The line as written."},
+              "value": {"type": "string", "description": "The plain word a finding must report. Empty when the trick is the only thing to report, as with a lone direction override."},
+              "label": {"$ref": "#/$defs/label"},
+              "also": {
+                "type": "array",
+                "minItems": 1,
+                "items": {"$ref": "#/$defs/label"},
+                "description": "Other labels that count, for rows that combine tricks."
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

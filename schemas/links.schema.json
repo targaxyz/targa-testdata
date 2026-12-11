@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/targaxyz/targa-testdata/schemas/links.schema.json",
+  "title": "targa-links corpora",
+  "description": "Lines for the disguised-link finder (targa-links). `innocent` lines hold no link and must give no finding of medium or high confidence; each `disguised` case holds one link written so an app does not make it clickable, with the absolute URL and label a finding must report.",
+  "$defs": {
+    "innocent": {
+      "type": "object",
+      "required": ["about", "lines"],
+      "additionalProperties": false,
+      "properties": {
+        "about": {"type": "string", "minLength": 1},
+        "lines": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "disguised": {
+      "type": "object",
+      "required": ["about", "cases"],
+      "additionalProperties": false,
+      "properties": {
+        "about": {"type": "string", "minLength": 1},
+        "cases": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["text", "value", "label"],
+            "additionalProperties": false,
+            "properties": {
+              "text": {"type": "string", "minLength": 1},
+              "value": {"type": "string", "pattern": "^[a-z][a-z0-9+.-]*:", "description": "The link as a normal absolute URL."},
+              "label": {"type": "string", "pattern": "^[a-z]+(_[a-z]+)*$", "description": "web, or <app>_<invite|profile|message|bot>."}
+            }
+          }
+        }
+      }
+    }
+  }
+}

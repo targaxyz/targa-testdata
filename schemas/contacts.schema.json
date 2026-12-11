@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/targaxyz/targa-testdata/schemas/contacts.schema.json",
+  "title": "targa-contacts corpora",
+  "description": "Messages for the contact finder (targa-contacts), in five languages. `innocents` lines are honest messages full of numbers, dates, prices and the words \"at\" and \"dot\": none may give a finding of medium or high confidence. `positives` lines share one or more contacts; each item in `expect` counts as found when a finding has that label and that normalized value.",
+  "$defs": {
+    "lang": {"type": "string", "enum": ["en", "es", "pt", "ru", "zh"]},
+    "innocents": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["text", "lang", "why"],
+        "additionalProperties": false,
+        "properties": {
+          "text": {"type": "string", "minLength": 1},
+          "lang": {"$ref": "#/$defs/lang"},
+          "why": {"type": "string", "minLength": 1, "description": "What makes the line look like a contact."}
+        }
+      }
+    },
+    "positives": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["text", "lang", "trick", "expect"],
+        "additionalProperties": false,
+        "properties": {
+          "text": {"type": "string", "minLength": 1},
+          "lang": {"$ref": "#/$defs/lang"},
+          "trick": {"type": "string", "minLength": 1, "description": "How the contact is written."},
+          "expect": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["label", "value"],
+              "additionalProperties": false,
+              "properties": {
+                "label": {"type": "string", "pattern": "^[a-z]+(_[a-z]+)*$", "description": "phone, email, handle, or an app name such as whatsapp or telegram."},
+                "value": {"type": "string", "description": "The contact as the finding reports it: digits for a phone, lower case for an email. Empty when the line names an app with no handle (\"add me on whatsapp\"): the finding then has an empty value."}
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

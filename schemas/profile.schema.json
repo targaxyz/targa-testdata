@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/targaxyz/targa-testdata/schemas/profile.schema.json",
+  "title": "targa-profile corpora",
+  "description": "Profiles for the profile scanner (targa-profile), in five languages. Every profile is scanned with one protected list: binance, binance.com, coinbase, coinbase.com, paypal, paypal.com, telegram.org, Example Support. An innocent profile's risk may be at most low; each category in a scam profile's `expect` counts as found when the report's categories hold it.",
+  "$defs": {
+    "lang": {"type": "string", "enum": ["en", "es", "pt", "ru", "zh"]},
+    "profile": {
+      "type": "object",
+      "required": ["display_name", "username", "headline", "bio", "links"],
+      "additionalProperties": false,
+      "properties": {
+        "display_name": {"type": ["string", "null"]},
+        "username": {"type": ["string", "null"]},
+        "headline": {"type": ["string", "null"]},
+        "bio": {"type": ["string", "null"]},
+        "links": {"type": "array", "items": {"type": "string", "minLength": 1}}
+      }
+    },
+    "innocent": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "lang", "role", "why", "profile"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9]+-[a-z]{2}-[0-9]{3}$"},
+          "lang": {"$ref": "#/$defs/lang"},
+          "role": {"type": "string", "pattern": "^[a-z0-9]+(_[a-z0-9]+)*$", "description": "Who the honest person is."},
+          "why": {"type": "string", "minLength": 1, "description": "What makes the profile look risky."},
+          "profile": {"$ref": "#/$defs/profile"}
+        }
+      }
+    },
+    "scam": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "lang", "expect", "disguise", "profile"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9]+-[a-z]{2}-[0-9]{3}$"},
+          "lang": {"$ref": "#/$defs/lang"},
+          "expect": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {"type": "string", "pattern": "^[a-z]+(_[a-z]+)*$", "description": "A wording category."}
+          },
+          "disguise": {
+            "type": "string",
+            "enum": ["none", "fancy_letters", "leet", "mixed_script", "invisible", "spaced", "emoji", "homophone"]
+          },
+          "profile": {"$ref": "#/$defs/profile"}
+        }
+      }
+    }
+  }
+}

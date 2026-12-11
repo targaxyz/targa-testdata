@@ -1,0 +1,503 @@
+{
+  "$comment": "Written by hand except count, sha256 and languages, which `python3 tools/check.py --write` keeps in step with the files. Rates under `rust` are what the Rust crate measured at that commit; see README.",
+  "version": "0.1.0",
+  "licence": "CC-BY-4.0",
+  "corpora": {
+    "unmask/innocent": {
+      "tool": "unmask",
+      "file": "unmask/innocent.json",
+      "schema": "schemas/unmask.schema.json#/$defs/innocent",
+      "entries": "lines",
+      "kind": "negative",
+      "split": "tuning",
+      "languages": [
+        "mul"
+      ],
+      "count": 457,
+      "sha256": "706bca68479661e53d02206d82be174561737168e4ff14b34719f4eba66baf3f",
+      "source": "Ordinary lines in more than 70 languages and 29 scripts (emoji, names and initials, prices, dates, versions, code, links, hashtags, user names), written by hand for targa-unmask with scripts/make_corpora.py.",
+      "note": "Lines carry no language tag; `mul` means many languages.",
+      "rust": {
+        "crate": "targa-unmask",
+        "version": "0.2.0",
+        "commit": "995c2d9",
+        "measured": "2026-12-11",
+        "command": "cargo test --test corpora -- --nocapture",
+        "result": {
+          "entries": 457,
+          "medium_or_high": 0,
+          "low_only": 45
+        },
+        "floor": "no line may give a medium or high finding"
+      }
+    },
+    "unmask/disguised": {
+      "tool": "unmask",
+      "file": "unmask/disguised.json",
+      "schema": "schemas/unmask.schema.json#/$defs/disguised",
+      "entries": "rows",
+      "kind": "positive",
+      "split": "tuning",
+      "languages": [
+        "mul"
+      ],
+      "count": 472,
+      "sha256": "d8631890d66c6ad4435e7b3f374bf062706e29746b4cab147bfd6263a300c632",
+      "source": "Lines that hide a word with invisible characters, styled letters, spacing, mixed scripts, leet or tag characters, written by hand for targa-unmask with scripts/make_corpora.py. Keeps forms the tool is known to miss.",
+      "note": "Mostly English words in many scripts; lines carry no language tag.",
+      "rust": {
+        "crate": "targa-unmask",
+        "version": "0.2.0",
+        "commit": "995c2d9",
+        "measured": "2026-12-11",
+        "command": "cargo test --test corpora -- --nocapture",
+        "result": {
+          "entries": 472,
+          "found": 441,
+          "found_pct": 93.4,
+          "medium_or_high": 363,
+          "medium_or_high_pct": 76.9
+        },
+        "floor": "found >= 92.0%, medium or high >= 75.0%"
+      }
+    },
+    "links/innocent": {
+      "tool": "links",
+      "file": "links/innocent.json",
+      "schema": "schemas/links.schema.json#/$defs/innocent",
+      "entries": "lines",
+      "kind": "negative",
+      "split": "tuning",
+      "languages": [
+        "mul"
+      ],
+      "count": 342,
+      "sha256": "dc3e0c3e9f4755177f9740bbc4435324e79ccc23e14f62059c5757cec6cf64ed",
+      "source": "Ordinary lines that hold no link, in some 25 languages (chat, listings, code, file names, prices, versions, abbreviations, sentences with a space missing after the full stop), written by hand for targa-links.",
+      "note": "Lines carry no language tag; `mul` means many languages. low_only counts low-confidence hints, not lines.",
+      "rust": {
+        "crate": "targa-links",
+        "version": "0.2.0",
+        "commit": "d263919",
+        "measured": "2026-12-11",
+        "command": "cargo test --test corpora -- --nocapture",
+        "result": {
+          "entries": 342,
+          "medium_or_high": 0,
+          "low_only": 27
+        },
+        "floor": "no line may give a medium or high finding"
+      }
+    },
+    "links/disguised": {
+      "tool": "links",
+      "file": "links/disguised.json",
+      "schema": "schemas/links.schema.json#/$defs/disguised",
+      "entries": "cases",
+      "kind": "positive",
+      "split": "tuning",
+      "languages": [
+        "mul"
+      ],
+      "count": 334,
+      "sha256": "7912c3a81117a7150b0c4d891c9ba98b764ee1d662531219a215f023bcad0323",
+      "source": "Lines that each hold one link written in one of some 30 ways an app does not make clickable, with the URL and label expected, written by hand for targa-links. Keeps the forms the tool still misses.",
+      "note": "2026-12-11: the scam-side domains moved under example.com, example.net and example.org. Six lines that ended in .info, .live or .online now end in .org or .net, which the crate trusts more: one more found, six more at medium or high.",
+      "rust": {
+        "crate": "targa-links",
+        "version": "0.2.0",
+        "commit": "d263919",
+        "measured": "2026-12-11",
+        "command": "cargo test --test corpora -- --nocapture",
+        "result": {
+          "entries": 334,
+          "found": 321,
+          "found_pct": 96.1,
+          "medium_or_high": 314,
+          "medium_or_high_pct": 94.0
+        },
+        "floor": "found >= 320, medium or high >= 308"
+      }
+    },
+    "lookalike/innocent": {
+      "tool": "lookalike",
+      "file": "lookalike/innocent.json",
+      "schema": "schemas/lookalike.schema.json#/$defs/innocent",
+      "entries": "pairs",
+      "kind": "negative",
+      "split": "tuning",
+      "languages": [
+        "mul"
+      ],
+      "count": 499,
+      "sha256": "9d30e701689deb6470edef251c39cd55a105d90ab99165dd8ab28e1faacdeb4c",
+      "source": "Honest candidates next to a protected entry (177 names, 148 usernames, 174 domains): other real-sounding people, ordinary usernames, unrelated domains, many one letter from the protected entry. Written by hand for targa-lookalike.",
+      "note": "Latin, Cyrillic, Greek, Armenian, Arabic, Hebrew, Han, Japanese, Korean, Thai, Devanagari and Georgian.",
+      "rust": {
+        "crate": "targa-lookalike",
+        "version": "0.3.0",
+        "commit": "b69437b",
+        "measured": "2026-12-11",
+        "command": "cargo test --test corpora -- --nocapture",
+        "result": {
+          "entries": 499,
+          "no_finding": 298,
+          "low_only": 200,
+          "medium_or_high": 1
+        },
+        "floor": "only rows marked `known` may give a medium or high finding, and at most 1 in 50 rows may be marked"
+      }
+    },
+    "lookalike/lookalikes": {
+      "tool": "lookalike",
+      "file": "lookalike/lookalikes.json",
+      "schema": "schemas/lookalike.schema.json#/$defs/lookalikes",
+      "entries": "pairs",
+      "kind": "positive",
+      "split": "tuning",
+      "languages": [
+        "mul"
+      ],
+      "count": 447,
+      "sha256": "854871d4338c7d516358b477e2c201f3139c567ffc741bae71ef05b80503c989",
+      "source": "Copies of a protected entry (146 names, 140 usernames, 161 domains) by confusable characters, invisible characters, added words, digits, typos, separators, ending swaps and combined domains. Written by hand for targa-lookalike.",
+      "note": "Same scripts as lookalike/innocent.",
+      "rust": {
+        "crate": "targa-lookalike",
+        "version": "0.3.0",
+        "commit": "b69437b",
+        "measured": "2026-12-11",
+        "command": "cargo test --test corpora -- --nocapture",
+        "result": {
+          "entries": 447,
+          "found": 442,
+          "found_pct": 98.9,
+          "expected_reason": 442,
+          "expected_reason_pct": 98.9,
+          "medium_or_high": 324,
+          "medium_or_high_pct": 72.5,
+          "known_misses": 5
+        },
+        "floor": "every row not marked `known` gives the expected main reason; at most 1 in 20 rows may be marked"
+      }
+    },
+    "contacts/innocents": {
+      "tool": "contacts",
+      "file": "contacts/innocents.json",
+      "schema": "schemas/contacts.schema.json#/$defs/innocents",
+      "entries": null,
+      "kind": "negative",
+      "split": "tuning",
+      "count": 394,
+      "sha256": "13d066d7ec14d3011e8c6dc7bbb8ec64f24cb0adf9ac2da0383b7fdee0c35ff9",
+      "source": "Honest messages full of numbers, dates, prices, \"at\", \"dot\" and app names, written by hand for targa-contacts. The rules were tuned on this pair.",
+      "rust": {
+        "crate": "targa-contacts",
+        "version": "0.1.0",
+        "commit": "4960f5d",
+        "measured": "2026-12-11",
+        "command": "cargo test --test corpus -- --nocapture",
+        "result": {
+          "entries": 394,
+          "medium_or_high": 0,
+          "low": 2
+        },
+        "floor": "no medium or high finding"
+      },
+      "languages": [
+        "en",
+        "es",
+        "pt",
+        "ru",
+        "zh"
+      ]
+    },
+    "contacts/positives": {
+      "tool": "contacts",
+      "file": "contacts/positives.json",
+      "schema": "schemas/contacts.schema.json#/$defs/positives",
+      "entries": null,
+      "kind": "positive",
+      "split": "tuning",
+      "count": 371,
+      "sha256": "6e85d8421c19082ac266ea0c0be139219c54fc6fdd037f661077dc9cee1fa311",
+      "source": "Messages that share a contact (phones, emails, app handles), plain or disguised, with the label and value expected. Written by hand for targa-contacts; the rules were tuned on this pair.",
+      "rust": {
+        "crate": "targa-contacts",
+        "version": "0.1.0",
+        "commit": "4960f5d",
+        "measured": "2026-12-11",
+        "command": "cargo test --test corpus -- --nocapture",
+        "result": {
+          "entries": 371,
+          "items": 378,
+          "found": 378,
+          "found_pct": 100.0,
+          "medium_or_high": 366,
+          "medium_or_high_pct": 96.8
+        },
+        "floor": "found >= 99.0% of items"
+      },
+      "languages": [
+        "en",
+        "es",
+        "pt",
+        "ru",
+        "zh"
+      ]
+    },
+    "contacts/innocents_2": {
+      "tool": "contacts",
+      "file": "contacts/innocents_2.json",
+      "schema": "schemas/contacts.schema.json#/$defs/innocents",
+      "entries": null,
+      "kind": "negative",
+      "split": "tuning",
+      "count": 276,
+      "sha256": "eda9a848f95db46ff80f56f69489190c4ecc23d5d5eb8142d4cfc0a86f99a5af",
+      "source": "A second set of honest messages, written after the rules by someone who had not seen them.",
+      "note": "Was held out for its first run (no false alarm); the second pair's misses were then fixed, so it now counts as tuning.",
+      "rust": {
+        "crate": "targa-contacts",
+        "version": "0.1.0",
+        "commit": "4960f5d",
+        "measured": "2026-12-11",
+        "command": "cargo test --test corpus -- --nocapture",
+        "result": {
+          "entries": 276,
+          "medium_or_high": 0,
+          "low": 0
+        },
+        "floor": "no medium or high finding"
+      },
+      "languages": [
+        "en",
+        "es",
+        "pt",
+        "ru",
+        "zh"
+      ]
+    },
+    "contacts/positives_2": {
+      "tool": "contacts",
+      "file": "contacts/positives_2.json",
+      "schema": "schemas/contacts.schema.json#/$defs/positives",
+      "entries": null,
+      "kind": "positive",
+      "split": "tuning",
+      "count": 232,
+      "sha256": "98abc62acc19c7224942924cc16695cb0926b83483d60453af5fb8f56da13aad",
+      "source": "A second set of messages that share a contact, written after the rules by someone who had not seen them.",
+      "note": "Held out for its first run, which found 83.3% of the contacts; its misses were then fixed where a general rule could do it, so it now counts as tuning.",
+      "rust": {
+        "crate": "targa-contacts",
+        "version": "0.1.0",
+        "commit": "4960f5d",
+        "measured": "2026-12-11",
+        "command": "cargo test --test corpus -- --nocapture",
+        "result": {
+          "entries": 232,
+          "items": 234,
+          "found": 223,
+          "found_pct": 95.3,
+          "medium_or_high": 221,
+          "medium_or_high_pct": 94.4
+        },
+        "floor": "found >= 94.0% of items"
+      },
+      "languages": [
+        "en",
+        "es",
+        "pt",
+        "ru",
+        "zh"
+      ]
+    },
+    "profile/innocent_profiles": {
+      "tool": "profile",
+      "file": "profile/innocent_profiles.json",
+      "schema": "schemas/profile.schema.json#/$defs/innocent",
+      "entries": null,
+      "kind": "negative",
+      "split": "tuning",
+      "count": 287,
+      "sha256": "26482db3ac55e5bddb97d377f8b67d4ae64940775829abbbfb42567906d775be",
+      "source": "Ordinary profiles that look risky (recruiters, artists, crypto developers, financial advisers, businesses that list a phone number, dating profiles of widowers and soldiers), written by people who had not seen the rules.",
+      "note": "First run found 65.2% of the first scam set with no false alarm; the misses then led to more phrases.",
+      "rust": {
+        "crate": "targa-profile",
+        "version": "0.1.0",
+        "commit": "949d00e",
+        "measured": "2026-12-11",
+        "command": "cargo test --test corpus -- --nocapture",
+        "result": {
+          "entries": 287,
+          "risk_none": 77,
+          "risk_low": 210,
+          "risk_medium": 0,
+          "risk_high": 0
+        },
+        "floor": "no profile above low risk"
+      },
+      "languages": [
+        "en",
+        "es",
+        "pt",
+        "ru",
+        "zh"
+      ]
+    },
+    "profile/scam_profiles": {
+      "tool": "profile",
+      "file": "profile/scam_profiles.json",
+      "schema": "schemas/profile.schema.json#/$defs/scam",
+      "entries": null,
+      "kind": "positive",
+      "split": "tuning",
+      "count": 280,
+      "sha256": "ce90c02ab0717475633081ba33cd54602fd94b01e40d0c0578a7bad7ef4b27bc",
+      "source": "Scam profiles of every wording category, 34% disguised, with the categories expected, written by people who had not seen the rules; the rules were then tuned on them.",
+      "rust": {
+        "crate": "targa-profile",
+        "version": "0.1.0",
+        "commit": "949d00e",
+        "measured": "2026-12-11",
+        "command": "cargo test --test corpus -- --nocapture",
+        "result": {
+          "entries": 280,
+          "items": 287,
+          "found": 273,
+          "found_pct": 95.1,
+          "risk_medium_or_high": 262,
+          "risk_medium_or_high_pct": 93.6
+        },
+        "floor": "found >= 95.0% of categories, risk medium or high >= 93.0% of profiles"
+      },
+      "languages": [
+        "en",
+        "es",
+        "pt",
+        "ru",
+        "zh"
+      ]
+    },
+    "profile/innocent_profiles_2": {
+      "tool": "profile",
+      "file": "profile/innocent_profiles_2.json",
+      "schema": "schemas/profile.schema.json#/$defs/innocent",
+      "entries": null,
+      "kind": "negative",
+      "split": "tuning",
+      "count": 120,
+      "sha256": "0eb12687fc972a6ebfd2e5f1818639d8e75da23edd0d341b07a14c2ff52246e0",
+      "source": "A second set of honest profiles built to be hard, written later by someone who had seen neither the rules nor the first pair.",
+      "note": "Used once for tuning: its first run raised 10 of 120 to medium or high (people quoting scam phrases to warn against them), which led to the quoted and warning_context rules. The targa-profile-rs README calls it held out; by this repo's rule it is tuning.",
+      "rust": {
+        "crate": "targa-profile",
+        "version": "0.1.0",
+        "commit": "949d00e",
+        "measured": "2026-12-11",
+        "command": "cargo test --test corpus -- --nocapture",
+        "result": {
+          "entries": 120,
+          "risk_none": 21,
+          "risk_low": 98,
+          "risk_medium": 1,
+          "risk_high": 0,
+          "known_alarms": [
+            "i2-zh-012"
+          ]
+        },
+        "floor": "no profile above low risk except the known alarm i2-zh-012"
+      },
+      "languages": [
+        "en",
+        "es",
+        "pt",
+        "ru",
+        "zh"
+      ]
+    },
+    "profile/scam_profiles_2": {
+      "tool": "profile",
+      "file": "profile/scam_profiles_2.json",
+      "schema": "schemas/profile.schema.json#/$defs/scam",
+      "entries": null,
+      "kind": "positive",
+      "split": "held_out",
+      "count": 120,
+      "sha256": "aadcd4bf5b9fe53b8438f77296d8087502387e2d7d1c92d71fb52bda62e0349c",
+      "source": "A second set of scam profiles, 44% disguised, written later by someone who had seen neither the rules nor the first pair. Never used to tune the rules.",
+      "note": "The honest measure: about half is what to expect on scam text the rules were not built around.",
+      "rust": {
+        "crate": "targa-profile",
+        "version": "0.1.0",
+        "commit": "949d00e",
+        "measured": "2026-12-11",
+        "command": "cargo test --test corpus -- --nocapture",
+        "result": {
+          "entries": 120,
+          "items": 120,
+          "found": 62,
+          "found_pct": 51.7,
+          "risk_medium_or_high": 45,
+          "risk_medium_or_high_pct": 37.5
+        },
+        "floor": "found >= 50.0% of categories, risk medium or high >= 36.0% of profiles"
+      },
+      "languages": [
+        "en",
+        "es",
+        "pt",
+        "ru",
+        "zh"
+      ]
+    },
+    "qr/hard_set": {
+      "tool": "qr",
+      "file": "qr/hard_set.json",
+      "schema": "schemas/qr.schema.json#/$defs/hard_set",
+      "entries": "cases",
+      "kind": "positive",
+      "split": "tuning",
+      "languages": [
+        "en"
+      ],
+      "count": 144,
+      "sha256": "f32c2d58f52fb1e913f072aa542b8557c5698d472e07dbed5b7a6e7b0d3dca9c",
+      "source": "144 generated images, twelve in each of twelve kinds of difficulty (inverted, small code in a large photo, tiny modules, low contrast, coloured, logo, rotated, blurred, low-quality JPEG, no quiet zone, several codes, two difficulties at once). QR codes rendered with the qrcode crate and made hard by a fixed-seed generator (targa-qr-rs tests/common/mod.rs, seed 20261211); exported byte for byte. Built to be hard, not a sample of real uploads.",
+      "note": "The preparation passes were developed against these images, so the set is tuning. Timings are from an Apple-silicon laptop and vary by machine.",
+      "images": "qr/images",
+      "rust": {
+        "crate": "targa-qr",
+        "version": "0.1.0",
+        "commit": "9f9bd6e",
+        "measured": "2026-12-11",
+        "command": "cargo test --release --test hard_set -- --nocapture",
+        "result": {
+          "entries": 144,
+          "read_no_time_limit": 137,
+          "read_250ms_budget": 137,
+          "missed": [
+            "small-6",
+            "small-8",
+            "small-10",
+            "blurred-6",
+            "blurred-9",
+            "blurred-10",
+            "jpeg-9"
+          ],
+          "baselines": {
+            "rqrr 0.11.0, one call": 60,
+            "rxing 0.9.4, one call": 80
+          },
+          "default_budget_ms": {
+            "mean": 35,
+            "slowest": 182
+          }
+        },
+        "floor": "read >= 137 with no time limit, and more than either baseline"
+      }
+    }
+  }
+}

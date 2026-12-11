@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/targaxyz/targa-testdata/schemas/lookalike.schema.json",
+  "title": "targa-lookalike corpora",
+  "description": "Pairs for the protected-list checks (targa-lookalike). Each pair is checked alone with the default settings: a protected list holding only `protected`, and the name, username or domain check by `mode`. `innocent` pairs must give no finding of medium or high confidence; each `lookalikes` pair must give a finding whose label is the mode and whose main reason is `reason`. A pair with `known` is one the checks still get wrong; a port must get it wrong too, or remove the note in this repo.",
+  "$defs": {
+    "mode": {"type": "string", "enum": ["name", "username", "domain"]},
+    "pair": {
+      "type": "object",
+      "required": ["mode", "candidate", "protected"],
+      "properties": {
+        "mode": {"$ref": "#/$defs/mode"},
+        "candidate": {"type": "string", "minLength": 1},
+        "protected": {"type": "string", "minLength": 1},
+        "known": {"type": "string", "minLength": 1, "description": "Why the checks still get this pair wrong."}
+      }
+    },
+    "innocent": {
+      "type": "object",
+      "required": ["about", "pairs"],
+      "additionalProperties": false,
+      "properties": {
+        "about": {"type": "string", "minLength": 1},
+        "pairs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/pair",
+            "additionalProperties": false,
+            "properties": {"mode": true, "candidate": true, "protected": true, "known": true}
+          }
+        }
+      }
+    },
+    "lookalikes": {
+      "type": "object",
+      "required": ["about", "pairs"],
+      "additionalProperties": false,
+      "properties": {
+        "about": {"type": "string", "minLength": 1},
+        "pairs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/pair",
+            "required": ["reason"],
+            "additionalProperties": false,
+            "properties": {
+              "mode": true,
+              "candidate": true,
+              "protected": true,
+              "known": true,
+              "reason": {"type": "string", "pattern": "^[a-z]+(_[a-z]+)*$", "description": "The expected main reason code."}
+            }
+          }
+        }
+      }
+    }
+  }
+}

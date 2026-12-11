@@ -1,0 +1,174 @@
+{
+  "$comment": "Where each implementation repo keeps the corpora. Keys under `files` are paths in this repo, values are paths in the implementation checkout; a key ending in / copies a directory. status: active = the repo replays these files today; pending = the repo measures the same data another way; planned = not yet wired up, paths are proposals.",
+  "repos": {
+    "targa-unmask-rs": {
+      "tool": "unmask",
+      "status": "active",
+      "files": {
+        "unmask/innocent.json": "tests/innocent.json",
+        "unmask/disguised.json": "tests/disguised.json"
+      }
+    },
+    "targa-links-rs": {
+      "tool": "links",
+      "status": "active",
+      "files": {
+        "links/innocent.json": "tests/innocent.json",
+        "links/disguised.json": "tests/disguised.json"
+      }
+    },
+    "targa-lookalike-rs": {
+      "tool": "lookalike",
+      "status": "active",
+      "files": {
+        "lookalike/innocent.json": "tests/innocent.json",
+        "lookalike/lookalikes.json": "tests/lookalikes.json"
+      }
+    },
+    "targa-contacts-rs": {
+      "tool": "contacts",
+      "status": "active",
+      "files": {
+        "contacts/innocents.json": "tests/innocents.json",
+        "contacts/positives.json": "tests/positives.json",
+        "contacts/innocents_2.json": "tests/innocents_2.json",
+        "contacts/positives_2.json": "tests/positives_2.json"
+      }
+    },
+    "targa-profile-rs": {
+      "tool": "profile",
+      "status": "active",
+      "files": {
+        "profile/innocent_profiles.json": "tests/innocent_profiles.json",
+        "profile/scam_profiles.json": "tests/scam_profiles.json",
+        "profile/innocent_profiles_2.json": "tests/innocent_profiles_2.json",
+        "profile/scam_profiles_2.json": "tests/scam_profiles_2.json"
+      }
+    },
+    "targa-qr-rs": {
+      "tool": "qr",
+      "status": "pending",
+      "note": "tests/hard_set.rs builds these images in memory (tests/common/mod.rs). Adopting means reading tests/data/qr/hard_set.json and its images instead; until then --check reports the files as missing.",
+      "files": {
+        "qr/hard_set.json": "tests/data/qr/hard_set.json",
+        "qr/images/": "tests/data/qr/images/"
+      }
+    },
+    "targa-unmask-py": {
+      "tool": "unmask",
+      "status": "planned",
+      "note": "PLANNED: the repo exists but does not replay the corpora yet; paths are proposals.",
+      "files": {
+        "unmask/innocent.json": "tests/data/innocent.json",
+        "unmask/disguised.json": "tests/data/disguised.json"
+      }
+    },
+    "targa-unmask-js": {
+      "tool": "unmask",
+      "status": "planned",
+      "note": "PLANNED: the repo exists but does not replay the corpora yet; paths are proposals. JavaScript repos keep tests in test/, so the data goes to test/data/.",
+      "files": {
+        "unmask/innocent.json": "test/data/innocent.json",
+        "unmask/disguised.json": "test/data/disguised.json"
+      }
+    },
+    "targa-links-py": {
+      "tool": "links",
+      "status": "planned",
+      "note": "PLANNED: the repo exists but does not replay the corpora yet; paths are proposals.",
+      "files": {
+        "links/innocent.json": "tests/data/innocent.json",
+        "links/disguised.json": "tests/data/disguised.json"
+      }
+    },
+    "targa-links-js": {
+      "tool": "links",
+      "status": "planned",
+      "note": "PLANNED: the repo exists but does not replay the corpora yet; paths are proposals. JavaScript repos keep tests in test/, so the data goes to test/data/.",
+      "files": {
+        "links/innocent.json": "test/data/innocent.json",
+        "links/disguised.json": "test/data/disguised.json"
+      }
+    },
+    "targa-lookalike-py": {
+      "tool": "lookalike",
+      "status": "planned",
+      "note": "PLANNED: the repo exists but does not replay the corpora yet; paths are proposals.",
+      "files": {
+        "lookalike/innocent.json": "tests/data/innocent.json",
+        "lookalike/lookalikes.json": "tests/data/lookalikes.json"
+      }
+    },
+    "targa-lookalike-js": {
+      "tool": "lookalike",
+      "status": "planned",
+      "note": "PLANNED: the repo exists but does not replay the corpora yet; paths are proposals. JavaScript repos keep tests in test/, so the data goes to test/data/.",
+      "files": {
+        "lookalike/innocent.json": "test/data/innocent.json",
+        "lookalike/lookalikes.json": "test/data/lookalikes.json"
+      }
+    },
+    "targa-contacts-py": {
+      "tool": "contacts",
+      "status": "planned",
+      "note": "PLANNED: the repo does not exist yet; paths are proposals.",
+      "files": {
+        "contacts/innocents.json": "tests/data/innocents.json",
+        "contacts/positives.json": "tests/data/positives.json",
+        "contacts/innocents_2.json": "tests/data/innocents_2.json",
+        "contacts/positives_2.json": "tests/data/positives_2.json"
+      }
+    },
+    "targa-contacts-js": {
+      "tool": "contacts",
+      "status": "planned",
+      "note": "PLANNED: the repo does not exist yet; paths are proposals. JavaScript repos keep tests in test/, so the data goes to test/data/.",
+      "files": {
+        "contacts/innocents.json": "test/data/innocents.json",
+        "contacts/positives.json": "test/data/positives.json",
+        "contacts/innocents_2.json": "test/data/innocents_2.json",
+        "contacts/positives_2.json": "test/data/positives_2.json"
+      }
+    },
+    "targa-profile-py": {
+      "tool": "profile",
+      "status": "planned",
+      "note": "PLANNED: the repo does not exist yet; paths are proposals.",
+      "files": {
+        "profile/innocent_profiles.json": "tests/data/innocent_profiles.json",
+        "profile/scam_profiles.json": "tests/data/scam_profiles.json",
+        "profile/innocent_profiles_2.json": "tests/data/innocent_profiles_2.json",
+        "profile/scam_profiles_2.json": "tests/data/scam_profiles_2.json"
+      }
+    },
+    "targa-profile-js": {
+      "tool": "profile",
+      "status": "planned",
+      "note": "PLANNED: the repo does not exist yet; paths are proposals. JavaScript repos keep tests in test/, so the data goes to test/data/.",
+      "files": {
+        "profile/innocent_profiles.json": "test/data/innocent_profiles.json",
+        "profile/scam_profiles.json": "test/data/scam_profiles.json",
+        "profile/innocent_profiles_2.json": "test/data/innocent_profiles_2.json",
+        "profile/scam_profiles_2.json": "test/data/scam_profiles_2.json"
+      }
+    },
+    "targa-qr-py": {
+      "tool": "qr",
+      "status": "planned",
+      "note": "PLANNED: the repo does not exist yet; paths are proposals.",
+      "files": {
+        "qr/hard_set.json": "tests/data/qr/hard_set.json",
+        "qr/images/": "tests/data/qr/images/"
+      }
+    },
+    "targa-qr-js": {
+      "tool": "qr",
+      "status": "planned",
+      "note": "PLANNED: the repo does not exist yet; paths are proposals. JavaScript repos keep tests in test/, so the data goes to test/data/.",
+      "files": {
+        "qr/hard_set.json": "test/data/qr/hard_set.json",
+        "qr/images/": "test/data/qr/images/"
+      }
+    }
+  }
+}
