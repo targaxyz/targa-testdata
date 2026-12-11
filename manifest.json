@@ -100,7 +100,7 @@
         "mul"
       ],
       "count": 334,
-      "sha256": "7912c3a81117a7150b0c4d891c9ba98b764ee1d662531219a215f023bcad0323",
+      "sha256": "429ec338e84bd31d11851ad5027f22fbabe8c7b2c9ae44e06cbe344473cbaebc",
       "source": "Lines that each hold one link written in one of some 30 ways an app does not make clickable, with the URL and label expected, written by hand for targa-links. Keeps the forms the tool still misses.",
       "note": "2026-12-11: the scam-side domains moved under example.com, example.net and example.org. Six lines that ended in .info, .live or .online now end in .org or .net, which the crate trusts more: one more found, six more at medium or high.",
       "rust": {
@@ -130,7 +130,7 @@
         "mul"
       ],
       "count": 499,
-      "sha256": "9d30e701689deb6470edef251c39cd55a105d90ab99165dd8ab28e1faacdeb4c",
+      "sha256": "a712efc4b86b1edececc51130283d0a135f65a25a68fb9dde53c38990d5779a7",
       "source": "Honest candidates next to a protected entry (177 names, 148 usernames, 174 domains): other real-sounding people, ordinary usernames, unrelated domains, many one letter from the protected entry. Written by hand for targa-lookalike.",
       "note": "Latin, Cyrillic, Greek, Armenian, Arabic, Hebrew, Han, Japanese, Korean, Thai, Devanagari and Georgian.",
       "rust": {
@@ -159,7 +159,7 @@
         "mul"
       ],
       "count": 447,
-      "sha256": "854871d4338c7d516358b477e2c201f3139c567ffc741bae71ef05b80503c989",
+      "sha256": "dcf2972f29dd9692dae5286845ba4f89638301b572a804e8e2115a7c23fe56cb",
       "source": "Copies of a protected entry (146 names, 140 usernames, 161 domains) by confusable characters, invisible characters, added words, digits, typos, separators, ending swaps and combined domains. Written by hand for targa-lookalike.",
       "note": "Same scripts as lookalike/innocent.",
       "rust": {
@@ -220,7 +220,7 @@
       "kind": "positive",
       "split": "tuning",
       "count": 371,
-      "sha256": "6e85d8421c19082ac266ea0c0be139219c54fc6fdd037f661077dc9cee1fa311",
+      "sha256": "0df8eecabf09c928ee13c83f6716023e8c372ab26720b199801b2473af05c4d3",
       "source": "Messages that share a contact (phones, emails, app handles), plain or disguised, with the label and value expected. Written by hand for targa-contacts; the rules were tuned on this pair.",
       "rust": {
         "crate": "targa-contacts",
@@ -286,7 +286,7 @@
       "kind": "positive",
       "split": "tuning",
       "count": 232,
-      "sha256": "98abc62acc19c7224942924cc16695cb0926b83483d60453af5fb8f56da13aad",
+      "sha256": "fce5fc855737c6bcd434c71094ec94f87a39c3d48b533cdd079bfc93ec357362",
       "source": "A second set of messages that share a contact, written after the rules by someone who had not seen them.",
       "note": "Held out for its first run, which found 83.3% of the contacts; its misses were then fixed where a general rule could do it, so it now counts as tuning.",
       "rust": {
